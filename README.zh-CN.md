@@ -133,5 +133,4 @@
 ## 相关文件
 
 -   **[INDEX.zh-CN.md](INDEX.zh-CN.md)** — 逐产品完整清单（10 个站点、196 行，含每个产品的文件数与该站官方入口）
--   **[.gitattributes](.gitattributes)** — Git LFS 规则（大二进制走 LFS）
 -   **[LICENSE](LICENSE)** — 脚本 MIT；固件版权归厂商
