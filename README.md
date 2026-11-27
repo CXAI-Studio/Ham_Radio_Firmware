@@ -132,5 +132,4 @@ while the international site does publish main firmware for those models. Conver
 ## Related files
 
 -   **[INDEX.md](INDEX.md)** — full per-product inventory (10 sites, 196 rows, with file counts and each site’s official entry point)
--   **[.gitattributes](.gitattributes)** — Git LFS rules for large binaries
 -   **[LICENSE](LICENSE)** — MIT for the scripts; firmware stays with the vendors
