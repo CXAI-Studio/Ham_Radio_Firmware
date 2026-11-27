@@ -1,0 +1,44 @@
+Product      : CS-7100
+Download type: Cloning software
+Version      : Revision 1.11
+Release date : 2022/03/24
+Official page: https://www.icomjapan.com/support/firmware_driver/3519/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs7100_up_rev111.zip  <https://www.icomjapan.com/api/download.php?post_id=3519&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDczcxMDBfdXBfcmV2MTExLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  CS-7100
+
+[Version]
+  Revision 1.11
+
+[Update]
+  2022/03/24
+
+[Major changes]
+  Changes from Revision 1.10
+  Improved that the IC-7100 is not displayed in the COM port search window list, depending on the PC.
+
+[Note]
+  You must have the CS-7100 cloning software installed before you install this update.
+  CS-7100 Revision 1.11 can read icf files that are made by Revision 1.10 or earlier.
+  The driver for USB 3.0 is downloadable here .
+
+[File Size]
+  6.84MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - here -> https://www.icomjapan.com/support/firmware_driver/1974/
+  - manual download page -> /support/manual/?product=%7CIC-7100%28USA%29%7CIC-7100%28USA%29%7CIC-7100%28USA%29%7CIC-7100%28USA%29%7CIC-7100%28EUR%29%7CIC-7100%28EUR%29%7CIC-7100%28EUR%29%7CIC-7100%28EUR%29%7CCS-7100%7CIC-7100%28EUR%29%7CIC-7100%28USA%29%7CArray%7C&open=tab2&type=4&business=3#download_result

@@ -1,0 +1,198 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TS-990S
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TS-990_V126.zip
+      official title: TS-990_V126.zip : 13.0MB download
+      url: https://www.kenwood.com/jp/products/amateur/hf_allmode/ts_990/pdf/TS-990_V126.zip
+  - [software] ARCP990_104.zip
+      official title: ARCP-990 Ver.1.04 :ARCP990_104.zip 35.7MB download
+      url: https://www.kenwood.com/products/amateur/hf_allmode/ts_990/pdf/ARCP990_104.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[ts_990/ts990_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/ts_990/ts990_update_e.html
+  TS-990S Firmware update information
+  TS-990S
+  Firmware update information
+  Last updated : September 25, 2023
+  The TS-990S firmware has been updated from Version 1.25 to Version 1.26 as follows.
+  TS-990S owners can update the transceiver’s firmware by using a USB flash drive (or a PC connected via a USB cable) as detailed below.
+  Updated items : (Version 1.25 1.26) [September 25, 2023]
+  The following features are updated.
+  1.
+  Changes the default value of the Menu No.6-08 "Filter Control in SSB-DATA Mode (High/Low and Shift/Width)" from "Shift & Width" to "High & Low Cut".
+  2.
+  Changes the default value of the Clock Menu No.1-01 "NTP Server Address" from "Blank" to "time.nist.gov".
+  3.
+  Stores the bandscope span frequency separately for SSB/AM/FM mode, CW/FSK/PSK mode, and DATA mode.
+  *Please also refer to the revised Instruction Manuals .
+  The following symptoms are revised.
+  1.
+  The PC control command "KY" (CW text keying) may not work correctly under certain conditions.
+  2.
+  Center frequency of the APF (Audio Peak Filter) is not corrected when IF SHIFT is varied.
+  Updated items : (Version 1.24 1.25) [March 12, 2020]
+  The following features are updated.
+  1.
+  Improves the power supply circuit control in order to reduce the standby power consumption at transceiver power turned OFF when Advanced Menu No.22 "Standby State Low Power Consumption" is "Off" from 20W (approx) to 12W (approx).
+  2.
+  Reduces TX/RX switching noise in CW full break-in operation in the sub band.
+  3.
+  Revises the expanded memory channels (E0~E4) default values according to the band plan. (K-type for USA and Canada only)
+  Updated item : (Version 1.23 1.24) [September 12, 2019]
+  The following symptom is revised.
+  1.
+  An error message (ERR:005C) may be displayed due to false detection, even though there is no failure in the transmitter circuit (FETs, ICs, Relays, etc.).
+  Updated items : (Version 1.22 1.23) [February 28, 2019]
+  The following symptoms are revised.
+  1.
+  After directly entering the frequency, the bandscope marker position might not be updated correctly under certain conditions.
+  2.
+  In rare cases, the TX monitor On/Off status is not backed up.
+  Updated items : (Version 1.21 1.22) [February 14, 2019]
+  The following symptoms are revised.
+  1.
+  After changing the operating mode from FSK/PSK to USB/LSB, filter width in the sub screen may not be indicated correctly under certain conditions.
+  2.
+  The meters may not be updated at the correct timing.
+  3.
+  After receiving an invalid PC control command from some external devices via the COM port, the transceiver may not work correctly.
+  Updated item : (Version 1.20 1.21) [February 1, 2019]
+  The following symptom is revised.
+  1.
+  When the preselector is turned on, the internal relays may not be set correctly.
+  Updated items : (Version 1.13 1.20) [January 30, 2019]
+  The following features are updated.
+  1.
+  Adds CW decode function.
+  In CW mode when the configuration screen or bandscope is off, pressing F3 [DECODE] turns the CW encode/decode screen on, and decoded Morse code characters will be displayed on the screen.(Decodes main band signals only.)
+  2.
+  Improves bandscope functions.
+  Adds waterfall in the compressed bandscope which appears with the configuration screen or encode/decode screen.
+  In center mode, adds 30kHz span between 20kHz and 50kHz.
+  In center mode, stores frequency span settings separately in SSB/AM/FM mode and CW/FSK/PSK mode.
+  In center mode, enables setting the waterfall pause off.
+  Set the Menu No.8-33 (Waterfall Pause when Tuning (CenterMode)) to "Off" as necessary.(There is no "Straight" setting like the TS-890S.)
+  Stores the bandscope attenuation level and reference level in each frequency band.
+  Stores the bandscope averaging level separately in SSB/AM/FM mode and CW/FSK/PSK mode.
+  Enables changing the waterfall color type.
+  The weakest signal strength color can be set by Menu No.8-35 (Waterfall Color Type) to "Type 1" (blue) or "Type 2" (black).
+  3.
+  Improves frequency setting functions.
+  Adds frequency fast forward function. The fast forward rate of the main and sub tuning knobs can be set by Menu No.3-11 (Tuning Speed Control (Main)) and Menu No.3-13 (Tuning Speed Control (Sub)).
+  Enables setting only the main and sub tuning knobs in the frequency lock function. Set the Menu No.3-10 (Lock Function) to "Tuning Control Lock".
+  Enables configuring the MULTI/CH control frequency step size in SSB mode separately from CW/FSK/PSK mode.
+  The configured MULTI/CH control frequency step size by Menu No.3-05 (9kHz Step in AM Broadcast Band (Multi/Channel Control)) is applied to LF band (153~279kHz) as well as MF band (153~279kHz).
+  Adds RIT shift function.
+  When RIT is on, long pressing [RIT] adds the current RIT frequency to the receiving frequency, and then the RIT frequency is cleared.
+  Adds XIT shift function.
+  When XIT is on, long pressing [XIT] adds the current XIT frequency to the transmitting frequency, and then the XIT frequency is cleared.
+  4.
+  Enhances the RX filter (main/sub) setting parameters in each operating mode as follows.
+  SSB: [LO CUT]12->22, [HI CUT]14->28
+  SSB-DATA: [WIDTH]17->36, [SHIFT] 100Hz Step->50Hz Step
+  CW: [WIDTH]14->19, [SHIFT] 50Hz Step ->10Hz Step
+  FSK: [WIDTH]6->8
+  PSK: [WIDTH]12->27
+  AM: [HI CUT]4->14
+  FM: [HI CUT]14->24
+  5.
+  Enables setting the TX/RX (main/sub) DSP equalizer frequency characteristics separately in DATA band and non-DATA band.
+  6.
+  Improves touchscreen operations.
+  Enables settings the TX/RX DSP equalizer frequency characteristics, meter type for the main band, and the playback position of the audio file by touchscreen operations.
+  Enables applying MULTI/CH control frequency step size to the touchscreen tuning operation in SSB/CW/FSK/PSK mode as well as AM/FM mode. Set Menu No.8-34 (Touchscreen Tuning Step Correction (SSB/CW/FSK/PSK)) to "On".
+  Improves touchscreen operation tuning accuracy in CW mode.
+  Long touching the screen around the target signal activates the peak-search function before auto zero-in (CW auto tune) works.
+  7.
+  Improves TX related functions.
+  Stores the TX monitor On/Off st
+
+[ts_990/arcp990_e.html]
+  https://www.kenwood.com/i/products/info/amateur/ts_990/arcp990_e.html
+  KENWOOD Radio Control Program ARCP-990
+  KENWOOD Radio Control Program
+  ARCP-990 Version 1.04
+  Last updated : January 30, 2019
+  About this software
+  This is the control software for the TS-990S transceiver. It is used to control the TS-990S via a PC.
+  The transceiver data, such as the memory, the menu, and the Auto Mode frequency, can be edited and saved using a PC via this software, and the data can also be written to the transceiver.
+  The TS-990S transceiver can also be controlled with the KENWOOD NETWORK COMMAND SYSTEM via a network.
+  About virtual COM port driver
+  A virtual COM port driver needs to be installed onto the PC to use the ARCP-990 with a USB cable.
+  ATTENTION:Do not connect the transceiver to a PC using a USB cable before installing the virtual COM port driver.
+  Operating Environment
+  1.
+  Operating System (OS)
+  Windows ® 7 (SP1 or later) (32-bit or 64-bit)
+  Windows ® 8.1 (RTM or later) (32-bit or 64-bit)
+  Windows ® 10 (Version 1709 (OS Build 6299.0) or later) (32-bit or 64-bit)
+  Note:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  100 MB or more of free hard drive space.
+  5.
+  Runtime
+  Microsoft .NET Framework 4.7 (includes .NET Framework 4.0) .
+  6.
+  Peripheral Devices
+  A display with resolutions higher than SXGA (1280 x 1024).
+  A keyboard and a mouse, or other pointing devices.
+  USB 2.0 or RS-232C interface.
+  Network function
+  Available networking environment (LAN or high-speed broadband)
+  Note:
+  If the transceiver is connected to a PC using a USB cable, ensure that the connection is directly in place. ARCP-990 may not behave properly if a connection is in place through a USB hub..
+  Download and install the virtual COM port driver to make a USB connection possible for command communications via a USB connector.
+  Following are the equipment and software that are required to enable voice communications to be transmitted and received by the transceiver which is connected to a PC using a USB cable.
+  ARUA-10 software.
+  Sound function.
+  A speaker and a microphone.(Or a headset.)
+  7.
+  Network function and available networking environment (LAN or high-speed broadband) is necessary when using the KENWOOD NETWORK COMMAND SYSTEM .
+  Usage Notes
+  If you are remotely controlling the Transceiver using this software via a network such as the Internet, you must conform to the radio laws and relevant domestic laws of the country and/or area where the Transceiver and relevant equipment are installed.
+  If any problem occurs while you are remotely controlling the Transceiver and relevant equipment, the responsibility of finding a solution to the problem is left solely to the user who remotely control the Transceiver and relevant equipment.
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVC KENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVC KENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be made by the User's designation. The User shall take for the use and effects of this Software.
+  JVC KENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a calling opportunity caused by a failure or performance error of this Software.
+  JVC KENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVC KENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVC KENWOOD Corporation.
+  Installing the ARCP-990
+  Extract the downloaded file "ARCP990_104.zip" into a designated folder.In the designated folder, a folder labeled "ARCP990_104" will be created.Execute the "Setup.exe" in the folder labeled "ARCP990_104", and follow the instructions that appear on the display to install ARCP-990.
+  Note:
+  Administrator privileges are required when installing the software.
+  To update ARCP-990, execute the same procedure as used for installation, and follow the instructions that appear on the display to install the software. The latest update is written and installed over the currently installed program.
+  Uninstalling the ARCP-990
+  Select "ARCP-990" in "Control Panel - Programs and Features" for Windows ® 7/8.1, or in "Settings - Apps & features" for Windows ® 10, and follow the instructions that appear on the display to uninstall the software. Or double-click "Setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Administrative privileges are required to uninstall ARCP-990.
+  Always exit ARCP-990 before uninstalling the software.
+  If you agree with the details listed above, click the following link to download the ARCP-990 software.
+  (The latest version includes all previous updates.)
+  ARCP-990 Ver.1.04 :ARCP990_104.zip 35.7MB download
+  Update History
+  Ver.1.04 (January 30, 2019)
+  Adds the TS-990S firmware Ver.1.20 compatibility.
+  Adds Windows ® 10 compatibility.
+  Ver.1.03 (May 12, 2015)
+  Adds the TS-990S firmware Ver.1.10 compatibility.
+  Ver.1.02 (January 29, 2015)
+  Adds the TS-990S firmware Ver.1.08 compatibility.
+  Supports COM1 through COM256.
+  Adds Windows ® 8.1 compatibility.
+  Ver.1.01 (J

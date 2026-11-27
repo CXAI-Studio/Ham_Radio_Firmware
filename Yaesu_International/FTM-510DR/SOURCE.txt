@@ -1,0 +1,23 @@
+Product      : FTM-510DR
+Category     : VHF/UHF Mobile Transceivers
+Official page: https://yaesu.com/product-detail.aspx?Model=FTM-510DR&CatName=VHF/UHF%20Mobile%20Transceivers
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] ADMS-18_FTM-510D_IM_ENG_2503-A.pdf
+      official title: FTM-510DR/DE ADMS-18 Instruction Manual (2503-A)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/ADMS-18_FTM-510D_IM_ENG_2503-A.pdf
+  - [software] FTM-510D_ADMS-18_ENG.zip
+      official title: FTM-510DR/DE Programming Software ADMS-18 (Ver. 1.0.0.0) 3/11/25
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTM-510D_ADMS-18_ENG.zip
+  - [software] FTM-510D_EXP_Firmware_Update_202611.zip
+      official title: NEW FTM-510DR/DE Firmware Update (11/18/2026)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTM-510D_EXP_Firmware_Update_202611.zip
+  - [manual] FTM-510D_Firmware_Ver_Up_Manual_ENG_2512-A.pdf
+      official title: FTM-510DR/DE Firmware Upgrade Manual (2512-A)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTM-510D_Firmware_Ver_Up_Manual_ENG_2512-A.pdf
+  - [manual] FTM-510DR_DE Firmware Update Information_12-8-25.pdf
+      official title: FTM-510DR/DE Firmware Update Information (12/8/25)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTM-510DR_DE%20Firmware%20Update%20Information_12-8-25.pdf
+  - [software] wx2010en.zip
+      official title: WiRES X PC Software Ver. 2.010
+      url: https://yaesu.com/Files/BB2A96CD-1018-01AF-FAAE1B090D458A7B/wx2010en.zip

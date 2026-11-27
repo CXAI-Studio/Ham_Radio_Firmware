@@ -1,0 +1,39 @@
+Product      : IC-2730A, IC-2730E
+Download type: Cloning software
+Version      : Revision 1.00
+Release date : 2014/12/24
+Official page: https://www.icomjapan.com/support/firmware_driver/2474/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-359901-001.zip  <https://www.icomjapan.com/api/download.php?post_id=2474&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkZDRC0zNTk5MDEtMDAxLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  IC-2730A, IC-2730E
+
+[Version]
+  Revision 1.00
+
+[Update]
+  2014/12/24
+
+[Major changes]
+  New cloning software
+  Before downloading, thoroughly read  "IC-2730A/E Cloning Software Instructions"  for installation details and requirements.
+
+[File Size]
+  2.62MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - "IC-2730A/E Cloning Software Instructions" -> /support/manual/?keyword=IC-2730&amp;open=tab2&amp;type=4#download_result
+  - manual download page -> /support/manual/?product=%7CIC-2730E%7CIC-2730A%7CCS-2730%7C&open=tab2&type=4&business=3#download_result

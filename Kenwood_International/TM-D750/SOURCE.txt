@@ -1,0 +1,181 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TM-D750
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TM-D750_V103.zip
+      official title: TM-D750_V103.zip : 464MB download
+      url: https://www.kenwood.com/jp/products/amateur/mobile/files/TM-D750_V103.zip
+  - [firmware] MCP-D750_V100.zip
+      official title: Download MCP-D750 Version 1.00 (filename: MCP-D750_V100.zip; file size : 8.34MB)
+      url: https://www.kenwood.com/i/products/info/amateur/download/MCP-D750_V100.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[tmd750_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/tmd750_update_e.html
+  TM-D750A/E Firmware update information
+  TM-D750A/E
+  Firmware update information
+  Last updated : October 28, 2026
+  The TM-D750A/E firmware has been updated from Version 1.02 to Version 1.03 as follows.
+  TM-D750A/E owners can update the transceiver’s firmware by using a microSD memory card as detailed below.
+  Updated items : (Version 1.02 1.03) [October 28, 2026]
+  The following symptoms are revised.
+  1.
+  The built-in KISS TNC may stop functioning properly during use.
+  2.
+  Host files may not be obtained correctly in D-STAR Direct Mode.
+  3.
+  When VOX is ON, stored DTMF sequences may not be transmitted correctly during transmission.
+  4.
+  When the PTT band and the operating band are different, the 1750 Hz tone may not be transmitted correctly.
+  5.
+  The deviation of signals transmitted during cross-band repeater operation is low (TM-D750A only).
+  Applicable units :
+  The firmware update is applicable to the following units.
+  Model: TM-D750A, TM-D750E
+  Serial numbers: From S/NO.C62XXXXX through S/NO.C69XXXXX approx.
+  Notes
+  :
+  You can find the serial number imprinted on the TM-D750A/E's Main Unit bottom side; it consists of an 8-digit number beginning with "S/NO."
+  :
+  You can check the firmware version of your TM-D750A/E by accessing Menu No.992. The firmware version appears in the LCD display.
+  Firmware updating procedure using a USB cable
+  Follow this procedure if you connect your PC to the transceiver using a USB cable. You can copy the firmware file while the microSD memory card remains inserted in the transceiver.
+  1)
+  Download the firmware file "TM-D750_V103.zip" to your PC.
+  2)
+  Turn OFF the transceiver and insert a microSD memory card into the microSD memory card slot on the right side of the operation panel.
+  3)
+  Turn ON the transceiver. When the microSD memory card is recognized, the [SD] icon appears at the top of the display, and the required folders are created on the microSD memory card.
+  4)
+  Set Menu No. 980 (USB Function) to "Mass Storage".
+  5)
+  Connect the USB connector on the left side of the operation panel to your PC using a USB cable. "Mass Storage Mode" appears on the operation panel display.
+  6)
+  In File Explorer on your PC, open the microSD memory card, which is recognized as a USB drive, and copy the firmware file "TM-D750_V103.zip" to the following folder on the card: [KENWOOD] > [TM-D750] > [FIRMWARE]
+  *
+  Do not extract the downloaded ZIP file. Copy it as is.
+  7)
+  After copying is complete, turn OFF the transceiver and disconnect the USB cable from the operation panel.
+  8)
+  Press and hold the [MENU] key (the bottom key among the four keys on the left side of the display) and the Power switch simultaneously for at least 10 seconds, without releasing either one, until the startup beep sounds.
+  *
+  If you release either one before the startup beep sounds, the transceiver will not enter Firmware Programming Mode.
+  9)
+  When the startup beep sounds and the "Firmware Programming Mode" screen appears, release both. The current firmware version is displayed.
+  10)
+  Press [SD].
+  11)
+  Select "TM-D750_V103.zip" and press [ENC] (the encoder).
+  12)
+  When "You wish to update the firmware?" appears, press [YES]. The firmware update starts, and [PROGRAM] blinks. The update takes approximately 22 minutes. Do not turn OFF the transceiver during the update. When the update is complete, "Completed!!" appears.
+  13)
+  Press [OK]. The transceiver restarts with the new firmware.
+  Firmware updating procedure without a USB Cable
+  Follow this procedure if you do not connect your PC to the transceiver using a USB cable. Use your PC's card slot or a card reader to copy the firmware file.
+  1)
+  Download the firmware file "TM-D750_V103.zip" to your PC.
+  2)
+  Turn OFF the transceiver and insert a microSD memory card into the microSD memory card slot on the right side of the operation panel.
+  3)
+  Turn ON the transceiver. When the microSD memory card is recognized, the [SD] icon appears at the top of the display, and the required folders are created on the microSD memory card.
+  4)
+  Turn OFF the transceiver and remove the microSD memory card.
+  5)
+  Insert the removed microSD memory card into your PC's card slot or a card reader. Copy the firmware file "TM-D750_V103.zip" to the following folder on the card: [KENWOOD] > [TM-D750] > [FIRMWARE]
+  *
+  Do not extract the downloaded ZIP file. Copy it as is.
+  6)
+  After copying is complete, remove the microSD memory card from your PC's card slot or the card reader and insert it into the microSD memory card slot on the right side of the operation panel.
+  7)
+  Press and hold the [MENU] key (the bottom key among the four keys on the left side of the display) and the Power switch simultaneously for at least 10 seconds, without releasing either one, until the startup beep sounds.
+  *
+  If you release either one before the startup beep sounds, the transceiver will not enter Firmware Programming Mode.
+  8)
+  When the startup beep sounds and the "Firmware Programming Mode" screen appears, release both. The current firmware version is displayed.
+  9)
+  Press [SD].
+  10)
+  Select "TM-D750_V103.zip" and press [ENC] (the encoder).
+  11)
+  When "You wish to update the firmware?" appears, press [YES]. The firmware update starts, and [PROGRAM] blinks. The update takes approximately 22 minutes. Do not turn OFF the transceiver during the update. When the update is complete, "Completed!!" appears.
+  12)
+  Press [OK]. The transceiver restarts with the new firmware.
+  Downloading
+  Only if you agree to the following "Usage Notes", click "Agree" and download the file. (If you do not agree, you will not be able to download the file.)
+  Usage Notes
+  ・
+  JVCKENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVCKENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be done by the user's own designation. The user shall take full responsibility for the use and
+
+[mcpd750_e.html]
+  https://www.kenwood.com/i/products/info/amateur/mcpd750_e.html
+  TM-D750A/E Memory Control Program
+  TM-D750A/E
+  Memory Control Program
+  MCP-D750 Version 1.00
+  Last updated : August 26, 2026
+  Welcome
+  Thank you for choosing the KENWOOD TM-D750A/E transceiver. By utilizing this software, you can enjoy the versatility of the TM-D750A/E transceiver through the memory channel management or edit functions.
+  About this software
+  You can use the MCP-D750 to create data such as memory channels and menus on a PC by connecting the TM-D750A/E to the PC by using a USB cable (USB Type-C) or the Bluetooth function.
+  The MCP-D750 can retrieve memory channel frequencies by opening ([File] → [Open]) data files which are created by the KENWOOD Memory Control Programs. Refer to the MCP-D750 Help File for details.
+  About virtual COM port driver for the TM-D750A/E
+  A virtual COM port driver needs to be installed onto the PC to use the MCP-D750
+  ATTENTION:Do not connect the transceiver to a PC before installing the virtual COM port driver.
+  Operating Environments
+  1. Operating System (OS)
+  Windows 11
+  Notes:
+  This software is designed to run on the above operating system.
+  Arm64 is not supported.
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2. Processor
+  Faster than the recommended CPU for the OS.
+  3. System Memory (RAM)
+  Larger than the recommended system memory for the OS.
+  4. Free Hard Drive Space
+  100 MB or more of free hard drive space.
+  5. Peripheral Devices
+  A display with resolutions higher than SXGA (1280 x 1024).
+  A keyboard and a mouse, or other pointing devices.
+  USB 2.0 port or Bluetooth function that conforms to SPP (Serial Port Profile).
+  Attention
+  Before starting to edit the data in the MCP-D750, you must first "Read" data from the transceiver. (The MCP-D750 must recognise the exact model type of the transceiver.) Writing data to the transceiver without reading the transceiver's exact model type, may result an error.
+  When you exchange the channel data between different model types such as "TM-D750A and TM-D750E", please use the MCP-D750's Import / Export function.(Please refer to the MCP-D750's help file for detail)
+  Turn the transceiver OFF before connecting it to a PC.
+  You cannot connect the TM-D750A/E to a PC COM port via an RS-232C cable.
+  Notes on usage
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVCKENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVCKENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be done by the user's own designation. The user shall take full responsibility for the use and effects of this software.
+  JVCKENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a call opportunity, caused by a failure or performance error of this software.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation. While the media on which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installing the MCP-D750
+  Extract the downloaded file "MCP-D750_V100.zip" into a designated folder.
+  In the designated folder, a folder labeled "MCP-D750_V100" will be created.
+  Execute the "setup.exe" in the folder labeled "MCP-D750_V100", and follow the instructions that appear on the display to install MCP-D750.
+  Notes:
+  The MCP-D750 does not operate properly when selecting other models; you must select the correct model.
+  The MCP-D750 automatically creates a data folder as "...\Documents\JVCKENWOOD Corporation\MCP-D750".
+  Administrator privileges are required when installing the MCP-D750.
+  Uninstalling the MCP-D750
+  Select "MCP-D750" in "Uninstall a program" in the Control Panel and follow the instructions that appear on the display to uninstall the software. Or double-click "setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Notes:
+  Created files using the MCP-D750 are not deleted by uninstalling the software; you must manually delete any files that you created.
+  The MCP-D750 automatically creates a data folder as "...\Documents\KENWOOD\MCP-D750".
+  Administrative privileges are required to uninstall the MCP-D750.
+  Always exit the MCP-D750 before uninstalling the software.
+  Update History
+  Ver.1.00 (August 26, 2026)
+  First Release
+  If you agree with the details listed above, click the following link to download the MCP-D750 software.
+  Download MCP-D750 Version 1.00 (filename: MCP-D750_V100.zip; file size : 8.34MB)
+  Windows ® is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  The Bluetooth ® word mark and logo are registered trademarks owned by the Bluetooth SIG, Inc. and any use of such marks by JVCKENWOOD Corporation is under license. Other trademarks and trade names are those of their respective owners.
+  USB Type-C ® and USB-C ® are registered trademarks of USB Implementers Forum
+  Global Site

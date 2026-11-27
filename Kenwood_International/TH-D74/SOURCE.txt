@@ -1,0 +1,225 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TH-D74
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] MCP-D74_V103.zip
+      official title: Download MCP-D74 Version 1.03 (filename: MCP-D74_V103.zip; file size : 23.7MB)
+      url: https://www.kenwood.com/i/products/info/amateur/download/MCP-D74_V103.zip
+  - [firmware] ARFC-D74_V101.zip
+      official title: Download ARFC-D74 Version 1.01 (filename: ARFC-D74_V101.zip; file size : 22.1MB)
+      url: https://www.kenwood.com/i/products/info/amateur/download/ARFC-D74_V101.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[thd74_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/thd74_update_e.html
+  TH-D74A/E Firmware update information
+  TH-D74A/E Firmware update information
+  Last updated : August 26, 2020
+  The TH-D74A/E firmware has been updated from Version 1.10 to Version 1.11 as follows. We are offering the firmware updating program to the TH-D74A/E owners. You can update the TH-D74A/E firmware by connecting the TH-D74A/E to the PC by using a Micro-USB cable.
+  About virtual COM port driver for the TH-D74A/E
+  A virtual COM port driver needs to be installed onto the PC to use the firmware updating program with a Micro-USB cable. ATTENTION:Do not connect the transceiver to a PC using a Micro-USB cable before installing the virtual COM port driver.
+  Updated item : (Version 1.10 1.11) [August 26, 2020]
+  The following feature is updated.
+  1. Enables display of the model name "FTM-300D" when received an APRS position packet from the Yaesu FTM-300DR/E.
+  Updated items : (Version 1.09 1.10) [October 30, 2019]
+  The following feature is updated.
+  1. APRS "Tune" (QSY) operation sets D-STAR gateway communication when D-STAR repeater information is included in the QSY information of the received APRS packets even if without frequency information. The update is based on a revision of the QSY format. For details, please refer to the following web page by WB4APR Mr. Bob Bruninga (updated on September 30, 2019). http://www.aprs.org/info/freqspec.txt
+  The following symptoms are revised.
+  1. APRS message line number may not be backed up when turning the transceiver off.
+  2. APRS telemetry packets may not be displayed correctly.
+  Updated items : (Version 1.08 1.09) [June 26, 2019]
+  The following features are updated.
+  1. Enables decoding of standard APRS telemetry format.(Displays telemetry packets sent from the PSAT2 .)
+  2. Enables display of the model name "FT3D" when received an APRS position packet from the Yaesu FT3DR/E.
+  3. In the D-STAR "Link to Reflector" screen, the radio is able to be set to "XLX" as well as "REF/DCS/XRF".
+  4. In the D-STAR "Link to Reflector" screen, when selecting the reflector number (001 to 999), holding down (for 2 seconds) the [ ] (scroll up) or [ ] (scroll down) activates fast forward or reverse.
+  The following symptom is revised.
+  1. When Weather Alert is On, frequency direct entry may not work correctly under certain conditions.(TH-D74A only)
+  Updated item : (Version 1.07 1.08) [January 12, 2018]
+  The following symptom is revised.
+  1. After updating the firmware, when using a DC power supply without installing a battery pack the radio does not transmit.
+  Updated items : (Version 1.06 1.07) [December 27, 2017]
+  The following features are updated.
+  1. In DV/DR mode, even when the radio cannot receive Original Radio Headers at the beginning of transmissions, the radio displays interrupt screens by using information of Alternative Radio Headers embedded in Data Frames.
+  Due to the difference of data structure between Original Radio Headers and Alternative Radio Headers, the interrupt screen information may differ in some cases.
+  The function works only when Alternative Radio Headers are embedded in Data Frames.
+  2. In the D-STAR "Link to Reflector" screen, the radio is able to be set to "DCS" and "XRF" as well as "REF".
+  The following symptoms are revised.
+  1. The radio might reboot during audio recording.
+  2. Inputting a direct frequency may not be successfully completed.
+  3. The Tone Alert function may be activated in a non-data band.
+  4. Tone squelch might not be canceled in modes other than FM.
+  5. In DV/DR mode, speed data in received GPS Position information may not be converted correctly.
+  6. In DV/DR mode, Fast Data communication may fail depending on the transmission timing.
+  7. When the Tone function is On in FM mode, a beep tone sounds from a Bluetooth audio device (such as a headset or a speaker) at the end of received audio.
+  Updated items : (Version 1.05 1.06) [May 17, 2017]
+  The following feature is updated.
+  1. Enables copying positional information from "Position Memory" to "APRS Object" as well as to "My Position".
+  Press [MARK] and select a stored Position Memory (0-99) as the copy source, and press [ENT] to display the selected Position Memory's details screen. Next, press [A/B] and select "Copy to APRS Object", and press [A/B] to select an Object (1-3) as the copy target. Then selected Object's details screen will appear, and press [A/B] to copy the information (Name, Position, Icon) from "Position Memory" to "APRS Object". Please edit other Object settings in Menu No.516 (APRS Object).
+  The following symptoms are revised.
+  1. Cannot copy the CALL Channel's memory name to the Priority Channel.
+  2. The radio might reset automatically when sorting APRS Station List.
+  3. In KISS mode, the special character 0xC0 (FEND) is not converted correctly.
+  4. In KISS mode, outstanding TX data might not be sent correctly after STA icon goes off.
+  5. In Memory Channel mode, stored D-STAR repeater's information might not be indicated correctly.
+  6. After sending an APRS position packet in data band, the busy indicator in non-data band disappears.
+  Updated items : (Version 1.04 1.05) [December 21, 2016]
+  The following features are updated.
+  1. When displaying details of the APRS station's data (Page1/4~Page4/4), the D-STAR station's callsign under reception appears in the one line display area as well as the APRS station's callsign.
+  When Menu No.612 (Direct Reply) is set to "On" (default), D-STAR stations' callsigns appear preferentially than APRS stations' callsigns. And when the Direct Reply operation is available, "*" appears at the right side of the D-STAR station's callsign.
+  2. QSO history on the same date is stored in the same QSO Log file created by each date.
+  3. Improves Squelch characteristics in a high-noise environment.
+  The following symptom is revised.
+  1. When pressing [F] while the D-STAR Repeater Information or D-STAR RX History Position data is displayed, the North Up / Heading Up does not change correctly.
+  Updated items : (Version 1.03 1.04) [October 31, 2016]
+  The following symptoms are revised.
+  1. In
+
+[mcpd74_e.html]
+  https://www.kenwood.com/i/products/info/amateur/mcpd74_e.html
+  TH-D74A/E Memory Control Program MCP-D74 Version 1.00
+  TH-D74A/E
+  Memory Control Program
+  MCP-D74 Version 1.03
+  Last updated : December 27, 2017
+  Welcome
+  Thank you for choosing the KENWOOD TH-D74A/E transceiver. By utilizing this software, you can enjoy the versatility of the TH-D74A/E transceiver through the memory channel management or edit functions.
+  About this software
+  You can use the MCP-D74 to create data such as memory channels and menus on a PC by connecting the TH-D74A/E to the PC by using a Micro-USB cable or the Bluetooth function.
+  The MCP-D74 can retrieve memory channel frequencies by opening ([File] → [Open]) data files which are created by the KENWOOD Memory Control Programs. Refer to the MCP-D74 Help File for details.
+  About virtual COM port driver for the TH-D74
+  A virtual COM port driver needs to be installed onto the PC to use the MCP-D74
+  ATTENTION:Do not connect the transceiver to a PC before installing the virtual COM port driver.
+  Operating Environments
+  1. Operating System (OS)
+  Windows ® 7 (SP1 or later) (32-bit or 64-bit)
+  Windows ® 8.1 (RTM or later) (32-bit or 64-bit)
+  Windows ® 10 (Version 1607 (OS Build 14393.0) or later) (32-bit or 64-bit)
+  Notes:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  The .NET Framework 4.6 which is available for download from Microsoft download center must also be installed. (Windows ® 10 users do not need to install the .NET Framework.).
+  2. Processor
+  Faster than the recommended CPU for each OS.
+  3. System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4. Free Hard Drive Space
+  100 MB or more of free hard drive space.
+  5. Peripheral Devices
+  A display with resolutions higher than SXGA (1280 x 1024).
+  A keyboard and a mouse, or other pointing devices.
+  USB 2.0 port or Bluetooth function that conforms to SPP (Serial Port Profile).
+  Attention
+  Before starting to edit the data in the MCP-D74, you must first "Read" data from the transceiver. (The MCP-D74 must recognise the exact model type of the transceiver.) Writing data to the transceiver without reading the transceiver's exact model type, may result an error.
+  When you exchange the channel data between different model types such as "TH-D74A and TH-D74E", please use the MCP-D74's Import / Export function.(Please refer to the MCP-D74's help file for detail)
+  Turn the transceiver OFF before connecting it to a PC.
+  You cannot connect the TH-D74A/E to a PC COM port via an RS-232C cable.
+  Notes on usage
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVC KENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVC KENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be done by the user's own designation. The user shall take full responsibility for the use and effects of this software.
+  JVC KENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a call opportunity, caused by a failure or performance error of this software.
+  JVC KENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVC KENWOOD Corporation. While the media on which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVC KENWOOD Corporation.
+  Installing the MCP-D74
+  Extract the downloaded file "MCP-D74_V103.zip" into a designated folder.
+  In the designated folder, a folder labeled "MCP-D74_V103" will be created.
+  Execute the "setup.exe" in the folder labeled "MCP-D74_V103", and follow the instructions that appear on the display to install MCP-D74.
+  Notes:
+  The MCP-D74 does not operate properly when selecting other models; you must select the correct model.
+  The MCP-D74 automatically creates a data folder as "...\Documents\KENWOOD\MCP-D74".
+  Administrator privileges are required when installing the MCP-D74.
+  Uninstalling the MCP-D74
+  Select "MCP-D74" in "Uninstall a program" in the Control Panel and follow the instructions that appear on the display to uninstall the software. Or double-click "setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Notes:
+  Created files using the MCP-D74 are not deleted by uninstalling the software; you must manually delete any files that you created.
+  The MCP-D74 automatically creates a data folder as "...\Documents\KENWOOD\MCP-D74".
+  Administrative privileges are required to uninstall the MCP-D74.
+  Always exit the MCP-D74 before uninstalling the software.
+  Update History
+  Ver.1.03 (December 27, 2017)
+  The following symptom is revised.
+  An error might occur when reading a data file created by MCP-2A (*.mc2), MCP-4A (*.mc4), or MCP-6A (*.mc6).
+  Ver.1.02 (February 22, 2017)
+  The following feature is updated.
+  Enables "Insert" operations by right-clicking on the "Repeater List" and "Edit Repeater List File" screens.
+  The following symptom is revised.
+  Callsign field data in exported files using the ARRL TravelPlus for Repeaters may not be imported correctly.
+  Ver.1.01 (November 17, 2016)
+  The following symptom is revised.
+  Modified Repeater List data might not be stored to the TH-D74A/E correctly.
+  Ver.1.00 (September 16, 2016)
+  First Release
+  If you agree with the details listed above, click the following link to download the MCP-D74 software.
+  (The
+
+[arfcd74_e.html]
+  https://www.kenwood.com/i/products/info/amateur/arfcd74_e.html
+  TH-D74A/E Frequency Control Program ARFC-D74 Version 1.01
+  TH-D74A/E Frequency Control Program ARFC-D74 Version 1.01
+  Last updated : December 21, 2016
+  Welcome
+  Thank you for choosing the KENWOOD TH-D74A/E transceiver. By utilizing this software, you can enjoy more comfortable and more sophisticated communications with the TH-D74A/E transceiver.
+  About this software
+  ARFC-D74 is a software, with a connection between the TH-D74A/E transceiver and your PC, allowing you to control from your PC the receive frequency for operation in IF/Detect Output Mode by the transceiver.
+  This software and TH-D74A/E transceiver can be connected using a Micro-USB cable or the Bluetooth function.
+  About virtual COM port driver for the TH-D74
+  A virtual COM port driver needs to be installed onto the PC to use the ARFC-D74 ATTENTION:Do not connect the transceiver to a PC before installing the virtual COM port driver.
+  Operating Environments
+  1. Operating System (OS)
+  Windows ® 7 (SP1 or later) (32-bit or 64-bit)
+  Windows ® 8.1 (RTM or later) (32-bit or 64-bit)
+  Windows ® 10 (Version 1511 (OS Build 10586.0) or later) (32-bit or 64-bit)
+  Notes:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  The .NET Framework 4.6 which is available for download from Microsoft download center must also be installed. (Windows ® 10 users do not need to install the .NET Framework.).
+  2. Processor
+  Faster than the recommended CPU for each OS.
+  3. System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4. Free Hard Drive Space
+  100 MB or more of free hard drive space.
+  5. Peripheral Devices
+  A display with resolutions higher than SXGA (1280 x 1024).
+  A keyboard and a mouse, or other pointing devices.
+  USB 2.0 port or Bluetooth function that conforms to SPP (Serial Port Profile).
+  Attention
+  With this software, you cannot directly increment or decrement the receive frequency for reception by the TH-D74A/E transceiver while the transceiver is operative in AF Output Mode.
+  Since the software is for operation in IF/Detect Output Mode, the TH-D74A/E's Squelch is always opened while the software is connected to the TH-D74A/E.
+  Turn the transceiver OFF before connecting it to a PC.
+  You cannot connect the TH-D74A/E to a PC COM port via an RS-232C cable.
+  Notes on usage
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVC KENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVC KENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be done by the user's own designation. The user shall take full responsibility for the use and effects of this software.
+  JVC KENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a call opportunity, caused by a failure or performance error of this software.
+  JVC KENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVC KENWOOD Corporation. While the media on which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVC KENWOOD Corporation.
+  Installing the ARFC-D74
+  Extract the downloaded file "ARFC-D74_V101.zip" into a designated folder.
+  In the designated folder, a folder labeled "ARFC-D74_V101" will be created.
+  Execute the "setup.exe" in the folder labeled "ARFC-D74_V101", and follow the instructions that appear on the display to install ARFC-D74.
+  Note:
+  Administrator privileges are required when installing the ARFC-D74.
+  Uninstalling the ARFC-D74
+  Select "ARFC-D74" in "Uninstall a program" in the Control Panel and follow the instructions that appear on the display to uninstall the software. Or double-click "setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Notes:
+  Administrative privileges are required to uninstall the ARFC-D74.
+  Always exit the ARFC-D74 before uninstalling the software.
+  Update History
+  Ver.1.01 (December 21, 2016)
+  Improves stability of the Bluetooth connection.
+  Ver.1.00 (September 16, 2016)
+  First Release
+  If you agree with the details listed above, click the following link to download the ARFC-D74 software.
+  Download ARFC-D74 Version 1.01 (filename: ARFC-D74_V101.zip; file size : 22.1MB)
+  (The latest version includes all previous updates.)
+  Windows is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  .NET Framework is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  Global Site

@@ -1,0 +1,14 @@
+Product      : FT-891
+Category     : HF Transceivers/Amplifiers
+Official page: https://yaesu.com/product-detail.aspx?Model=FT-891&CatName=HF%20Transceivers/Amplifiers
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] FT-891 Update Firmware Information 12-26-22.pdf
+      official title: FT-891 Update Firmware Information 12-26-22
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-891%20Update%20Firmware%20Information%2012-26-22.pdf
+  - [software] FT-891_Firmware_Update_2022_12.zip
+      official title: FT-891 All current Firmware including the New Update Main, DSP and Panel 12/26/22
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-891_Firmware_Update_2022_12.zip
+  - [manual] FT-891_Firmware_Ver_Up_Manual_ENG_2212-C.pdf
+      official title: FT-891 Firmware Update Manual (2212-C)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-891_Firmware_Ver_Up_Manual_ENG_2212-C.pdf

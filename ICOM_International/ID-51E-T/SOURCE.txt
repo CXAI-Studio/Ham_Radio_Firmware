@@ -1,0 +1,33 @@
+Product      : ID-51E-T
+Download type: Cloning software
+Version      : Revision 1.00
+Release date : 2018/04/02
+Official page: https://www.icomjapan.com/support/firmware_driver/2443/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-346013-001.zip  <https://www.icomjapan.com/api/download.php?post_id=2443&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkZDRC0zNDYwMTMtMDAxLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  ID-51E-T
+
+[Version]
+  Revision 1.00
+
+[Update]
+  2018/04/02
+
+[Major changes]
+  New cloning software
+  This cloning software is only for the ID-51E-T.
+  Before downloading, thoroughly read the "ID-51PLUS2 Cloning Software Instruction" for installation details and requirements.
+
+[File Size]
+  3.53MB
+
+[File Type]
+  zip

@@ -1,0 +1,49 @@
+Product      : IC-9100/IC-9100M
+Download type: ファームウェア
+Version      : Release J3
+Release date : 2015/01/27
+Official page: https://www.icom.co.jp/support/drivers/4094/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 9100_firmup_release_j3.exe  <https://www.icom.co.jp/api/download.php?post_id=4094&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRjkxMDBfZmlybXVwX3JlbGVhc2VfajMuZXhl>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  IC-9100/IC-9100M
+
+[バージョン]
+  Release J3
+
+[公開日]
+  2015/01/27
+
+[主な変更点]
+  ・ＤＴＣＳ送信信号の変調波形を補正
+  (受信側で聞こえる不要な音が低減します。)
+
+[補足説明、注意]
+  ※ファームアップには、市販のUSBケーブル(ABタイプ)が必要です。
+  IC-9100の後面パネルにあるUSB端子に接続してファームウェアを書き換えできます。
+  ※ファームアップの内容によって、メモリーチャンネルや、セットモードの設定値を消去することがあります。そのため、ファームアップの前に、それらの内容を紙などに控えておくか、別売品のクローニングソフトウェア(CS-9100)をご使用になって、パソコンに保存することをおすすめします。
+  ※ファームアップ中は絶対に無線機やパソコンの電源を切ったり、USBケーブルを抜いたりしないでください。
+  ※ファームアップに必要な手順については、 こちら をご覧ください。
+  ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  734KB
+
+[形式]
+  exe
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> /support/manual/3150/
+  - こちら -> /support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-9100%7C&open=tab2&type=4&business=2#download_result

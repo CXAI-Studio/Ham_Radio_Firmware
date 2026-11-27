@@ -1,0 +1,239 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TS-2000
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TS2K_112.zip
+      official title: TS2K_112.zip : 761KB download
+      url: https://www.kenwood.com/i/products/info/amateur/image/TS2K_112.zip
+  - [programming software (MCP)] MCP2000_100.zip
+      official title: MCP-2000 Version 1.00 : MCP2000_100.zip 414KB download
+      url: https://www.kenwood.com/i/products/info/amateur/image/MCP2000_100.zip
+  - [software] ARCP2000_120.zip
+      official title: ARCP-2000 Version 1.20 : ARCP2000_120.zip 11.0MB download
+      url: https://www.kenwood.com/i/products/info/amateur/image/ARCP2000_120.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[pop_ts2000.html]
+  https://www.kenwood.com/i/products/info/amateur/pop_ts2000.html
+  TS-2000(X)/B2000 Firmware update information
+  TS-2000/TS-2000X/TS-B2000 Firmware update information
+  Last updated : July 28, 2015
+  The All-mode Multi-bander TS-2000 series firmware has been updated as follows. We are offering the firmware updating program to the TS-2000 series owners.
+  Updated item : (Version 1.11 1.12) [July 28, 2015]
+  Revises the following symptom.
+  1.
+  When using a single lever paddle, the internal electronic keyer occasionally generates extra dots or dashes.
+  Applicable models/units :
+  The firmware updating program is applicable for following models/units.
+  Models: TS-2000 K/E/E2, TS-B2000 K/E/E2, TS-2000X K/E
+  Serial numbers: From S/NO.208xxxxx through S/NO.B58xxxxx approx.
+  Notes
+  :
+  You can find the serial number imprinted on the rear panel, just below the ANT1 or ANT2 connector; it consists of an 8-digit number beginning with "S/NO."
+  :
+  You can check the firmware version of your TS-2000(X)/B2000 by following procedure. How to check the firmware version.
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows Vista ® (Service Pack 2 or later)(32-bit or 64-bit)
+  Windows ® 7 (Service Pack 1 or later) (32-bit or 64-bit)
+  Windows ® 8 (RTM or later) (32-bit or 64-bit)
+  Windows ® 8.1 (RTM or later) (32-bit or 64-bit)
+  Notes:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 10 and Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  1 MB or more of free hard drive space.
+  5.
+  Peripheral Devices
+  A display with resolutions higher than XGA (1024 x 768).
+  A keyboard and a mouse, or other pointing devices.
+  An RS-232C interface.(Corresponding to COM1 to COM20).
+  An RS-232C straight cable (D-SUB 9-pin female for the transceiver's COM port).
+  Usage Notes
+  Users are required to obtain a license from JVC KENWOOD Corporation, in writing, prior to redistributing this software on a personal web page or packet radio.
+  Users may not revise, change, translate, merge, de-compile, or reverse engineer the software.
+  The quality and performance of the software is not warranted for the applicability of any users. JVC KENWOOD Corporation shall not assume liability for any defects, nor warrant anything other than is expressly provided in the agreement. The selection and introduction of the products as well as the results there from shall be upon the liability of the users.
+  JVC KENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVC KENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVC KENWOOD Corporation.
+  This firmware updating program cannot read and write user data (menu items, memory channels).
+  We are offering the Memory Control Program MCP-2000 for this purpose.
+  When installing, running and uninstalling this program, you must have administrative privileges.
+  The downloaded program is only available for owners of the TS-2000/TS-2000X/TS-B2000.
+  Even if the program is downloaded, it cannot be used by owners of the Japanese models TS-2000S/SX/TS-2000V/VX.
+  Installation :
+  1.
+  Extract the downloaded file "TS2K_112.zip" into a designated folder.
+  In the designated folder, a folder labeled "TS2K_112" will be created.
+  2.
+  Execute the Setup.exe file within the folder to begin installation.
+  3.
+  Once installation begins, follow the instructions on the screen to continue the installation.
+  Updating:
+  Click to read the firmware updating procedure.
+  Uninstalling :
+  Select "TS-2000 Update" in "Uninstall a program" in the Control Panel and follow the instructions that appear on the display to uninstall the software.
+  If you agree with the details listed above, click the following link to download the firmware updating program.
+  (The latest version includes all previous updates.)
+  Latest update: TS-2000 Firmware Update Version 1.12 (July / 2015)
+  TS2K_112.zip : 761KB download
+  Windows Vista ® , Windows ® 7, Windows ® 8, Windows ® 8.1 and Windows logo are registered trademarks of Microsoft Corporation in the United States and other countries.
+  Global Site
+
+[mcp_download.html]
+  https://www.kenwood.com/i/products/info/amateur/mcp_download.html
+  TS-2000(X)/B2000 Firmware update information
+  TS-2000/TS-2000X/TS-B2000
+  Memory Control Program
+  MCP-2000 Version 1.00
+  Last updated : February 15, 2012
+  About this software
+  This software is for creating and editing data such as memory channels and menus on a PC by connecting the TS-2000(X)/B2000 to the PC by using an RS-232C straight cable.
+  Operating Environment
+  1.
+  Operating System (OS)
+  Windows ® XP (Service Pack 3 or later) (32-bit)
+  Windows Vista ® (Service Pack 2 or later)(32-bit or 64-bit)
+  Windows ® 7 (RTM or later) (32-bit or 64-bit)
+  Note:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 8.1, Windows ® 10, and Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  1MB or more of free hard drive space.
+  5.
+  Peripheral Devices
+  A display with resolutions higher than VGA (640 x 480).
+  A keyboard and a mouse, or other pointing devices.
+  An RS-232C interface.
+  An RS-232C straight cable with a 9-pin D-SUB female connector for the transceiver's COM port.
+  (When the PC has no RS-232C port, then use a USB-to-serial adapter.)
+  Attention
+  Before starting to edit the data in the MCP-2000, you must first "Read" data from the transceiver. (The MCP-2000 must recognize the exact model type of the transceiver.) Writing data to the transceiver without reading the transceiver's exact model type may result an error.
+  Data of the Auto-mode frequency points and the Satellite memory channels are not written to or read from the transceiver.
+  Turn the transceiver OFF before connecting it to a PC.
+  There is no help file for the software.
+  Notes on usage
+  Users are required to obtain an approval from JVC KENWOOD Corporation, in writing, prior to redistributing this software on a personal web page or packet radio.
+  Users are prohibited to assign, rent, lease, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVC KENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVC KENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be done by the user's own designation. The user shall take full responsibility for the use and effects of this software.
+  JVC KENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a call opportunity, caused by a failure or performance error of this software.
+  JVC KENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVC KENWOOD Corporation. While the media on which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVC KENWOOD Corporation.
+  Installing the MCP-2000
+  Extract the downloaded file "MCP2000_100.zip" into a designated folder. In the designated folder, a folder labeled "MCP2000_100" will be created.
+  Execute the MCP-2000 software by double-clicking the "Mcp_2000.exe" in the folder labeled "MCP2000_100".
+  Uninstalling the MCP-2000
+  Delete the folder labeled "MCP2000_100" manually using the Explorer or an alternative method.
+  This software does not modify the system registry parameters or system folder.
+  Update History
+  Ver.1.00 (February 15, 2012)
+  Supports COM1 through COM20.
+  Ver.0.00beta (February 16, 2000)
+  First release as a beta version.
+  If you agree with the details listed above, click the following link to download the MCP-2000 software.
+  MCP-2000 Version 1.00 : MCP2000_100.zip 414KB download
+  Windows ® XP, Windows Vista ® , Windows ® 7 and Windows logo are registered trademarks of Microsoft Corporation in the United States and/or other countries.
+  Global Site
+
+[arcp2000.html]
+  https://www.kenwood.com/i/products/info/amateur/arcp2000.html
+  KENWOOD Radio Control Program ARCP-2000
+  TS-2000/TS-2000X/TS-B2000
+  KENWOOD Radio Control Program
+  ARCP-2000 Version 1.20
+  Last updated : February 15, 2012
+  The ARCP-2000 radio control program has been updated to Ver.1.20. We are offering the latest version as a download (see below) to purchasers of the ARCP-2000.
+  Notes:
+  When you run this software for the first time, you must enter the license number (CD key) which comes with the ARCP-2000 retail package.
+  The license number will not be re-issued if it is lost or misplaced. Be sure to keep it in a safe place.
+  The latest version includes all previous updates.
+  Operating Environment
+  1.
+  Operating System (OS)
+  Windows ® XP (Service Pack 3 or later) (32-bit)
+  Windows Vista ® (Service Pack 2 or later) (32-bit or 64-bit)
+  Windows ® 7 (RTM or later) (32-bit or 64-bit)
+  Notes:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 8.1, Windows ® 10, and Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  100MB or more of free hard drive space.
+  5.
+  Peripheral Devices
+  A display with resolutions higher than SVGA (800 x 600).
+  A keyboard and a mouse, or other pointing devices.
+  RS-232C interface.
+  An RS-232C straight cable with a 9-pin D-SUB female connector for the transceiver's COM port.
+  (When the PC has no RS-232C port, then use a USB-to-serial adapter.)
+  Usage Notes
+  If you are remotely controlling the Transceiver using this software via a network such as the Internet, you must conform to the radio laws and relevant domestic laws of the country and/or area where the Transceiver and relevant equipment are installed.
+  If any problem occurs while you are remotely controlling the Transceiver and relevant equipment, the responsibility of finding a solution to the problem is left solely to the user who remotely control the Transceiver and relevant equipment.
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVCKENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVCKENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be made by the User's designation. The User shall take for the use and effects of this Software.
+  JVCKENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a calling opportunity caused by a failure or performance error of this Software.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installing the ARCP-2000
+  Extract the downloaded file "ARCP2000_120.zip" into a designated folder.
+  In the designated folder, a folder labeled "ARCP2000_120" will be created.
+  Execute the "Setup.exe" in the folder labeled "ARC2000_120", and follow the instructions that appear on the display to install the software.
+  Note:
+  Administrator privileges are required when installing the software.
+  To update ARCP-2000, execute the same procedure as used for installation, and follow the instructions that appear on the display to install the software. The latest update is written and installed over the currently installed program.
+  Uninstalling the ARCP-2000
+  Select "ARCP-2000" in "Uninstall a program" in the Control Panel and follow the instructions that appear on the display to uninstall the software. Or double-click "Setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Note:
+  Administrative privileges are required to uninstall the software.
+  Always exit ARCP-2000 before uninstalling the software.
+  Uninstalling the software removes the license number (CD key) data from the registry. When you reinstall the software, you must enter the license number again.
+  If you agree with the details listed above, click the following link to download the ARCP-2000 software.
+  (The latest version includes all previous updates.)
+  ARCP-2000 Version 1.20 : ARCP2000_120.zip 11.0MB download
+  Update History
+  Ver.1.20 (February 15, 2012)
+  Adds Windows Vista ® , Windows ® 7 compatibility.
+  Supports COM1 through COM20.
+  Ver.1.10 (July 12, 2002)
+  Adds Windows ® XP compatibility.
+  Supports COM1 through COM10.
+  Adds the new shortcut key for the Memory window.
+  Ver.1.02 (December 5, 2001)
+  Enables to update the received data displayed in the terminal window during continuous monitoring of packet data.
+  Improves visibility of the text data displayed in the terminal window.
+  Ver.1.01 (March 30, 2001)
+  Enables SUB frequency display direct entry for satellite mode.
+  Enables to change frequency by clicking the digits of the frequency display (Main & Sub) in satellite mode as well as in standard mode.
+  Enables to input 8 alphanumeric characters as a satellite memory channel name as indicated in the original specifications.
+  Revises the Mode indication error when calling up satellite memory.
+  Ver.1.00 (February 16, 2000)
+  First Release
+  Windows ® XP, Windows Vista ® , Windows ® 7 and Windows logo are registered trademarks of Microsoft Corporation in the United States and/or other countries.
+  Global Site

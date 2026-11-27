@@ -1,0 +1,485 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033\deflangfe1033{\fonttbl{\f0\fnil\fcharset0 Arial;}{\f1\fnil\fcharset2 Symbol;}}
+{\colortbl ;\red0\green0\blue255;\red0\green0\blue0;}
+{\*\generator Riched20 10.0.19041}{\*\mmathPr\mdispDef1\mwrapIndent1440 }\viewkind4\uc1 
+\pard\widctlpar\sb100\sa100\cf1\b\fs24 KPA1500 Firmware Release Notes\par
+
+\pard\nowidctlpar\par
+03.06 7/18/2025\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0\b0 Bugfix: ^APxx; response for antennas 10 thru 32 corrected.\par
+{\pntext\f1\'B7\tab}ATU status page shows frequency range of selected setting, e.g. 14020-14039.\cf1\b\par
+
+\pard\nowidctlpar\par
+03.05 6/26/2025 \par
+\par
+\cf0\b0 Discard TX frequency count on band change by KPA1500 band button or \b ^BN; \b0 command\par
+\cf1\b\par
+03.04 5/39/2025\par
+\par
+\cf0\b0 Add RADIO TYPE TTL for Yaesu FT-710. Like RADIO TYPE SERIAL, but inverted. The XCVR SERIAL port TX provides +5V DC.\par
+\par
+\cf1\b 03.03 6/11/2024\par
+\par
+\cf0 ^EM \b0 command accepts lower case "ab" for all band ATU memory erase.\cf1\b\par
+\par
+03.02 6/3/2024\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0\b0 Set SWR bypass from most recently loaded ATU setting in recall tunes\par
+{\pntext\f1\'B7\tab}Fix HiSWR retune regression introduced in 2.64\par
+{\pntext\f1\'B7\tab}Add \b ^ON/; \b0 toggle. If power is on, \b ^ON/; \b0 turns power off. If power is off, \b ^ON/; \b0 turns power on.\par
+
+\pard\nowidctlpar\cf1\b\par
+03.01 10/26/2023\par
+\cf0\b0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360 Display LCD antenna change message only if any of ANT3 thru ANT32 are enabled on the CURRENT band.\par
+{\pntext\f1\'B7\tab}Extend transient LCD message display time from 1.5 to 2.5 seconds.\par
+
+\pard\nowidctlpar\cf1\b\par
+03.00 9/26/2023\par
+\cf0\b0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b Save your existing version 2.xx configuration before installing this firmware, and restore that saved configuration should you revert to an earlier firmware version.\par
+{\pntext\f1\'B7\tab}The existing amplifier configuration is reset on first start after installing this firmware version. ATU settings are preserved. Use the KPA1500 Utility Configuration tab, Edit Configuration to review your configuration.\par
+{\pntext\f1\'B7\tab}\b0 Extend antenna numbering up to 32 antennas on each band. An external device may be used to inform KPA1500 of antenna changes by sending an \b ^AN \b0 command, or press the KPA1500 front panel ANTENNA button to advance through enabled antennas. ATU settings are stored and recalled by antenna number 1 through 32. Antennas 3 through 32 are routed through KPA1500 rear-panel "connector" ANT 1 or ANT 2. See \b ^AE \b0 (Antenna Enable) in the new KPA1500 V3 Programming Reference for details. \b\par
+{\pntext\f1\'B7\tab}\b0 The KPA1500 Utility configuration tab has not yet been extended to support these new antenna numbers; use the Utility command tester tab and KPA1500 V3 Programming Reference to enter new forms of \b ^AE \b0 (antenna enable), \b ^AM \b0 (ATU Mode), \b ^AN \b0 (change antenna), \b ^AP \b0 (preferred antenna), and \b ^EM \b0 (erase ATU settings).\b\par
+{\pntext\f1\'B7\tab}\b0 Extend ANTENNA PREFER and ATU MEM ERASE menu items; select the appropriate antenna by advancing through enabled antennas with the front panel ANTENNA button.\b\par
+{\pntext\f1\'B7\tab}\b0 A new LCD status page shows the currently selected antenna number, band, and antenna connector. If Antenna number 3-32 is selected, the ANT LEDs also show the antenna connector being used.\b\par
+{\pntext\f1\'B7\tab}\b0 Change the ANTENNA ENABLE menu item to ANT ENABL and show the antennas enabled on the current band (all those that fit within 16 characters).\b\par
+{\pntext\f1\'B7\tab}\b0 Each "bin" (frequency segment) now has room for 32 ATU settings. Use \b ^AB (\b0 ATU settings per bin) to limit the number of settings used for each antenna number. For example, if you have 8 enabled antenna numbers on a given band, it might be helpful to limit each antenna to use 2 or 4 ATU settings in each bin.\b\par
+{\pntext\f1\'B7\tab}\b0 Show antenna number in a transient LCD display on antenna changes, including connector number if antenna number 3 through 32 is selected. This display is not shown if antenna 3 through 32 are disabled on all bands; the ANT 1 and ANT 2 LEDs suffice.\b\par
+{\pntext\f1\'B7\tab}^DF \b0 response now shows count of unused ATU settings\b\par
+{\pntext\f1\'B7\tab}\b0 Allow ATU tuning to progress with lower transmit power when SWR is high\b\par
+
+\pard\nowidctlpar\cf1\par
+02.68 9/10/023\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Add TECH MODE diagnostic BAND LINES status page to show AUX connector BAND3, BAND2, BAND1, and BAND0 bits. See the BCD interface table on page 50 of the KPA1500 Owner's manual.\b\par
+{\pntext\f1\'B7\tab}\b0 Add diagnostics for band button presses, AUXBUS messages to K3/K4, and band line changes\b\par
+{\pntext\f1\'B7\tab}\b0 Increase "bin" size from 31 to 32 ATU settings\b\par
+{\pntext\f1\'B7\tab}^DF \b0 command response now shows number of unused ATU settings\b\par
+{\pntext\f1\'B7\tab}\b0 Resequence FAN SPEED DWELL menu item after FAN SPEED\b\par
+
+\pard\nowidctlpar\cf1\par
+02.67 6/27/2023\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Poll serial radios with IF;FT;FA;FB;  TS-890S and TS-990S respond differently when in split and TX than other Kenwood radios.\b\par
+
+\pard\nowidctlpar\cf1\par
+02.66 1/19/2023\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 ATU Settings / Bin applies to each antenna. ATU settings per bin 4 now means up to 4 ATU settings for ANT1 and up to 4 ATU settings for ANT2 may be stored in each bin.\b\par
+{\pntext\f1\'B7\tab}\b0 Bugfix: ATU HiSwr retune was not started in some situations\b\par
+{\pntext\f1\'B7\tab}\b0 Bugfix: \b ^FC; \b0 getter didn't respond\b\par
+
+\pard\nowidctlpar\cf1\par
+02.62 12/5/2022\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Process additional K4 AUXBUS messages\b\par
+{\pntext\f1\'B7\tab}\b0 Add Fan Control minimum speed commands: \b ^FC-; \b0 decreases min fan speed by 1\b , ^FC+; \b0 increases min fan speed by 1, \b ^FC/;\b0  reverts to prior minimum fan speed, and can be used as a toggle between two speeds.\b\par
+
+\pard\nowidctlpar\cf1\par
+02.60 11/13/2022\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Check LPF_VMON more frequently in Mode OPER\b\par
+{\pntext\f1\'B7\tab}\b0 Additional text on AUX INPUT status page to show exceptional status: LPF_VMON, TX INHIBIT, EXT ON, TUNE START\b\par
+{\pntext\f1\'B7\tab}\b0 Use VFWD vs VINP for freq count & SWR power threshold when PA is bypassed\b\par
+
+\pard\nowidctlpar\cf1\par
+02.59 12/20/2021\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Reduce ATU TUNE delay when BANDCHANGE->STBY is enabled\b\par
+
+\pard\nowidctlpar\cf1\par
+02.58 11/2/2021\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Support Microchip MCP79411 as well as NXP PCF8253 Real Time Clock/Calendar\b\par
+{\pntext\f1\'B7\tab}\b0 Avoid ATU IN LED blink on short QSY that doesn't cross a bin boundary\b\par
+{\pntext\f1\'B7\tab}\b0 Avoid ATU Tune when AH-4 Start is held down at amplifier power on\b\par
+{\pntext\f1\'B7\tab}\b0 Correct handling of Kenwood IF when XCVR is in split\b\par
+
+\pard\nowidctlpar\cf1\par
+02.56 8/24/2021\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Change +12V fault threshold from 13.2 to 13.6V\b\par
+{\pntext\f1\'B7\tab}\b0 Missing -12V supply (used solely for ALC) is now a soft fault\b\par
+{\pntext\f1\'B7\tab}\b0 Add \b ^TV \b0 command to pull down AH4 KEY (tip of TUNE connector) for a specified period up to 100000 mSec. \b ^TV300; \b0 pulls AH4 KEY down for approximately 300 mSec.\b\par
+
+\pard\nowidctlpar\cf1\par
+02.53 12/7/2020\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0\b0 RADIO POLL Yaesu transceivers with FT to determine TX VFO\b\par
+{\pntext\f1\'B7\tab}\b0 Correct evaluation of XIT offset in Flex IF message\b\par
+{\pntext\f1\'B7\tab}^AD \b0 returns the most recent non-zero attenuator reason rather than the current reason\b\par
+{\pntext\f1\'B7\tab}\b0 Improved diagnostic when input RF precedes KEY IN pull down\b\par
+{\pntext\f1\'B7\tab}\b0 Display RF power even if KEY IN is not asserted and forward power is low\b\par
+
+\pard\nowidctlpar\cf1\par
+02.48 09/22/2020\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0\b0 Bug fix: Not tracking K3 AUXBUS (bug introduced in 02.47)\b\par
+{\pntext\f1\'B7\tab}\b0 Bug fix: VFO tracking for Kenwood Memory channel when split\b\par
+
+\pard\nowidctlpar\cf1\par
+02.47 08/18/2020\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0\b0 Bug fix: Wrong LPF relay selected on transition between two bands that share the same Low Pass Filter (e.g. 60/40, 30/20).\b\par
+
+\pard\nowidctlpar\cf1\par
+02.46 07/24/2020\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0\b0 Bug fix: \b ^FL \b0 command sometimes had stale error, affected KPA1500 Remote\b\par
+{\pntext\f1\'B7\tab}\b0 Add Radio Type K4 with increased XCVR frequency resolution\b\par
+{\pntext\f1\'B7\tab}\b0 Switch LPF as required on every QSY, whether or not a band change, for in-band QSY with MARS frequencies\b\par
+{\pntext\f1\'B7\tab}\b0 Accept XCVR frequency CAT messages from Yaesu FT-450, FTDX3000, FTDX5000, FT-891, FT-991A, FTDX101MP, FTDX101D\b\par
+{\pntext\f1\'B7\tab}\b0 Accept Kenwood XCVR frequency CAT messages for Split with either TX VFO\b\par
+{\pntext\f1\'B7\tab}\b0 Accept Flex XCVR frequency CAT messages with XIT offset\b\par
+
+\pard\nowidctlpar\cf1\par
+02.38 11/4/2019 (Production 12/3/2019)\par
+\cf0\b0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360 Bug fix: fan speed was reduced too quickly during cool-down\b\par
+{\pntext\f1\'B7\tab}\b0 Switch to STBY if BAND CHANGE->STBY is enabled and the frequency (from XCVR or TX count) is below the amp's frequency range\b\par
+{\pntext\f1\'B7\tab}\b0 Reduce reflected power fault events when band or ATU settings change\b\par
+{\pntext\f1\'B7\tab}\b0 Reduce turn-off delay when XCVR KEY is used\b\par
+{\pntext\f1\'B7\tab}\b0 Wait longer after band change to inform K3 that KPA1500 has switched to STBY when BANDCHANGE->STBY is YES\b\par
+{\pntext\f1\'B7\tab}\b0 Skip ATU HiSWR retune if the current bin contains only the ATU setting that matches the ATU relays\b\par
+{\pntext\f1\'B7\tab}\b0 Added \b ^DA \b0 command to display current ATU frequency, relay settings, and bypass SWR. Get with \b ^DA; \b0 response is like\b\line ^DA10128 AN1 Side TX 280 nH (L05) 571 pF (C36) SWR Bypass 4.0;\par
+{\pntext\f1\'B7\tab}\b0 Add Tech Mode FAN SPEED DWELL menu item and \b ^DW \b0 command to set the time fans stay at a given speed after crossing a cool-down temperature threshold.\b\par
+{\pntext\f1\'B7\tab}\b0 Add Tech Mode BOOT BLOCK VERSION menu item and \b ^BV \b0 command to display the boot block firmware version. \b ^BV; \b0 response is like \b ^BV01.06;\par
+
+\pard\nowidctlpar\cf1\par
+02.27 7/17/2019 (Production 8/8/2019)\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0\b0 Reduce band line change detect period to avoid missing Xcvr frequency messages\par
+{\pntext\f1\'B7\tab}Defer startup PA inline to reduce chance of input power fault when K3 and amp are started together and keyed before K3 receives amp OPER\b\par
+{\pntext\f1\'B7\tab}\b0 ATU HiSWR retune on same frequency was unnecessarily constrained\par
+{\pntext\f1\'B7\tab}Reset time-to-fault on overdrive events whenever PA is bypassed, changes some PA current faults on band/antenna switch from hard to soft faults\b\par
+{\pntext\f1\'B7\tab}\b0 Add watchdog timer to TCP & UDP operations\b\par
+{\pntext\f1\'B7\tab}\b0 Fix WDT reset and occasional hang during power off\b\par
+{\pntext\f1\'B7\tab}\b0 Send \b ^ON0; \b0 during shutdown to USB Host & TCP client for KPA1500 Remote\b\par
+
+\pard\nowidctlpar\cf1\par
+2.17 3/31/2019 (Production 4/3/2019)\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Add Tech Mode PA CURR status page showing PA current to cA resolution\b\par
+{\pntext\f1\'B7\tab}\b0 Icom 160 meter frequency CI-V message was not parsed correctly\b\par
+{\pntext\f1\'B7\tab}\b0 Smooth LCD power and SWR display\b\par
+{\pntext\f1\'B7\tab}\b0 ATU improvements\b\par
+
+\pard\nowidctlpar\cf1\par
+02.10 3/5/2019 (Production 3/19/2019)\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Peak hold was stuck on highest LED in current transmission\b\par
+
+\pard\nowidctlpar\cf1\par
+02.09 2/24/2019 (Beta 3/1/2019)\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 ATU memory erase releases ATU relays\b\par
+{\pntext\f1\'B7\tab}\b0 Don't bypass PA on QSY if ATU relays don't change\b\par
+{\pntext\f1\'B7\tab}\b0 ATU recall tune on each XCVR frequency message, not just when frequency changes by more than a bin width\b\par
+{\pntext\f1\'B7\tab}\b0 Don't set OVR LED on faults that are not "overdrive", e.g. NO MATCH, supply voltages, temperature, etc\b\par
+
+\pard\nowidctlpar\cf1\par
+02.07 2/7/2019 (Beta 2/19/2019)\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0\b0 ATU changes to trade off slower speed for improved match\b\par
+{\pntext\f1\'B7\tab}\b0 Use PEAK HOLD for LCD status display of forward power & PA current\b\par
+{\pntext\f1\'B7\tab}\b0 Sometimes low order Power LED lit at startup\b\par
+{\pntext\f1\'B7\tab}\b0 Sometimes ANT and ATU LEDs weren't lighting at startup\b\par
+{\pntext\f1\'B7\tab}\b0 Menu items blink only the value being edited\b\par
+{\pntext\f1\'B7\tab}\b0 Start peak hold time at each transmission rather than last power peak (changed in 2.10)\b\par
+{\pntext\f1\'B7\tab}\b0 Cancel ATU tune started with \b ^PB \b0 with \b ^FE \b0 command, ATU TUNE or ATU MODE buttons\par
+{\pntext\f1\'B7\tab}Stop LCD edit menu value blink while UP or DOWN button is held\par
+{\pntext\f1\'B7\tab}Change \b ^PD \b0 (LED POWER DECAY) default to 32\par
+{\pntext\f1\'B7\tab}Show single peak power LED\par
+{\pntext\f1\'B7\tab}Don't blink OVR LED for ATU retune or band changes\b\par
+
+\pard\nowidctlpar\cf1\par
+02.02 01/10/2019 (Beta 1/10/2019)\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 LED SWR bar display power threshold, is now 25W in mode OPER, 3W in STBY\b\par
+{\pntext\f1\'B7\tab}\b0 Add LED POWER DECAY menu item and \b ^PDnnn; \b0 command to adjust LED power bar decay speed. Useful values seem to be between 16 and 64, default is 16 (should have been 32, see 02.03).\b\par
+{\pntext\f1\'B7\tab}\b0 Turn off OVR LED after fault reset\b\par
+{\pntext\f1\'B7\tab}\b0 Add command \b ^PB; \b0 to start an ATU retune that searches existing ATU settings for the current frequency and antenna and installs the best setting it can find. The search stops with SWR 1.0:1 or after trying all the available settings for the current frequency. The ATU SWR STOP threshold does not stop this search. \b ^PB \b0 is intended to help select the best of several nearly identical settings for an antenna whose stored ATU settings may vary depending on weather, direction, or high Q antennas whose best ATU setting varies with frequency within the frequency segment\b . ^PB; \b0 may be assigned to a program function key with the KPA1500 Utility, Configuration tab, Edit Configuration, PF Keys.\b\par
+
+\pard\nowidctlpar\cf1\par
+02.00 12/30/2018 (Production 1/3/2019)\par
+\cf0\par
+This is a required firmware update. Please install before further use of the KPA1500.\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360 Corrects a software timing issue that could, in some rare cases, damage the KPA1500 PA transistors on 160M\par
+{\pntext\f1\'B7\tab}\b0 T/R improvements in fault scenarios\b\par
+{\pntext\f1\'B7\tab}\b0 Add \b ^PWK \b0 getter for peak forward power\b\par
+{\pntext\f1\'B7\tab}\b0 Remove \b ^FP \b0 command, always use new fan speed profile\b\par
+{\pntext\f1\'B7\tab}\b0 Remove PA gain tests during keying transitions\b\par
+{\pntext\f1\'B7\tab}\b0 Relax the 50V low voltage test to accommodate generator operation\par
+{\pntext\f1\'B7\tab}Avoid ATU retune with stale TX frequency count\par
+{\pntext\f1\'B7\tab}Note regarding RF IN, NO KEY IN LCD message:\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720 If your transceiver provides RF after KEY IN is raised, and you see RF IN, NO KEY IN, use the menu item T/R ADDED TIME (tech mode) to slightly extend Transmit to Receive timing by a few milliseconds\par
+{\pntext\f1\'B7\tab}RF IN, NO KEY IN is expected if amplifier KEY IN is interrupted by a device such as an N8LP SteppIR Tuning Relay\par
+
+\pard\nowidctlpar\cf1\b\par
+01.87 10-15-2018 (Production 11/7/2018)\par
+\par
+\cf0 New Features\cf1\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Add UDP command server. Accepts just one KPA1500 command per input packet. UDP, TCP, USB Host and XCVR SERIAL HOST may operate concurrently. Only one TCP client may be connected, but several clients may use UDP.\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Add Tech mode XCVR SERIAL LOOP menu item and \b ^XL \b0 command for loopback diagnostic testing of 3.5mm XCVR SERIAL RS-232 port. Use a shorting plug (tip to ring). Configure serial port as RS-232 (RADIO TYPE other than Icom). Navigate to XCVR SERIAL LOOP menu item, hold EDIT, and tap UP to start loopback testing. The bottom LCD line shows the last 5 characters sent and the last 5 characters received. Once a full symbol set pass is complete (95 printable ASCII characters), the bottom line shows OK if the last 95 received characters match those sent. SERIAL PORT SPEED XCVR may be changed while the test is running.\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Changed temperatures for fan speeds:\b\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 On 160 thru 10 meters, fans increase speed at 50, 70, 80, 87, and 95 degrees, and slow at 40, 55, 75, 81, and 88 degrees.\par
+{\pntext\f1\'B7\tab}On 6 meters the fans increase speed at 40, 50, 65, 80, and 90 degrees and slow at 35, 41, 51, 66, and 81 degrees.\par
+{\pntext\f1\'B7\tab}New serial command \b ^FP0; \b0 can be entered in the KPA1500 Utility command tester to revert to previous fan profile, which sped up at 60, 70, 78, 85, and 90 degrees and slowed at 57, 67, 75, 82, and 87 degrees. \b ^FP1; \b0 selects the "new" fan speed profile, \b ^FP0; \b0 selects the "old" fan speed profile.\b\par
+
+\pard\nowidctlpar\par
+Bug Fixes and General Enhancements\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Add client host name to DHCP request packet, KPA1500_xxxx, where xxxx is the amp's serial number. This might be visible in some router's admin management pages.\b\par
+{\pntext\f1\'B7\tab}\b0 RADIO TYPE and XCVR SERIAL HOST can be changed without power cycle \b\par
+{\pntext\f1\'B7\tab}\b0 RADIO TYPE BCD shouldn't send AUXBUS messages\b\par
+{\pntext\f1\'B7\tab}\b0 Revert a change that broke FANticipator\b\par
+{\pntext\f1\'B7\tab}\b0 Improve power ON button handling\b\par
+{\pntext\f1\'B7\tab}\b0 Change ATU frequency from TX frequency even if TX frequency hasn't changed. XCVR frequency may have moved ATU.\b\par
+{\pntext\f1\'B7\tab}\b0 Ignore XCVR frequency changes when KEY IN is pulled down\b\par
+
+\pard\nowidctlpar\cf1\par
+01.78 8-30-2018 (Beta on 9/19/2018)\cf0\b0\par
+\b\par
+New Features\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Add PEAK HOLD menu item and \b ^PH \b0 command. LED "power bar" peak hold time may be set between 0.1 and 9.9 seconds.\b\par
+{\pntext\f1\'B7\tab}\b0 CI-V support for older Icom transceivers that send "operating frequency" but not "TX frequency". KPA1500 may retune ATU on TX/RX transition if split is wide and ATU settings are different.\b\par
+
+\pard\nowidctlpar\par
+Bug Fixes and General Enhancements\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Change ATTEN RELEASE menu item from 1400-5000 mSec to 1.4 to 5.0 seconds. Default unchanged from 3 seconds.\b\par
+{\pntext\f1\'B7\tab}\b0 Add intermittent tone alarm for "soft" (Overdrive) faults. \b ^SP \b0 command and ALARM TONE menu item choose between ALARM TONE OFF, steady tone for FAULT (the default), intermittent tone for OVR, or both.\b\par
+{\pntext\f1\'B7\tab}\b0 Write "soft fault" (overdrive) events to fault log\b\par
+{\pntext\f1\'B7\tab}\b0 Wake on LAN bug fix to improve reliability of KPA1500 Remote program's Power ON.\b\par
+
+\pard\nowidctlpar\par
+\cf1 01.72 8-2-2018 (Beta on 8/23/2018)\cf0\b0\par
+\b\par
+New Features\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Wake on LAN capability to switch amplifier on via Ethernet with a "magic packet" containing the KPA1500's MAC address\b\par
+{\pntext\f1\'B7\tab}\b0 Tech mode NET WAKE on LAN menu item and \b ^WL \b0 command\b\par
+
+\pard\nowidctlpar\par
+Bug Fixes and General Enhancements\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Add tech mode VOLTS menu item to display the 5, 10, 12, -12, and 52 volt supply voltages\b\par
+{\pntext\f1\'B7\tab}\b0 Add \b ^EB \b0 command, e.g\b . ^EB 14125; \b0 to erase a single ATU bin (frequency segment) for the current antenna\b\par
+{\pntext\f1\'B7\tab}^DF; \b0 without explicit frequency shows ATU settings for the current frequency\b\par
+{\pntext\f1\'B7\tab}\b0 Reset fault with Mode OPER button press\b\par
+{\pntext\f1\'B7\tab}\b0 ATU HiSWR retune rearranges ATU settings in the bin so most recently used setting is found first next time\b\par
+{\pntext\f1\'B7\tab}\b0 ATU memory searches full frequency range rather than just amateur bands (for MARS ops)\b\par
+{\pntext\f1\'B7\tab}\b0 Change fault text messages for 50V supply to 52V\b\par
+
+\pard\nowidctlpar\cf1\par
+01.64 7-12-2018\par
+\cf0\par
+New Features\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Support for MARS operation. Frequency restraints have been removed except 26-28 MHz as required by an FCC rule\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Support for Elecraft Remote Software, ver 1.0.4.0\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Overdrive (OVR LED) event details are now displayed on LCD for faster diagnosis\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Support for PF1 and PF2 buttons:\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 Use KPA1500 Utility (1.18.6.20 or later), Configuration, Edit Configuration, PF Keys or the new \b ^PF \b0 command to enter command text.\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 Hold the KPA1500 Mode button to "execute" the \b ^PF1 \b0 command string\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 Hold the KPA1500 Antenna button to "execute" the \b ^PF2 \b0 command string\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 XCVR SERIAL Port now supports KPA1500 Command Reference commands for control applications. Use the XCVR SERIAL HOST menu item to enable.\b\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 May not be used concurrently with transceiver frequency from transceiver \b\par
+{\pntext\f1\'B7\tab}\b0 Firmware installation is only through the USB HOST connector\b\par
+{\pntext\f1\'B7\tab}\b0 The XCVR SERIAL port cannot be used to turn the amplifier on\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Additional programming reference commands, see KPA1500 Programmers Reference version 1.63 for details\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720 ^AB \b0 (ATU settings per Bin)\b\par
+{\pntext\f1\'B7\tab}^DT \b0 (LCD Text)\b\par
+{\pntext\f1\'B7\tab}^FS \b0 (current fan speed)\b\par
+{\pntext\f1\'B7\tab}^LQ \b0 (LED Status)\b\par
+{\pntext\f1\'B7\tab}^OC \b0 (overdrive reason)\b\par
+{\pntext\f1\'B7\tab}^PF \b0 (program function key "macro" text)\b\par
+{\pntext\f1\'B7\tab}^XH \b0 (XCVR SERIAL HOST)\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 The FAN SPEED menu item now shows current fan speed as well as minimum fan speed.\b\par
+
+\pard\nowidctlpar\par
+Bug Fixes and General Enhancements\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Compensate for an effect that caused SWR display to be too high\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Increase RF Input and Reflected power limits and time to fault\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Increase the time for you to respond to moderate overdrive:\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 Increase from 3 to 10 seconds for constant carrier\b\par
+{\pntext\f1\'B7\tab}\b0 Up to 20 seconds for SSB and CW modes\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Improve ATU Full Search and HiSWR retune speed:\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720 The number of stored ATU settings per bin (frequency segment) may now be set from a range of 1 to 31 on a per band basis. This can be used to limit ATU HiSWR retune examination of stale ATU settings when there are few externally switched antennas\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720 Use KPA1500 Utility (1.18.6.29 or later), Configuration, Edit Configuration, ATU Settings/Bin or the ATU SETTINGS/BIN menu item to configure\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Correct handling of Kenwood frequency responses when polled by an external logging program\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Reduce LED SWR flashing during RF power ramp up\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Correct an occasional LCD display of 1W when not transmitting\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Correct responses to commands\~\b ^AL, ^VI, ^WS\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Change the temperature points at which the RF Deck fans are switched in. This does not change the Power Supply's fan speeds.\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 Prior settings: 60, 65, 70, 75, 80 degrees\b\par
+{\pntext\f1\'B7\tab}\b0 New settings: 60, 70, 78, 85, 90 degrees\b\par
+
+\pard\nowidctlpar\cf1\par
+01.40 3-30-2018\par
+\cf0\par
+New Features\par
+\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Owners of K3/K3S models may use the KPA1500 ATU TUNE button to start a Full Search Tune and key the transceiver when RF is needed\b\line\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 Requires K3 MCU version 05.63 or later\b\par
+{\pntext\f1\'B7\tab}\b0 The K3/K3S must be connected to the KPA1500 with the KPAK3AUX cable kit or the E850463 cable\b\par
+{\pntext\f1\'B7\tab}\b0 The KPA1500 ATU XCVR KEY menu item must be ON\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Bypass power amplifier when RF input arrives before or after KEY IN\b\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li720\b0 Use T/R Added Time menu item if exciter continues to send RF after KEY IN is raised. This may occur if the key line hasn't been connected, or an interrupter (e.g. N8LP SteppIR Tuning Relay) breaks the key line and RF arrives, or exciter continues to provide RF after raising KEY IN\par
+
+\pard\nowidctlpar\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360 You can inspect ATU memories stored after a successful Full Search Tune. Use the \b ^DF \b0 command (e.g. \b ^DF 14125;\b0 ) from the KPA1500 Utility Command Tester. The \b ^DF \b0 response shows ATU settings (nH and pF, Bypass SWR) \b\par
+
+\pard\nowidctlpar\cf1\par
+
+\pard\widctlpar\sb100\sa100\cf0 Bug Fixes and General Enhancements\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\fi-360\li360\sb100\sa100\b0 T/R timing improvements for fault handling and hot switch from STBY to OPER\par
+{\pntext\f1\'B7\tab}Frequency counter stability improvements\par
+{\pntext\f1\'B7\tab}Speed up ATU HiSWR RETUNE\par
+{\pntext\f1\'B7\tab}Add current ATU setting to fault entry. Operators can now see the ATU settings associated with an entry in the Fault Log.\b\par
+
+\pard\nowidctlpar\cf1\par
+01.28 3-14-2018\par
+\cf0\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\b0 Frequency counter stability improvements\b\par
+{\pntext\f1\'B7\tab}\b0 ATU HiSWR RETUNE menu item and \b ^HS \b0 command are now per-band\b\par
+{\pntext\f1\'B7\tab}\b0 PHY (Ethernet LAN) interrupt no longer turns on power\b\par
+
+\pard\nowidctlpar\cf1\par
+01.18 1-28-2018\par
+\cf2\par
+
+\pard{\pntext\f1\'B7\tab}{\*\pn\pnlvlblt\pnf1\pnindent0{\pntxtb\'B7}}\nowidctlpar\fi-360\li360\cf0 ^FR \b0 getter now responds with frequency as provided by transceiver (AUXBUS, CI-V, XCVR serial) or \b ^FR \b0 setter\b\par
+{\pntext\f1\'B7\tab}\b0 Add static TCP/IP address capability\b\par
+{\pntext\f1\'B7\tab}\b0 Add \b ^CP \b0 to get or set KPA1500 TCP/IP command server port number\b\par
+{\pntext\f1\'B7\tab}\b0 Smooth out values shown on KPA1500 Utility Operate page\b\par
+{\pntext\f1\'B7\tab}\b0 Some status pages and menu items are shown only in TECH MODE\b\par
+
+\pard\widctlpar\sb100\sa100\b0\par
+
+\pard\widctlpar\sa160\sl252\slmult1\par
+}
+ 

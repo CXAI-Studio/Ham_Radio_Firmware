@@ -1,0 +1,5 @@
+[001/001] SmartSDR_v2.10.1_Installer.exe
+	Size:	78,163,720
+	CRC-32:	11FFA2DC
+	MD-5:	1a33c3c6c973c353adf082da8db751ba
+-------------------- FILE SIGNATURE COMPLETE --------------------

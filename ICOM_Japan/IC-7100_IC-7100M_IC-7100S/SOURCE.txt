@@ -1,0 +1,55 @@
+Product      : IC-7100/IC-7100M/IC-7100S
+Download type: ファームウェア
+Version      : Release J6
+Release date : 2024/12/06
+Official page: https://www.icom.co.jp/support/drivers/8201/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7100_firmup_release_j6.zip  <https://www.icom.co.jp/api/download.php?post_id=8201&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkY3MTAwX2Zpcm11cF9yZWxlYXNlX2o2LnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  IC-7100/IC-7100M/IC-7100S
+
+[バージョン]
+  Release J6
+
+[公開日]
+  2024/12/06
+
+[主な変更点]
+  Release J5からの変更点
+  ・製造工程上の変更 (通常の動作に変更はありません。)
+
+[補足説明、注意]
+  ※ファームウェア書き換えの前に
+  ・「IC-7100/IC-7100M/IC-7100S～ファームアップについて～」をご覧ください。 こちらのページからダウンロード してください。
+  ・設定データを SD カードに保存してください。または、別売品のクローニングソフトウェア（CS-7100）を使用して、パソコンに保存してください。
+  ファームウェアの書き換えにより、設定データが消去されることがあります。
+  ※ファームウェアの書き換えには、無線機に付属のUSB ケーブル（A-miniB タイプ）を使用します。
+  ※無線機をパソコンに接続する前に、USB ドライバーをインストールしてください。USB ドライバーの最新版は、 こちらのページからダウンロード してください。
+  ※なお、ファームウェアの書き換え中は絶対に無線機やパソコンの電源を切ったり、USB ケーブルを抜いたりしないでください。
+  ※Release J6 のファームウェアの書き換えでバージョン情報の数字が下記のとおりになります。
+  ・ CPU M: 1.12
+  ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+  お使いになっている無線機のファームウェアバージョンによっては、無線機本体と前面パネル(コントローラー)の両ファームウェアの書き換えが必要になる場合があります。そのため、ファームウェアの書き換えをご依頼いただく場合は、必ず前面パネル(コントローラー)とセットでご依頼ください。
+
+[容量]
+  2.58MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちらのページからダウンロード -> https://www.icom.co.jp/support/manual/3290/
+  - こちらのページからダウンロード -> https://www.icom.co.jp/support/drivers/3611/
+  - こちら -> https://www.icom.co.jp/support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-7100S%7CIC-7100M%7CIC-7100%7C&open=tab2&type=4&business=2#download_result

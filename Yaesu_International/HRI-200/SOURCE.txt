@@ -1,0 +1,32 @@
+Product      : HRI-200
+Category     : WIRES Internet Linking
+Official page: https://yaesu.com/product-detail.aspx?Model=HRI-200&CatName=WIRES%20Internet%20Linking
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] HRI-200_Reference_Manual_for_DR-1X_XE(MAIN Firmware_Ver_1_10Q)_1907-E.pdf
+      official title: HRI-200 Reference Manual for DR-1X/XE (MAIN firmware V1.10Q) 1907-E
+      url: https://yaesu.com/Files/451D7430-C9DC-65ED-A634186CE87D2F4D/HRI-200_Reference_Manual_for_DR-1X_XE(MAIN%20Firmware_Ver_1_10Q)_1907-E.pdf
+  - [manual] WIRES-X_Software_Ver_Up_Manual_ENG.pdf
+      official title: WiRES-X Software Ver Up Manual ENG
+      url: https://yaesu.com/Files/451D7430-C9DC-65ED-A634186CE87D2F4D/WIRES-X_Software_Ver_Up_Manual_ENG.pdf
+  - [software] HRI-200_ver101(ENG).zip
+      official title: WIRES-X Connection kit HRI-200 Firmware (Ver. 1.01) 2015 & Older Only
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/HRI-200_ver101(ENG).zip
+  - [manual] WiRES-X PC Software Update Information 03-17-26.pdf
+      official title: WiRES-X PC Software Update Information 03-17-26)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/WiRES-X%20PC%20Software%20Update%20Information%2003-17-26.pdf
+  - [software] wiresmon-x1010en.zip
+      official title: WiRES-X Remote Monitor Software (Ver.1.010)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/wiresmon-x1010en.zip
+  - [software] wiresmon-x2000en.zip
+      official title: WiRES X Remote Monitoring Software for WiRES-X v.2 and above only
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/wiresmon-x2000en.zip
+  - [manual] WiRES-X PC Software Update Information 03-17-26.pdf
+      official title: WiRES-X PC Software Update Information 03-17-26)
+      url: https://yaesu.com/Files/BB2A96CD-1018-01AF-FAAE1B090D458A7B/WiRES-X%20PC%20Software%20Update%20Information%2003-17-26.pdf
+  - [software] wx1570en.zip
+      official title: Archive WIRES-X PC Software Ver. 1.570en
+      url: https://yaesu.com/Files/BB2A96CD-1018-01AF-FAAE1B090D458A7B/wx1570en.zip
+  - [software] wx2010en.zip
+      official title: WiRES X PC Software Ver. 2.010
+      url: https://yaesu.com/Files/BB2A96CD-1018-01AF-FAAE1B090D458A7B/wx2010en.zip

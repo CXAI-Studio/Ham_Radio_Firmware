@@ -1,0 +1,43 @@
+Product      : RC-28
+Download type: ファームウェア
+Version      : Version 1.02
+Release date : 2017/10/27
+Official page: https://www.icom.co.jp/support/drivers/3467/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Rc-28_firmup_v102.zip  <https://www.icom.co.jp/api/download.php?post_id=3467&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRlJjLTI4X2Zpcm11cF92MTAyLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  RC-28
+
+[バージョン]
+  Version 1.02
+
+[公開日]
+  2017/10/27
+
+[主な変更点]
+  IC-7610/IC-7610Mに接続したとき、まれにRC-28のメインダイヤルが動作しなくなることがある現象を改善。
+  (RS-BA1をご使用になる場合は、RS-BA1 Version 1.4以降をご使用ください。最新版は こちら からダウンロードしてください。)
+
+[補足説明、注意]
+  ※アップデート方法について
+  ダウンロードされたファイル(RC-28_firmup_v102.zip)を解凍後、生成されたフォルダー内の‘RC-28_fu_102.exe’を実行して、その後の画面に表示される指示に従って更新してください。
+
+[容量]
+  79KB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> /support/drivers/3495/
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-7610%7CIC-7851%7CRS-BA1%7CRS-R8600%7CRS-BA1+Version2%7CRC-28%7C&open=tab2&type=4&business=2#download_result

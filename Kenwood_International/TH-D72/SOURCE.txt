@@ -1,0 +1,208 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TH-D72
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TH-D72_Main_V110E.zip
+      official title: TH-D72_Main_V110E.zip : 1.28MB download
+      url: https://www.kenwood.com/i/products/info/amateur/th_d72/files/TH-D72_Main_V110E.zip
+  - [software] M4A104.zip
+      official title: Download MCP-4A Version 1.04 (filename: M4A104.zip; file size : 5.42MB)
+      url: https://www.kenwood.com/i/products/info/amateur/download/M4A104.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[th_d72/thd72_main_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/th_d72/thd72_main_update_e.html
+  TH-D72A/E Main firmware update information
+  TH-D72A/E
+  Main firmware update information
+  Last updated : August 26, 2020
+  The TH-D72A/E main firmware has been updated from Version 1.09 to Version 1.10 as follows.
+  We are offering the firmware updating program to the TH-D72A/E owners.
+  You can update the TH-D72A/E main firmware by connecting the TH-D72A/E to the PC by using a USB cable supplied with the TH-D72A/E.
+  About virtual COM port driver
+  A virtual COM port driver needs to be installed onto the PC to use the firmware updating program with a USB cable.
+  ATTENTION:Do not connect the transceiver to a PC using a USB cable before installing the virtual COM port driver.
+  Updated item : (Version 1.09 1.10) [August 26, 2020]
+  The following feature is updated.
+  1.
+  Enables display of the model name "FTM-300D" when received an APRS position packet from the Yaesu FTM-300DR/E.
+  Updated items : (Version 1.08 1.09) [June 26, 2019]
+  The following features are updated.
+  1.
+  Enables decoding of standard APRS telemetry format.(Displays telemetry packets sent from the PSAT2 .)
+  2.
+  Enables display of the model name "FT3D" when received an APRS position packet from the Yaesu FT3DR/E.
+  Updated item : (Version 1.07 1.08) [October 31, 2016]
+  The following feature is updated.
+  1.
+  Enables display of the model names "TH-D74", "FT2D", "FTM-100D" when received APRS position packets from the KENWOOD TH-D74A/E, and the Yaesu FT2DR/E, FTM-100DR/E.
+  Updated items : (Version 1.06 1.07) [January 29, 2015]
+  The following features are updated.
+  1.
+  While charging the battery pack via the DC-IN jack, "Charging" appears on the front panel LCD instead of lighting the top panel LEDs to reduce power consumption.
+  2.
+  Enables display of the model names "FT1D" and "FTM-400D" when received APRS position packets from the Yaesu FT1DR/E and the FTM-400DR/E.
+  Updated item : (Version 1.05
+  1.06)
+  [July 31, 2012]
+  The following feature is updated.
+  1.
+  When distance to the target point or the received station is less than 1(mile/km/nm), displays two decimal places.
+  Updated items : (Version 1.04
+  1.05)
+  [November 30, 2011]
+  The following features are updated.
+  1.
+  Adds the Menu No.3Q2:[APRS]-[Auto-Reply]-[Delay Time] as a new function.
+  When you receive an APRS message, operating the transceiver during the delay time will cancel sending an auto-reply message.
+  You can set the delay time to "0 sec", "10 sec" (default), or "30 sec". Setting to "0 sec" sends an auto-reply message without delay time the same as before updating the firmware.
+  2.
+  Adds characters "AA:" which means "Auto Answer" at the beginning of auto-reply messages' text following the recommendation in the APRS SPEC Addendum 1.1 .
+  3.
+  Changes the name of the Menu No.3T1:[APRS]-[Sound]-[TX Beep (Beacon)] to [TX Beep], and enables the output of a beep sound when transmitting an auto-reply message as well as a beacon (position packet).
+  4.
+  Adds "Edit" function in the APRS message menu. It enables editing of the destination callsign and sentences in received or sent messages and resend.
+  5.
+  Due to adding the "Edit" function above, disables automatic quotation when using "Reply" function.
+  6.
+  Adds the Menu No.13A:[RADIO]-[TX/RX]-[TOT](Time-out Timer).
+  You can set the length of time the transceiver can continue to transmit to "0.5 min","1.0 min","1.5 min", "2.0 min", "2.5 min", "3.0 min", "3.5 min", "4.0 min", "4.5 min", "5.0 min", or "10.0 min". The default setting is "10.0 min" the same as the fixed value before updating the firmware.
+  This update changes the TH-D72A's Menu No.13A (WX Alert) and 13B (Auto WX Scan) to Menu No.13B (WX Alert) and 13C (Auto WX Scan).
+  *
+  Due to the updates above, the
+  Memory Control Program MCP-4A also has been updated to Ver.1.03.
+  The following symptom is revised.
+  1.
+  Voice Alert function might not work correctly after pressing [TNC].
+  Updated items : (Version 1.03
+  1.04)
+  [August 26, 2011]
+  The following symptoms are revised.
+  1.
+  When the Menu No.3H0 (PacketPath - Type) is set to "Others", packet path may not be sent correctly while moving.
+  2.
+  When pressing [PTT] while in My Position / GPS satellite information or APRS station list display mode, pressing [MENU] - [>OK] may not transmit DTMF code.
+  Updated items : (Version 1.02
+  1.03)
+  [June 30, 2011]
+  The following features are updated.
+  1.
+  Enables the disipay of GPS satellite information (Sky view and Satellite signal-strength bars) even when the "iGPS" icon is not blinking.
+  2.
+  When pressing [MARK] while in Mark Waypoint list display mode, returnes to the original display.
+  3.
+  When pressing [>OK] while "My Position" or "My Message" is blinking, if the digipeater's position data exists in station list, displays the station information page 4.(Distance and direction to the digipeater).
+  The following symptoms are revised.
+  1.
+  When the Menu No.180 is set to "F.Lock", holding [A/B]-CLR key down may not work correctly.
+  2.
+  When pressing [MSG] to enter a message, might not initialize the keypad character entry.
+  3.
+  When receiving a packet while changing the tranceiver's settings, the LCD display might not indicate the actual status correctly.
+  4.
+  While the operation band is busy, cannot transmit by pressing [PTT] on rare occasions.
+  Updated items : (Version 1.01
+  1.02)
+  [February 28, 2011]
+  The following features are updayted.
+  1.
+  When the operating band is the same as the data band, enables switching between Dual band mode and Single band mode even if the APRS Lock function is activated.
+  2.
+  When the operation band is changed in Single band mode, enables backup of the data band status parameters such as "APRS mode, PACKET mode, Off".
+  The following symptoms are revised.
+  1.
+  Extra characters might be displayed after the pasted-in user phrases.
+  2.
+  When the operation band is changed in Single band mode, enables backup of the data band status parameters such as "APRS mode, PACKET mode, Off".
+  3.
+  When "dd°mm’ss.s"is selected for the position unit, the figures of "ss" displayed might be different from the actual position data.
+  4.
+  In the Waypoint data sentences from the COM port
+
+[mcp4a_e.html]
+  https://www.kenwood.com/i/products/info/amateur/mcp4a_e.html
+  TH-D72A/E Memory Control Program MCP-4A Version 1.04
+  TH-D72A/E
+  Memory Control Program
+  MCP-4A Version 1.04
+  Last updated : March 29, 2013
+  Welcome
+  Thank you for choosing the KENWOOD TH-D72A/E transceiver. By utilizing this software, you can enjoy the versatility of the TH-D72A/E transceiver through the memory channel management or edit functions.
+  About this software
+  You can use the MCP-4A to create data such as memory channels and menus on a PC by connecting the TH-D72A/E to the PC by using a USB cable supplied with the TH-D72A/E.
+  The MCP-4A can retrieve memory channel frequencies by opening ([File] → [Open]) data files which are created by the following KENWOOD Memory Control Programs. Click to see the details .
+  About virtual COM port driver
+  A virtual COM port driver needs to be installed onto the PC to use the MCP-4A with a USB cable.
+  ATTENTION:Do not connect the transceiver to a PC using a USB cable before installing the virtual COM port driver.
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows ® XP (Service Pack 3 or later) (32-bit)
+  Windows Vista ® (Service Pack 2 or later)(32-bit or 64-bit)
+  Windows ® 7 (RTM or later) (32-bit or 64-bit)
+  Notes:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 8.1, Windows ® 10, and Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  30 MB or more of free hard drive space.
+  5.
+  Runtime
+  Microsoft .NET Framework 3.5 (includes .NET 2.0 and 3.0).
+  6.
+  Peripheral Devices
+  A display with resolutions higher than XGA (1024 x 768).
+  A keyboard and a mouse, or other pointing devices.
+  USB 2.0 interface.
+  Attention
+  Before starting to edit the data in the MCP-4A, you must first "Read" data from the transceiver. (The MCP-4A must recognise the exact model type of the transceiver.) Writing data to the transceiver without reading the transceiver's exact model type, may result an error.
+  When you exchange the channel data between different model types such as "TH-D72A and TH-D72E", please use the MCP-4A's Import / Export function.(Please refer to the MCP-4A's help file for detail)
+  Turn the transceiver OFF before connecting it to a PC.
+  You cannot connect the TH-D72A/E to a PC COM port via an RS-232C cable.
+  Notes on usage
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVCKENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVCKENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be done by the user's own designation. The user shall take full responsibility for the use and effects of this software.
+  JVCKENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a call opportunity, caused by a failure or performance error of this software.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation. While the media on which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installing the MCP-4A
+  Extract the downloaded file "M4A103.zip" into a designated folder.
+  In the designated folder, a folder labeled "M4A103" will be created.
+  Execute the "setup.exe" in the folder labeled "M4A103", and follow the instructions that appear on the display to install MCP-4A.
+  Notes:
+  The MCP-4A does not operate properly when selecting other models; you must select the correct model.
+  The MCP-4A automatically creates a data folder as "...\My Documents\KENWOOD\MCP-4A" (for Windows ® XP) or "...\Documents\KENWOOD\MCP-4A" (for Windows Vista ® , Windows ® 7).
+  Administrator privileges are required when installing the MCP-4A.
+  To change the help file's language (English / Japanese) you must re-install the MCP-4A.
+  Uninstalling the MCP-4A
+  Select "MCP-4A" in "Uninstall a program" in the Control Panel and follow the instructions that appear on the display to uninstall the software. Or double-click "setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Created files using the MCP-4A are not deleted by uninstalling the software; you must manually delete any files that you created.
+  The MCP-4A automatically creates a data folder as "...\My Documents\KENWOOD\MCP-4A" (for Windows ® XP) or "...\Documents\KENWOOD\MCP-4A" (for Windows Vista ® , Windows ® 7).
+  Administrative privileges are required to uninstall the MCP-4A.
+  Always exit the MCP-4A before uninstalling the software.
+  Update History
+  Ver.1.04 (March 29, 2013)
+  .Revises an error where the speed and track angle data are reversed in $GPRMC sentence when saving the TH-D72A/E GPS Logger Data as an NMEA(GGA, RMC) Format File (*nme).
+  Ver.1.03 (November 30, 2011)
+  Adds "Auto Message Reply Delay Time" setting menu : [0], [10], [30](sec).
+  *
+  Edit > Menu > APRS > Message > Auto Message Reply > Delay Time
+  Adds "Time-out Timer" setting menu : [0.5], [1.0], [1.5], [2.0], [2.5], [3.0], [3.5], [4.0], [4.5], [5.0], [10.0](min).
+  *
+  Edit > Menu > Radio > Transmit/Receive > Time-out Timer
+  Changes the name of the menu "TX Beep (Beacon)" to "TX Beep".
+  *
+  Edit > Menu > APRS > Basic > Sound > TX Beep
+  Please also update the main firmware to Ver.1.05 (

@@ -1,0 +1,5 @@
+[001/001] SmartSDR_v3.10.15_Installer.exe
+	Size:	423,824,432
+	CRC-32:	EA41E4F2
+	MD-5:	cd426a954c3ae727cf1143d2de134478
+-------------------- FILE SIGNATURE COMPLETE --------------------

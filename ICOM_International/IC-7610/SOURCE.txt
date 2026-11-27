@@ -1,0 +1,51 @@
+Product      : IC-7610
+Download type: Firmware
+Version      : Version 1.45
+Release date : 2025/12/05
+Official page: https://www.icomjapan.com/support/firmware_driver/4514/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7610_145.zip  <https://www.icomjapan.com/api/download.php?post_id=4514&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkY3NjEwXzE0NS56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-7610
+
+[Version]
+  Version 1.45
+
+[Update]
+  2025/12/05
+
+[Major changes]
+  Changes from Version 1.44
+  - Fixed a bug where characters were displayed in a different color from the set text color on the RTTY/PSK decode screen.
+
+[Note]
+  To update the firmware
+  To update from firmware version 1.05 or older to 1.11, the IC-7610 needs to have firmware version 1.06 installed.
+  Thoroughly read Section 6, SD CARD/USB FLASH DRIVE, in the BASIC MANUAL and the Section 13, UPDATING THE FIRMWARE, in the ADVANCED MANUAL , and follow the instructions displayed on the IC-7610 LCD screen.
+  BE SURE to make a backup copy of your data settings to an SD card/USB flash drive before updating the firmware.
+  The firmware will be updated to the following versions.
+  ​​​Main CPU: 1.45
+  Sub CPU: 1.07
+  Front CPU:1.01
+  FPGA: 1.12
+
+[File Size]
+  8.04MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - BASIC MANUAL -> https://www.icomjapan.com/support/manual/1711/
+  - ADVANCED MANUAL -> https://www.icomjapan.com/support/manual/1718/
+  - manual download page -> /support/manual/?product=%7CIC-7610%7C&open=tab2&type=4&business=3#download_result

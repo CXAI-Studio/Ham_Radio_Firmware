@@ -1,0 +1,44 @@
+Product      : CS-52PLUS
+Download type: プログラミングソフトウェア
+Version      : Version 1.11
+Release date : 2025/05/02
+Official page: https://www.icom.co.jp/support/drivers/8441/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs52plus_ver111.zip  <https://www.icom.co.jp/api/download.php?post_id=8441&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZDczUycGx1c192ZXIxMTEuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  プログラミングソフトウェア
+
+[製品名]
+  CS-52PLUS
+
+[バージョン]
+  Version 1.11
+
+[公開日]
+  2025/05/02
+
+[主な変更点]
+  Version 1.10からの変更点
+  ・D-PRSのコメント/オブジェクトネーム/アイテムネームを編集したとき、内部的に不正な文字が挿入されてしまい、無線機本体に書き込むと正しくD-PRS送信ができなくなってしまっていた不具合を修正
+
+[補足説明、注意]
+  ※本ソフトウェアをダウンロードする前に、 CS-52PLUS取扱説明書 をお読みいただき、
+  インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+  ※CS-52PLUS Version 1.11は、以前のバージョンで保存したicfファイルも読み込めます。
+
+[容量]
+  6.39MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - CS-52PLUS取扱説明書 -> https://www.icom.co.jp/support/manual/7953
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-52PLUS+%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%A060%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%83%A2%E3%83%87%E3%83%AB%7CID-52PLUS%7CCS-52PLUS%7C&open=tab2&type=4&business=2#download_result

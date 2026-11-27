@@ -1,0 +1,54 @@
+Product      : ID-RP4010V/ID-RP1200VD
+Download type: ファームウェア
+Version      : Version 1.25
+Release date : 2025/10/09
+Official page: https://www.icom.co.jp/support/drivers/8680/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - RP3J125.zip  <https://www.icom.co.jp/api/download.php?post_id=8680&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZSUDNKMTI1LnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  ID-RP4010V/ID-RP1200VD
+
+[バージョン]
+  Version 1.25
+
+[公開日]
+  2025/10/09
+
+[主な変更点]
+  Version1.24からの変更点
+  ・製造工程上の変更 (通常の動作に変更はありません。)
+
+[補足説明、注意]
+  本ファームウェアに対応したプログラミングソフトは、 こちら からダウンロードできます。
+  ファームウェアの更新方法は以下の2通りです。
+  1)お客様ご自身でファームアップする場合
+  “ID-RP4010V/ID-RP1200VD 取扱説明書[設定編]” の２章「SDカードが必要な操作」で説明していますので、ご参照ください。
+  ファームウェアの更新後、プログラミングソフトのレピータの情報内の「ファームウェアバージョン」は下記のようになります。
+  Main CPU: 1.25
+  Sub CPU: 1.00
+  FPGA : 1.08
+  DV DSP: 1.00
+  2)ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  7.30MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> https://www.icom.co.jp/support/drivers/7221/
+  - “ID-RP4010V/ID-RP1200VD 取扱説明書[設定編]” -> https://www.icom.co.jp/support/manual/7216/
+  - こちら -> https://www.icom.co.jp/support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-RP1200VD%7CID-RP4010V%7C&open=tab2&type=4&business=2#download_result

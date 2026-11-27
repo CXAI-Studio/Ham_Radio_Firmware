@@ -1,0 +1,34 @@
+Product      : CS-T10
+Download type: Programming software
+Version      : Version 1.00
+Release date : 2022/03/30
+Official page: https://www.icomjapan.com/support/firmware_driver/3543/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CST10_Ver100.zip  <https://www.icomjapan.com/api/download.php?post_id=3543&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDU1QxMF9WZXIxMDAuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Programming software
+
+[Model name]
+  CS-T10
+
+[Version]
+  Version 1.00
+
+[Update]
+  2022/03/30
+
+[File Size]
+  3.53MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - manual download page -> /support/manual/?product=%7CIC-T10%7CIC-T10%7CCS-T10%7CIC-T10%7CCS-T10%7C&open=tab2&type=4&business=3#download_result

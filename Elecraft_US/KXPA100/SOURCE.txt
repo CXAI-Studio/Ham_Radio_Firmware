@@ -1,0 +1,23 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : KXPA100
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] kxpa100fw0139.hex
+      url: https://ftp.elecraft.com/KXPA/firmware/kxpa100fw0139.hex
+  - [firmware] kxpa100fwnotes.rtf
+      url: https://ftp.elecraft.com/KXPA/firmware/kxpa100fwnotes.rtf
+  - [utility-win] KXPA_Utility_Setup_1_14_3_4.exe
+      url: https://ftp.elecraft.com/KXPA/Utilities/KXPA_Utility_Setup_1_14_3_4.exe
+  - [utility-mac] KXPAUtilityOSX_1_14_4_11.zip
+      url: https://ftp.elecraft.com/KXPA/Utilities/KXPAUtilityOSX_1_14_4_11.zip
+  - [utility-linux] KXPAUtilityLINUX64BIT_19_9_6.tar.gz
+      url: https://ftp.elecraft.com/KXPA/Utilities/KXPAUtilityLINUX64BIT_19_9_6.tar.gz

@@ -1,0 +1,42 @@
+Product      : CS-52
+Download type: Programming software
+Version      : Version 1.23
+Release date : 2025/05/07
+Official page: https://www.icomjapan.com/support/firmware_driver/4371/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs52_ver123.zip  <https://www.icomjapan.com/api/download.php?post_id=4371&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDczUyX3ZlcjEyMy56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Programming software
+
+[Model name]
+  CS-52
+
+[Version]
+  Version 1.23
+
+[Update]
+  2025/05/07
+
+[Major changes]
+  Changes from Version 1.22
+  - Fixed a problem in which D-PRS data could not be correctly transmitted because internally incorrect characters were inserted when the D-PRS Comment/Object Name/Item Name was edited and written to the transceiver.
+
+[Note]
+  - Before downloading, thoroughly read " CS-52 INSTRUCTIONS " for installation details and requirements.
+
+[File Size]
+  6.20MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - CS-52 INSTRUCTIONS -> /support/manual/3406/
+  - manual download page -> /support/manual/?product=%7CID-52E%7CID-52A%7CCS-52%7C&open=tab2&type=4&business=3#download_result

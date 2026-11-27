@@ -1,0 +1,51 @@
+Product      : IC-7410/IC-7410M
+Download type: ファームウェア
+Version      : Release 1
+Release date : 2013/08/08
+Official page: https://www.icom.co.jp/support/drivers/3623/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7410_firmup_release_1.exe  <https://www.icom.co.jp/api/download.php?post_id=3623&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRjc0MTBfZmlybXVwX3JlbGVhc2VfMS5leGU=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  IC-7410/IC-7410M
+
+[バージョン]
+  Release 1
+
+[公開日]
+  2013/08/08
+
+[主な変更点]
+  ・FMモードで受信時にバンドを切り替えると発生する受信音の不具合修正
+
+[補足説明、注意]
+  ・下記のシリアル番号の製品が、今回のファームアップの対象となります。
+  IC-7410 #01 : S/N 01001001 ～ S/N 01001450まで
+  IC-7410M #10 : S/N 10001001 ～ S/N 10001250まで
+  ・ファームアップには、市販のUSBケーブル(ABタイプ)が必要です。
+  IC-7410の後面パネルにあるUSB端子に接続してファームウェアを書き換えできます。
+  ※ファームアップの内容によって、メモリーチャンネルや、セットモードの設定値を消去することがあります。そのため、ファームアップの前に、それらの内容を紙などに控えておくことをおすすめします。
+  ※ファームアップ中は絶対に無線機やパソコンの電源を切ったり、USBケーブルを抜いたりしないでください。
+  ※ファームアップの手順については、 こちら をご覧ください。
+  ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  781KB
+
+[形式]
+  exe
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> /support/manual/3117/
+  - こちら -> /support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-7410%7C&open=tab2&type=4&business=2#download_result

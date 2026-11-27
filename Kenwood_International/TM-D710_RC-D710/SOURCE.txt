@@ -1,0 +1,434 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TM-D710/RC-D710
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TM-V71_TM-D710_Main_V212E.zip
+      official title: TM-V71_TM-D710_Main_V212E.zip : 1.12MB download
+      url: https://www.kenwood.com/i/products/info/amateur/data/TM-V71_TM-D710_Main_V212E.zip
+  - [firmware] TM-D710_RC-D710_OpPanel_V215E.zip
+      official title: TM-D710_RC-D710_OpPanel_V215E.zip : 978KB download
+      url: https://www.kenwood.com/i/products/info/amateur/image/TM-D710_RC-D710_OpPanel_V215E.zip
+  - [firmware] TM-D710_RC-D710_Tnc_V102E.zip
+      official title: TM-D710_RC-D710_Tnc_V102E.zip : 295KB download
+      url: https://www.kenwood.com/i/products/info/amateur/image/TM-D710_RC-D710_Tnc_V102E.zip
+  - [software] M2A322.zip
+      official title: Download MCP-2A Version 3.22 (filename: M2A322.zip; file size : 4.28MB)
+      url: https://www.kenwood.com/i/products/info/amateur/image/M2A322.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[tmv71_d710_main_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/tmv71_d710_main_update_e.html
+  TM-V71A/TM-V71E/TM-D710A/TM-D710E Main firmware update information
+  TM-V71A / TM-V71E
+  TM-D710A / TM-D710E
+  Main firmware update information
+  Last updated : November 25, 2020
+  The TM-V71A/E, TM-D710A/E transceivers main firmware has been updated from Version 2.11 to Version 2.12 as follows.
+  We are offering the firmware updating program to the TM-V71A/E, TM-D710A/E owners.
+  You can update the firmware by connecting the TM-V71A/E or the TM-D710A/E to the PC by using an optional Programming Cable (PG-5G, or PG-5H Serial communications cable) .
+  The firmware updating program is not applicable for the TM-D710GA/GE.
+  Updated item : (Ver.2.11 2.12) [November 25, 2020]
+  The following symptom is revised.
+  1.
+  When using the new accessory microphone (MC-62), microphone key presses may be falsely detected under certain conditions.
+  Updated item : (Ver.2.10 2.11) [August 26, 2020]
+  The following symptom is revised.
+  1.
+  The Memory Scan may not work correctly under certain conditions. (TM-V71A/E, TM-D710A/E)
+  Updated items : (Ver.2.01 2.10) [May 20, 2011]
+  The following feature is updated.
+  1.
+  Enables the European models TM-D710E and the TM-V71E (used with the RC-D710) to operate the KENWOOD SKY COMMAND SYSTEM II as well as the U.S.A. models TM-D710A and the TM-V71A (used with the RC-D710).
+  (TM-V71E, TM-D710E)
+  The following symptom is revised.
+  1.
+  When a packet transmits automatically, the APO (Auto Power Off) timer will be reset.
+  (TM-D710A/E)
+  Updated items : (Ver.2.00 2.01) [January 14, 2009]
+  The following feature is updated.
+  1.
+  When APRS(or PACKET) mode and EchoLink Sysop mode are activated simultaneously, checks the external data band PTT status (for EchoLink) until the internal data band (built-in TNC) transmission ends.(TM-D710A/E)
+  The following symptom is revised.
+  1.
+  In Menu520 (SQC SOURCE), when [TX]/[BUSY or TX]/[SQL or TX] are selected, status of the non-external data band is not output.(TM-V71A/E, TM-D710A/E)
+  Updated items : (Ver.1.11 2.00) [May 16, 2008]
+  The following features are updated.
+  1.
+  Adds ability to activate the APRS (or PACKET) mode and the EchoLink Sysop mode simultaneously (TM-D710A/E).
+  It enables the TM-D710A/E to operate as an APRS base station or a digipeater even while the TM-D710A/E's EchoLink node is working. For such operation, the TM-D710A/E's Internal Data Band [Menu No.529 (for PACKET), Menu No.601 (for APRS)] and External Data Band [Menu No.517(for EchoLink)] must be set differently.
+  2.
+  Adds [Menu No.630/631 : SmartBeaconing 1/2] (TM-D710A/E)
+  They are to set the TM-D710A/E's SmartBeaconing function's parameters.
+  3.
+  Improves Auto Brightness from "1up" to "2up" (TM-V71A/E, TM-D710A/E).
+  4.
+  Adds [Menu No.111 : Microphone Sensitivity] (TM-V71A/E, TM-D710A/E).
+  It enables the operator to set the microphone sensitivity without using the MCP-2A.
+  5.
+  Enables to program the following APRS functions to the microphone [PF1]~[PF4] keys.
+  [M.LIST], [S.LIST], [MSG.NEW], [REPLY], [POS], [P.MON], [BEACON], [DX], [WXi]
+  *
+  To enable the new functions 1) through 3) above on the TM-D710A/E correctly, please also update the Operation Panel firmware to Version 2.00. (And also the MCP-2A to Version.3.10)
+  *
+  For details of the new functions above, please refer to the In-depth Manual and the revised Instruction Manual .
+  The following symptom is revised.
+  1.
+  When a packet transmits automatically, the APO (Auto Power Off) timer will be reset.
+  (TM-D710A/E)
+  Updated items : (Ver.1.10 1.11) [December 14, 2007]
+  The following feature is updated.
+  1.
+  Enables access to the Weather Channel function even when APRS is activated.
+  (TM-D710A K-Type only)
+  The following symptoms are revised.
+  1.
+  Scan function in the CTRL band stops when an APRS beacon is automatically transmitted in the other band.
+  (TM-D710A/E)
+  2.
+  When the optional VGS-1 is installed, TX/RX function might become unstable.
+  (Depends on the part value tolerance used in the VGS-1.)
+  Updated items : (Ver.1.00 1.10) [August 14, 2007]
+  The following features are updated.
+  1.
+  Adds "EchoLink RX Monitor" function
+  *
+  This function enables the speaker output to monitor the operating frequency's condition regardless of CTCSS or DCS mismatch in EchoLink Sysop mode operation.
+  *
+  This function can only be set with the MCP-2A (Version 2.00 or later) .
+  [Edit] [Menu] [Transmit / Receive] [EchoLink RX Monitor]
+  *
+  To activate this function, set the parameter to "Busy Only".(Default is "CTCSS/DCS")
+  *
+  This function works on the DATA band used for EchoLink Sysop mode operation.
+  *
+  The received audio signal is output from the Data terminal's PR1 to a PC only when CTCSS or DCS matches.(Then the EchoLink icon  blinks)
+  2.
+  Enables "Connect by call" and "Query by call" functions using EchoLink Memory.
+  *
+  After selecting an EchoLink Memory channel, press the microphone [C] key before pressing the Tuning control, to transmit the converted DTMF code of the EchoLink “Query by Call” function.
+  *
+  After selecting an EchoLink Memory channel, press the microphone [0] [7] keys before pressing the Tuning control, to transmit the converted DTMF code of the EchoLink “Query by Call” function.("Query by node" is also available by pressing the microphone [0] [6] keys instead.)
+  3.
+  Firmware indication function.
+  *
+  Press [PF1] + Power ON.
+  The radio unit's firmware version appears in the left side of the LCD display.
+  The following symptoms are revised.
+  1.
+  High background noise during CW ID in Cross-band Repeater mode.(K-type for USA and Canada only)
+  2.
+  Voice ID with VGS-1 may not work correct in Cross-band Repeater mode.(K-type for USA and Canada only)
+  3.
+  Conversation recording with VGS-1 may not pause while SQ is closed.
+  About the TM-D710A/E
+  *
+  The firmware Version 1.10 has been applied from the first production.
+  Applicable models/units :
+  The firmware updating program is applicable for following models/units.
+  TM-V71A/E : From S/NO.902xxxxx through S/NO.C0Bxxxxx approx.
+  TM-D710A/E (Discontinued) : Applicable for all units.
+  Notes
+  :
+  You can find the serial number imprinted on the main body bottom cover; it consists of an 8-digit nu
+
+[tmd710_panel_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/tmd710_panel_update_e.html
+  TM-D710A / TM-D710E Operation Panel RC-D710 Firmware update information
+  TM-D710A / TM-D710E Operation Panel
+  RC-D710
+  Firmware update information
+  Last updated : August 26, 2020
+  The TM-D710A/E transceiver's Operation Panel and the RC-D710 firmware has been updated from Version 2.14 to Version 2.15 as follows.
+  We are is offering the firmware updating program to the TM-D710A/E and the RC-D710 owners.
+  You can update the firmware by connecting the TM-D710A/E Operation Panel (RC-D710) to the PC by using an optional Programming Cable (PG-5G, or PG-5H Serial communications cable) .
+  ・The firmware updating program is not applicable for the TM-D710GA/GE.
+  Updated item : (Version 2.14 2.15) [August 26, 2020]
+  The following feature is updated.
+  1.
+  Enables display of the model name "FTM-300D" when received an APRS position packet from the Yaesu FTM-300DR/E.
+  Updated item : (Version 2.13 2.14) [June 26, 2019]
+  The following feature is updated.
+  1.
+  Enables display of the model name "FT3D" when received an APRS position packet from the Yaesu FT3DR/E.
+  Updated item : (Version 2.12 2.13) [October 31, 2016]
+  The following feature is updated.
+  1.
+  Enables display of the model names "TH-D74", "FT2D", "FTM-100D" when received APRS position packets from the KENWOOD TH-D74A/E, and the Yaesu FT2DR/E, FTM-100DR/E.(TM-D710A/E, RC-D710)
+  Updated item : (Version 2.11 2.12) [January 29, 2015]
+  The following feature is updated.
+  1.
+  Enables display of the model names "FT1D" and "FTM-400D" when received APRS position packets from the Yaesu FT1DR/E and the FTM-400DR/E.(TM-D710A/E, RC-D710)
+  Updated items : (Version 2.10 2.11) [July 31, 2012]
+  The following features are updated.
+  1.
+  Adds APRS Auto Reply Message Delay Time function.
+  When you receive an APRS message, operating the transceiver during the delay time will cancel sending an auto-reply message.
+  In the Menu No.622:[APRS]-[AUTO MESSAGE REPLY]-[REPLY], you can set the value to "OFF", "ON (DELAY TIME NONE)" "ON (DELAY TIME 10 sec)", or "ON (DELAY TIME 30sec)".
+  Setting to "ON (DELAY TIME NONE)" sends an auto-reply message without delay time the same as before updating the firmware.
+  (TM-D710A/E, RC-D710)
+  2.
+  Adds characters "AA:" which means "Auto Answer" at the beginning of auto-reply messages' text following the recommendation in the APRS SPEC Addendum 1.1 .
+  (TM-D710A/E, RC-D710)
+  3.
+  Changes the name of the Menu No.624:[APRS]-[SOUND]-[TX BEEP (BEACON)] to [TX BEEP], and enables the output of a beep sound when transmitting an auto-reply message as well as a beacon (position packet).
+  (TM-D710A/E, RC-D710)
+  4.
+  Adds [EDIT] function on the expanded APRS Message List screen (in function mode).It enables editing of the destination callsign and sentences in received or sent messages and resend.
+  (TM-D710A/E, RC-D710)
+  5.
+  Due to adding the "Edit" function above, disables automatic quotation when using "REPLY" function.
+  (TM-D710A/E, RC-D710)
+  *
+  Due to the updates above, the Memory Control Program MCP-2A also has been updated to Ver.3.21.
+  *
+  For details of the revised functions above, please refer to the Instruction Manual Addendum .
+  The following symptom is revised.
+  1.
+  The built-in TNC exits from KISS mode automatically on rare occasions when receiving packet data.
+  (TM-D710A/E, RC-D710)
+  Updated items : (Version 2.03 2.10) [May 20, 2011]
+  The following features are updated.
+  1.
+  When pressing [F], [N/H] while the station direction is displayed, the "North Up" (displays North as the top) changes to the "Heading Up" (displays the current travel direction as the top) or vice-versa.
+  (TM-D710A/E, RC-D710)
+  2.
+  When pressing [TOP] while the station list is displayed, the cursor control changes from "Followed" (the cursor follows the call sign when receiving APRS data) to "Fixed" (the cursor sits at the list number "1" when receiving APRS data) or vice-versa.
+  (TM-D710A/E, RC-D710)
+  3.
+  In the station information display, always revises the direction and distance to the displayed station.
+  (TM-D710A/E, RC-D710)
+  4.
+  When selecting [PASTE1]-[PASTE4] in message compilation mode, previews the head of 9 characters of the user phrases.
+  (TM-D710A/E, RC-D710)
+  5.
+  While the display is interrupted to show the received message, by pressing [READ] displays the detail of the message.
+  (TM-D710A/E, RC-D710)
+  6.
+  While the display is interrupted to show the received message, by pressing [REPLY] displays the message reply compilation mode and then changes the status to "already read".
+  (TM-D710A/E, RC-D710)
+  7.
+  In the [Menu No.610 : STATION ICON], when selected [OTHERS], displays Icons and Overlay information as well as other icons.
+  The number of icons which can display is increased from 25 to 75.
+  (TM-D710A/E, RC-D710)
+  8.
+  In the [Menu No.611 : BEACON TX ALGORITHM], changes the maximum value of the [INITIAL INTERVAL] from [30](min) to [60](min).
+  (TM-D710A/E, RC-D710)
+  9.
+  In the [Menu No.612 : PACKET PATH], changes the minimum value of the [TOTAL HOPS] from [1](hop) to [0](hop).
+  (TM-D710A/E, RC-D710)
+  10.
+  In the [Menu No.615 : WEATHER STATION], changes the maximum value of the [TX INTERVAL] from [30](min) to [60](min).
+  (TM-D710A/E, RC-D710)
+  11.
+  In the [Menu No.625 : INTERRUPT DISPLAY], adds a setting value of [ENTIRE ALWAYS].
+  (TM-D710A/E, RC-D710)
+  12.
+  When [Menu No.625 : INTERRUPT DISPLAY]-[DISPLAY AREA], is set to [ENTIRE ALWAYS] , "MY POSITION" or "MY MESSAGE" will appear on the interrupted display with the call sign(s) of the digipeater(s).
+  (TM-D710A/E, RC-D710)
+  13.
+  When the [Menu No.625 : INTERRUPT DISPLAY]-[DISPLAY AREA] is set to [ENTIRE ALWAYS] or [ENTIRE], direction and distance will appear in the interrupted display.
+  (TM-D710A/E, RC-D710)
+  14.
+  In the [Menu No.625 : INTERRUPT DISPLAY], adds menu of the [INTERRUPT TIME] which has [INFINITE],[3],[5],[10](min) setting values.
+  (TM-D710A/E, RC-D710)
+  15.
+  In the [Menu No.630 : SMARTBEACONING1], the maximum value of the [HIGH SPEED] from [70] to [90].
+  (TM-D710A/E, RC-D710)
+  16.
+  When the radio is turned on, the year, month, day, and time are automatically set from the GPS satellite information .
+  (
+
+[tmd710_tnc_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/tmd710_tnc_update_e.html
+  TM-D710A / TM-D710E / RC-D710 Built-in TNC firmware update information
+  TM-D710A / TM-D710E / RC-D710
+  Built-in TNC firmware update information
+  Last updated : May 20, 2011
+  The TM-D710A/E, RC-D710's built-in TNC firmware has been updated from Version 1.01 to Version 1.02 as follows.
+  KENWOOD is offering the firmware updating program to the TM-D710A/E and the RC-D710 owners.
+  You can update the firmware by connecting the TM-D710A/E Operation Panel (RC-D710) to the PC by using an optional Programming Cable (PG-5G, or PG-5H Serial communications cable) .
+  Updated items : (Version 1.01 1.02) [May 20, 2011]
+  Updates the following feature.
+  1.
+  When a communications error between the built-in TNC and the operation panel CPU occurs, the built-in TNC will be automatically reset.(To enable the function, please also update the Operation Panel firmware to Version 2.10 or later.)
+  Updated items : (Version 1.00 1.01) [February 29, 2008]
+  Updates the following feature.
+  Works with the data logger of the "WeatherLink ® for APRS, with Streaming Data Logger" (Davis Part No. 06540) as well as the data logger of the "WeatherLink ® for Vantage Pro2™, Windows, Serial Port" (Davis Part No. 06510SER).
+  Note : Please set the "BAUD RATE" (Menu No.602) to 9600bps for stable working performance.
+  Revises the following symptom.
+  When "UIFLOOD" (Menu No.619) is set to "ON" and "SUBSTITUTION" is set to "NOID", may not digipeat an AX.25 Version1 frame correctly.
+  Applicable models/units :
+  The firmware updating program is applicable for following models/units.
+  Models: TM-D710A / TM-D710E / RC-D710
+  Serial numbers: From S/NO.905xxxxx through S/NO.B14xxxxx approx.
+  Notes
+  :
+  You can find the serial number imprinted on the TM-D710A/E's TX/RX unit (main body) bottom side or on the RC-D710's rear side; it consists of an 8-digit number beginning with "S/NO."
+  :
+  You can check the firmware version of your TM-D710A/E (RC-D710) built-in TNC by the following procedures.
+  1.
+  Turn the Power ON.
+  2.
+  Press [TNC] to enter APRS mode.
+  3.
+  Turn the Power OFF.
+  4.
+  Press [PF1] + Power ON.
+  5.
+  Then the TNC's firmware version appears in the upper right of the LCD display.(Above the Operation Panel's firmware version)
+  :
+  The TNC's firmware version does not appear in NORMAL mode or PACKET mode.
+  :
+  The built-in TNC firmware version indication function works only on the TM-D710A/E (RC-D710) Operation Panel firmware Ver.1.12 or later.
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows ® 2000, Windows ® XP, Windows Vista ® , Windows ® 7
+  Notes
+  :
+  This software is designed to run on the above operating systems.
+  :
+  This software also runs on Windows ® 8.1, Windows ® 10, and Windows ® 11. (Noted on June 23, 2022).
+  :
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  Larger than the recommended Free Hard Drive Space for each OS.
+  5.
+  Peripheral Devices
+  A display with resolutions higher than VGA.(640 x 480)
+  A keyboard and a mouse, or other pointing devices.
+  An RS-232C interface.(Corresponding to COM1 to COM20).
+  An optional programming cable. (PG-5G, or PG-5H Serial communications cable)
+  Attention
+  If you do not want to lose user data, save the data using the Memory Control Program MCP-2 before updating the firmware and write the data back after updating the firmware.
+  Usage Notes
+  Users may not assign, rent, lease, redistribute, or resell the software.
+  Users may not revise, change, translate, merge, de-compile, or reverse engineer the software.
+  The quality and performance of the software is not warranted for the applicability of any users. KENWOOD Corporation shall not assume liability for any defects, nor warrant anything other than is expressly provided in the agreement. The selection and introduction of the products as well as the results there from shall be upon the liability of the users.
+  KENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from KENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for KENWOOD Corporation.
+  Installation :
+  1.
+  Extract the downloaded file "TM-D710_RC-D710_Tnc_V102E.zip" into a designated folder.
+  In the designated folder, a folder labeled "TM-D710_RC-D710_Tnc_V102E" will be created.
+  2.
+  In the folder labeled "TM-D710_RC-D710_Tnc_V102E", the firmware updating program "TM-D710_RC-D710_Tnc_V102_e.exe" and "TM-D710_RC-D710_Tnc_e.chm" are automatically created.
+  Updating:
+  Click to read the firmware updating procedure.
+  Uninstalling :
+  Delete the folder labeled "TM-D710_RC-D710_Tnc_V102E" manually using the Explorer or an alternative method.
+  If you agree with the details listed above, click the following link to download the firmware updating program.
+  (The latest version includes all previous updates.)
+  Latest update: TM-D710/RC-D710 TNC Firmware Update Version 1.02 (May / 2011)
+  TM-D710_RC-D710_Tnc_V102E.zip : 295KB download
+  Windows is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  Windows Vista is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  .NET Framework is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  APRS is a registered trademark of WB4APR (Bob Bruninga).
+  Global Site
+
+[mcp_2a.html]
+  https://www.kenwood.com/i/products/info/amateur/mcp_2a.html
+  Memory Control Program MCP-2A
+  TM-V71A / TM-V71E
+  TM-D710A / TM-D710E
+  RC-D710
+  Memory Control Program
+  MCP-2A Version 3.22
+  Last updated : August 9, 2018
+  Welcome
+  Thank you for choosing the KENWOOD products. By utilizing this software, you can enjoy the versatility of the TM-V71A/E, TM-D710A/E transceivers, and the RC-D710 control panel through the memory channel management or edit functions.
+  About this software
+  You can use the MCP-2A to create data such as memory channels and menus on a PC by connecting the TM-V71A/E, TM-D710A/E, and the RC-D710 to the PC.
+  An optional Programming Cable (PG-5G, or PG-5H Serial communications cable) is necessary.
+  The MCP-2A can retrieve memory channel frequencies by opening ([File] [Open]) data files which are created by the following KENWOOD Memory Control Programs. Click to see the details.
+  This software is not compatible with the TM-D710GA/GE.For the TM-D710GA/GE, please use the MCP-6A .
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows ® 7 (SP1 or later) (32-bit or 64-bit)
+  Windows ® 8.1 (RTM or later) (32-bit or 64-bit)
+  Windows ® 10 (Version 1703 (OS Build 15063.0) or later) (32-bit or 64-bit)
+  Note:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  At least the recommended CPU for each OS is required to run this program.
+  3.
+  System Memory (RAM)
+  At least the recommended system memory for each OS is required to run this program.
+  4.
+  Hard Disk Free Space
+  To install this software, 30 MB or more of hard disk space is required.
+  5.
+  Runtime
+  Microsoft .NET Framework 3.5 (includes .NET 2.0 and 3.0).
+  6.
+  Peripheral Devices
+  A display with at least XGA (1024 x 768), 16-bit color or higher is recommended.
+  A keyboard and pointing device (such as a mouse) are required.
+  An RS-232C port is required.(The MCP-2A supports from COM1 to COM20)
+  Attention
+  Before starting to edit the data in the MCP-2A, you must first "Read" data from the transceiver.
+  (The MCP-2A must recognise the exact model type of the transceiver.) Writing data to the transceiver without reading the transceiver's exact model type, may result an error.
+  When you exchange the channel data between different model types such as "TM-V71A and TM-V71E" or "TM-D710A and TM-D710E", please use the MCP-2A's Import / Export function.
+  (Please refer to the MCP-2A's help file for detail)
+  Turn the transceiver OFF before connecting it to a PC.
+  When the transceiver's EchoLink Sysop mode is ON, it cannot communicate with the MCP-2A.
+  Notes on usage
+  Users may not assign, rent, lease, redistribute, or resell the software.
+  Users may not revise, change, translate, merge, de-compile, or reverse engineer the software.
+  The quality and performance of the software is not warranted for the applicability of any users.
+  JVCKENWOOD Corporation shall not assume liability for any defects, nor warrant anything other than is expressly provided in the agreement.
+  The selection and introduction of the products as well as the results there from shall be upon the liability of the users.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software.
+  The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation.
+  While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installing the MCP-2A
+  Extract the downloaded file "M2A322.zip" into a designated folder.
+  In the designated folder, a folder labeled "M2A322" will be created.
+  Execute the "setup.exe" in the folder labeled "M2A322", and follow the instructions that appear on the display to install MCP-2A.
+  Notes:
+  The MCP-2A does not operate properly when selecting other models; you must select the correct model.
+  The MCP-2A automatically creates a data folder as ...\Documents\KENWOOD\MCP2A".
+  You must be an authorized Administrator to install the MCP-2A.
+  To change the help file's language (English / Japanese) you must re-install the MCP-2A.
+  Uninstalling the MCP-2A
+  Select "MCP-2A" in "Control Panel - Programs and Features" for Windows ® 7/8.1, or in "Settings - Apps & features" for Windows ® 10, and follow the instructions that appear on the display to uninstall the software.
+  Or double-click "setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Notes:
+  Created files using the MCP-2A are not deleted by uninstalling the software; you must manually delete any files that you created.
+  You must be an authorized Administration to uninstall the MCP-2A.
+  Update History
+  Ver.3.22 (August 9, 2018)
+  Adds Windows ® 10 compatibility.
+  Revises the help file.
+  Ver.3.21 (July 31, 2012)
+  Adds "Auto Message Reply Delay Time" setting parameters :[On (Delay Time10 sec)], [On (Delay Time 30 sec)]
+  (TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page4 : Auto Message Reply]
+  Changes the name of the menu "TX Beep (Beacon)" to "TX Beep". (TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page5 : TX Beacon]
+  *
+  These functions are available only for the TM-D710A/E Operation Panel and the RC-D710 having firmware version 2.11 and later .
+  Ver.3.20 (May 20, 2011)
+  The number of icons is increased from 25 to 75.(TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page3 : Station Icon]
+  Changes the maximum value of the Beacon TX Initial Interval from [30] to [60](min). (TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page3 : Beacon TX Algorithm]
+  Changes the minimum value of the Total Hops from [1] to [0](hop). (TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page3 : Packet Path]
+  Changes the maximum value of the WX information TX Interval from [30] to [60](min). (TM-D71

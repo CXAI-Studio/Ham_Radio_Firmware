@@ -1,0 +1,37 @@
+Product      : CS-T10
+Download type: プログラミングソフトウェア
+Version      : Version 1.00
+Release date : 2022/03/30
+Official page: https://www.icom.co.jp/support/drivers/6796/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CST10_Ver100.zip  <https://www.icom.co.jp/api/download.php?post_id=6796&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZDU1QxMF9WZXIxMDAuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  プログラミングソフトウェア
+
+[製品名]
+  CS-T10
+
+[バージョン]
+  Version 1.00
+
+[公開日]
+  2022/03/30
+
+[主な変更点]
+  初回リリース
+
+[容量]
+  3.53MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-T10%7CCS-T10%7CIC-T10%7CCS-T10%7C&open=tab2&type=4&business=2#download_result

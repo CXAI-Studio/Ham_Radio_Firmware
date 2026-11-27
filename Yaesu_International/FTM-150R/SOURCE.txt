@@ -1,0 +1,20 @@
+Product      : FTM-150R
+Category     : VHF/UHF Mobile Transceivers
+Official page: https://yaesu.com/product-detail.aspx?Model=FTM-150R&CatName=VHF/UHF%20Mobile%20Transceivers
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] ADMS-17_FTM-150R_E_IM_ENG_2501-A (1).pdf
+      official title: FTM-150R/E Programming Software ADMS-17 Instruction Manual (2501-A)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/ADMS-17_FTM-150R_E_IM_ENG_2501-A%20(1).pdf
+  - [manual] FTM-150 FW Update Information_20250421.pdf
+      official title: FTM-150 FW Update Information_20250421
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTM-150%20FW%20Update%20Information_20250421.pdf
+  - [software] FTM-150_ADMS-17_ENG.zip
+      official title: FTM-150R/E Programming Software ADMS-17 ver1.0.1.0 (3/4/25)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTM-150_ADMS-17_ENG.zip
+  - [software] FTM-150_EXP_Firmware_Update_202504.zip
+      official title: FTM-150_EXP_Firmware_Update_202504
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTM-150_EXP_Firmware_Update_202504.zip
+  - [manual] FTM-150R_Firmware_Ver_Up_Manual_ENG_2504-A.pdf
+      official title: FTM-150R/E Firmware Upgrade Manual (2504-A)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTM-150R_Firmware_Ver_Up_Manual_ENG_2504-A.pdf

@@ -1,0 +1,58 @@
+Product      : IC-7850/IC-7851
+Download type: Firmware
+Version      : Version 1.41
+Release date : 2024/05/15
+Official page: https://www.icomjapan.com/support/firmware_driver/4099/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7850_7851_141.zip  <https://www.icomjapan.com/api/download.php?post_id=4099&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkY3ODUwXzc4NTFfMTQxLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-7850/IC-7851
+
+[Version]
+  Version 1.41
+
+[Update]
+  2024/05/15
+
+[Major changes]
+  Changes from Version 1.40
+  [Added linkage function with IC-PW2]
+  ・Supported for the Linked manual tuning with IC-PW2.
+  ・Supported for the IC-PW2 Dual Connection Mode.
+  ・Supported for the IC-PW2 Transmission Interlock control.
+  [Any other changes]
+  ・Improved the All Reset operation.
+  When the [POWER] key cannot turn ON or OFF the transceiver, holding down the [F-IMP] and [MW] keys and turning ON with the [I/O] key on the Rear panel instead of the [POWER] key will perform an All Reset.
+  For details, please refer to   "Information IC-7850/IC-7851 Version 1.41."
+
+[Note]
+  The software update for the compatible RS-BA1 can be downloaded here .
+  To update the firmware
+  Thoroughly read Section 10. USING AN SD CARD OR USB FLASH DRIVE and Section 17. UPDATING THE FIRMWARE of the INSTRUCTION MANUAL and follow the instructions displayed on the transceiver's LCD screen.
+  BE SURE to make a backup copy of your data settings to an SD card/USB flash drive before updating the firmware.
+
+[File Size]
+  4.02MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+[Document]
+  Firmware Update Information Ver.1.41
+
+Related links found on the official page:
+  - "Information IC-7850/IC-7851 Version 1.41." -> https://www.icomjapan.com/support/manual/3315/
+  - here -> https://www.icomjapan.com/support/firmware_driver/4098/
+  - INSTRUCTION MANUAL -> https://www.icomjapan.com/support/manual/1563/
+  - manual download page -> /support/manual/?product=%7CIC-7850%7CIC-7851%7C&open=tab2&type=4&business=3#download_result
+  - Firmware Update Information Ver.1.41 -> /support/manual/3315/

@@ -1,0 +1,43 @@
+Product      : CS-52PLUS
+Download type: Programming software
+Version      : Version 1.11
+Release date : 2025/05/07
+Official page: https://www.icomjapan.com/support/firmware_driver/4372/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs52plus_ver111.zip  <https://www.icomjapan.com/api/download.php?post_id=4372&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDczUycGx1c192ZXIxMTEuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Programming software
+
+[Model name]
+  CS-52PLUS
+
+[Version]
+  Version 1.11
+
+[Update]
+  2025/05/07
+
+[Major changes]
+  Changes from Version 1.10
+  - Fixed a problem in which D-PRS data could not be correctly transmitted because internally incorrect characters were inserted when the D-PRS Comment/Object Name/Item Name was edited and written to the transceiver.
+
+[Note]
+  -Before downloading, thoroughly read " CS-52PLUS INSTRUCTIONS " for installation details and requirements.
+  - CS-52PLUS Version 1.11 can read the icf files you saved with the earlier software version.
+
+[File Size]
+  6.39MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - CS-52PLUS INSTRUCTIONS -> http://www.icomjapan.com/support/manual/4140
+  - manual download page -> /support/manual/?product=%7CID-52E+PLUS+60th+Anniversary%7CID-52A+PLUS+60th+Anniversary%7CID-52E+PLUS%7CID-52A+PLUS%7CCS-52PLUS%7C&open=tab2&type=4&business=3#download_result

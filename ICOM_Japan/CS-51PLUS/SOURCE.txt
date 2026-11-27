@@ -1,0 +1,45 @@
+Product      : CS-51PLUS
+Download type: クローニングソフトウェア
+Version      : Revision 1.00
+Release date : 2014/08/22
+Official page: https://www.icom.co.jp/support/drivers/4238/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-346002-001.zip  <https://www.icom.co.jp/api/download.php?post_id=4238&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRkNELTM0NjAwMi0wMDEuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  クローニングソフトウェア
+
+[製品名]
+  CS-51PLUS
+
+[バージョン]
+  Revision 1.00
+
+[公開日]
+  2014/08/22
+
+[主な変更点]
+  新規公開
+
+[補足説明、注意]
+  ※本クローニングソフトウェアは、下記のID-51でご使用いただけます。
+  下記以外のID-51ではご使用いただけません。
+  ・ID-51 アイコム50周年記念モデル
+  ・ID-51 新機能プラスモデル
+  ※本クローニングソフトウェアをダウンロードする前に、 ”インストールガイド” をお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+
+[容量]
+  4.30MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - ”インストールガイド” -> /support/manual/3136/
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-51+%E6%96%B0%E6%A9%9F%E8%83%BD%E3%83%97%E3%83%A9%E3%82%B9%E3%83%A2%E3%83%87%E3%83%AB%7CID-51+%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%A050%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%83%A2%E3%83%87%E3%83%AB%7CCS-51PLUS%7CID-51+%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%A050%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%83%A2%E3%83%87%E3%83%AB%7CID-51+%E6%96%B0%E6%A9%9F%E8%83%BD%E3%83%97%E3%83%A9%E3%82%B9%E3%83%A2%E3%83%87%E3%83%AB%7CCS-51PLUS%7C&open=tab2&type=4&business=2#download_result

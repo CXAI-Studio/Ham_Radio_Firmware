@@ -1,0 +1,25 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : KRC2
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] KRC2UPG_1r6_ACC.HEX
+      url: https://ftp.elecraft.com/KRC2/firmware/KRC2UPG_1r6_ACC.HEX
+  - [firmware] KRC2UPG_1r6_STD.HEX
+      url: https://ftp.elecraft.com/KRC2/firmware/KRC2UPG_1r6_STD.HEX
+  - [firmware] KRC2_Config.zip
+      url: https://ftp.elecraft.com/KRC2/firmware/KRC2_Config.zip
+  - [firmware] KRC2_Config_Manual.pdf
+      url: https://ftp.elecraft.com/KRC2/firmware/KRC2_Config_Manual.pdf
+  - [firmware] KRC2download.zip
+      url: https://ftp.elecraft.com/KRC2/firmware/KRC2download.zip
+  - [firmware] Setup_KRC2_2-1-7.exe
+      url: https://ftp.elecraft.com/KRC2/firmware/Setup_KRC2_2-1-7.exe

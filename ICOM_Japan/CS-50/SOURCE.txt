@@ -1,0 +1,42 @@
+Product      : CS-50
+Download type: プログラミングソフトウェア
+Version      : Version 1.03
+Release date : 2025/05/02
+Official page: https://www.icom.co.jp/support/drivers/8438/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs50_ver103.zip  <https://www.icom.co.jp/api/download.php?post_id=8438&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZDczUwX3ZlcjEwMy56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  プログラミングソフトウェア
+
+[製品名]
+  CS-50
+
+[バージョン]
+  Version 1.03
+
+[公開日]
+  2025/05/02
+
+[主な変更点]
+  Version 1.02からの変更点
+  ・D-PRSのコメント/オブジェクトネーム/アイテムネームを編集したとき、内部的に不正な文字が挿入されてしまい、無線機本体に書き込むと正しくD-PRS送信ができなくなってしまっていた不具合を修正
+
+[補足説明、注意]
+  ※本ソフトウェアをダウンロードする前に、 CS-50取扱説明書 をお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+
+[容量]
+  5.66MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - CS-50取扱説明書 -> https://www.icom.co.jp/support/manual/7347/
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-50%7CCS-50%7C&open=tab2&type=4&business=2#download_result

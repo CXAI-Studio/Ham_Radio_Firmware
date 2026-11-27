@@ -1,0 +1,8 @@
+Product      : FT2D
+Category     : https://connect.yaesu.com/indivisual/items/items_cat/cat03/
+Official page: https://connect.yaesu.com/indivisual/items/ft2d/
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [software] FT2D_MAIN_SUB_DSP_JPN1901.zip
+      official title: FT2D_MAIN_SUB_DSP_(JPN)1901.zip
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/FT2D_MAIN_SUB_DSP_JPN1901.zip

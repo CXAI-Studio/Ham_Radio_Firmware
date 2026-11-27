@@ -1,0 +1,44 @@
+Product      : CS-52
+Download type: プログラミングソフトウェア
+Version      : Version 1.23
+Release date : 2025/05/02
+Official page: https://www.icom.co.jp/support/drivers/8440/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs52_ver123.zip  <https://www.icom.co.jp/api/download.php?post_id=8440&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZDczUyX3ZlcjEyMy56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  プログラミングソフトウェア
+
+[製品名]
+  CS-52
+
+[バージョン]
+  Version 1.23
+
+[公開日]
+  2025/05/02
+
+[主な変更点]
+  Version 1.22からの変更点
+  ・D-PRSのコメント/オブジェクトネーム/アイテムネームを編集したとき、内部的に不正な文字が挿入されてしまい、無線機本体に書き込むと正しくD-PRS送信ができなくなってしまっていた不具合を修正
+
+[補足説明、注意]
+  ※本ソフトウェアをダウンロードする前に、 CS-52取扱説明書 をお読みいただき、
+  インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+  ※CS-52 Version 1.23は、以前のバージョンで保存したicfファイルも読み込めます。
+
+[容量]
+  6.20MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - CS-52取扱説明書 -> https://www.icom.co.jp/support/manual/5911/
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-52%7CCS-52%7C&open=tab2&type=4&business=2#download_result

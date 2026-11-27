@@ -1,0 +1,11 @@
+Product      : FT-4XR
+Category     : VHF/UHF Handhelds
+Official page: https://yaesu.com/product-detail.aspx?Model=FT-4XR&CatName=VHF/UHF%20Handhelds
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [software] FT-4XE_Memory_Programmer_EU.zip
+      official title: FT-4XE Memory Programmer (EU)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-4XE_Memory_Programmer_EU.zip
+  - [software] FT-4XR_Memory_Programmer_USA_EXP.zip
+      official title: FT-4XR Memory Programmer (USA & EXP)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-4XR_Memory_Programmer_USA_EXP.zip

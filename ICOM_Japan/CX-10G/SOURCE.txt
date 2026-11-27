@@ -1,0 +1,61 @@
+Product      : CX-10G
+Download type: ファームウェア
+Version      : Version 1.02
+Release date : 2023/11/30
+Official page: https://www.icom.co.jp/support/drivers/7626/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CX10GJ102.zip  <https://www.icom.co.jp/api/download.php?post_id=7626&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZDWDEwR0oxMDIuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  CX-10G
+
+[バージョン]
+  Version 1.02
+
+[公開日]
+  2023/11/30
+
+[主な変更点]
+  Version1.01からの変更点
+  ・IC-905と接続した状態で電源ONしたとき、まれに認識されないことがある現象を改善
+  ・その他軽微な変更
+
+[補足説明、注意]
+  ファームウェアの更新方法は以下の2通りです。
+  1)    お客様ご自身でファームウェアを更新する場合
+  CX-10Gのファームウェアは、接続したIC-905からSDカードを使用して更新することができます。
+  CX-10GとIC-905を接続した状態で、以下の手順でファームウェアを更新してください。
+  1.    ダウンロード後、展開したファームアップデータ（例：CX10GJ102.dat）を、SDカードの IC-905フォルダー内にある「CX-10G」フォルダー にコピーします。
+  ※コピーするフォルダーはIC-905本体のファームアップとは異なりますのでご注意ください。
+  2.    ファームアップデータを書き込んだSDカードを無線機に差し込みます。
+  3.    ファームウェアを更新します。
+  3-1.    メニューから｢SDカード｣画面を表示させます。
+  3-2.    [ファームアップ (CX-10G)]をタッチし、｢ファームアップ｣画面を表示させます。
+  ※IC-905本体のファームアップとはメニューが異なりますのでご注意ください。
+  3-3.    [▼]をタッチして、内容を確認しながら画面を最後までスクロールし、同意するときは、[はい]をタッチします。
+  3-4.    ファイル選択画面が表示されますので、ファームアップデータ（例：CX10GJ102）をタッチします。
+  3-5.    記載内容をよくお読みいただき、ファームアップを実行するときは、[はい]を長く（約1秒）タッチするとファームウェアの更新が開始されます。
+  3-6.    ｢ファームウェアの書換えが完了しました。｣のダイアログが表示されると、無線機が自動的に再起動されます。
+  ・ファームウェアの更新後、セットモード内の「バージョン情報」は下記のようになります。
+  CX-10G: 1.02
+  2)    ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  58KB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> https://www.icom.co.jp/support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-905%7CCX-10G%7C&open=tab2&type=4&business=2#download_result

@@ -1,0 +1,42 @@
+Product      : CS-50
+Download type: Programming software
+Version      : Version 1.03
+Release date : 2025/05/07
+Official page: https://www.icomjapan.com/support/firmware_driver/4370/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs50_ver103.zip  <https://www.icomjapan.com/api/download.php?post_id=4370&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDczUwX3ZlcjEwMy56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Programming software
+
+[Model name]
+  CS-50
+
+[Version]
+  Version 1.03
+
+[Update]
+  2025/05/07
+
+[Major changes]
+  Changes from Version 1.02
+  - Fixed a problem in which D-PRS data could not be correctly transmitted because internally incorrect characters were inserted when the D-PRS Comment/Object Name/Item Name was edited and written to the transceiver.
+
+[Note]
+  - Before downloading, thoroughly read " CS-50 INSTRUCTIONS " for installation details and requirements.
+
+[File Size]
+  5.66MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - CS-50 INSTRUCTIONS -> https://www.icomjapan.com/support/manual/3830/
+  - manual download page -> /support/manual/?product=%7CID-50E%7CID-50A%7CCS-50%7C&open=tab2&type=4&business=3#download_result

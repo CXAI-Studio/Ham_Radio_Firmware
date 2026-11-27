@@ -1,0 +1,50 @@
+Product      : ID-31
+Download type: ファームウェア
+Version      : DSP:Ver.1.04
+Release date : 2012/03/29
+Official page: https://www.icom.co.jp/support/drivers/3555/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 31_firmup_release_j2.exe  <https://www.icom.co.jp/api/download.php?post_id=3555&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRjMxX2Zpcm11cF9yZWxlYXNlX2oyLmV4ZQ==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  ID-31
+
+[バージョン]
+  DSP:Ver.1.04
+
+[公開日]
+  2012/03/29
+
+[主な変更点]
+  FMモードでの運用中、本機のボイスメモリー機能で交信録音を終了した後に再度録音を開始しても、まれに録音できなくなることがあるなどの不具合の改善
+
+[補足説明、注意]
+  ・ファームアップを行うには、別途データ通信ケーブル：OPC-2218LUが必要です。
+  ・OPC-2218LUのご使用につきましては、付属のインストールガイドをお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+  ・本件に関してご不明な点がございましたら、 弊社サポートセンター までお問い合わせ下さい。
+  ※ファームアップの前には、無線機の設定データなどをmicroSDカードまたはCS-31を使ってパソコン上に 保存してください。
+  ※ファームアップ中は絶対に電源を切ったり、データ通信ケーブルを抜いたりしないでください。
+  ※ファームアップに必要な手順については、こちらの ID-31 ファームアップガイド を参照してください。
+  ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  499KB
+
+[形式]
+  exe
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - 弊社サポートセンター -> /support/contact/
+  - ID-31 ファームアップガイド -> /support/manual/2995/
+  - こちら -> /support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-31%7C&open=tab2&type=4&business=2#download_result

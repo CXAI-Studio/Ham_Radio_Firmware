@@ -1,0 +1,8 @@
+Product      : FTDX1200シリーズ
+Category     : https://connect.yaesu.com/indivisual/items/items_cat/cat01/
+Official page: https://connect.yaesu.com/indivisual/items/ftdx1200-m-s/
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [software] PCC-1200_v0102.zip
+      official title: PCC-1200はこちらからダウンロードできます＞＞
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/PCC-1200_v0102.zip

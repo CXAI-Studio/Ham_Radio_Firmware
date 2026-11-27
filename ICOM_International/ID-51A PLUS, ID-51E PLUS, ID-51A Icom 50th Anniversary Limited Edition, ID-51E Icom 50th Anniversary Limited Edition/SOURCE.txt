@@ -1,0 +1,80 @@
+Product      : ID-51A PLUS, ID-51E PLUS, ID-51A Icom 50th Anniversary Limited Edition, ID-51E Icom 50th Anniversary Limited Edition
+Download type: Firmware
+Version      : Release E5
+Release date : 2020/01/31
+Official page: https://www.icomjapan.com/support/firmware_driver/2585/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 51PLUS_firmup_release_e5.zip  <https://www.icomjapan.com/api/download.php?post_id=2585&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkY1MVBMVVNfZmlybXVwX3JlbGVhc2VfZTUuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  ID-51A PLUS, ID-51E PLUS, ID-51A Icom 50th Anniversary Limited Edition, ID-51E Icom 50th Anniversary Limited Edition
+
+[Version]
+  Release E5
+
+[Update]
+  2020/01/31
+
+[Major changes]
+  Changes from Release E4
+  Fixed the problem where the standby beep may sound approximately two seconds after receiving a reply when simply pushing PTT to key up the repeater.  This occurred on transceivers using Release E3 or Release E4 firmware.
+  To update the firmware
+  Thoroughly read " Firmware update instructions " and follow the instructions in it.
+  An OPC-2350LU or OPC-2218LU is required to install the firmware update. To use the OPC-2218LU for the first time, a USB driver is required. Download the driver  here .
+  Making a backup file of programmed contents and settings before updating the firmware is recommended.
+  The DSP firmware will be updated to 1.05.
+
+[File Size]
+  1.52MB
+
+[File Type]
+  zip
+
+Related links found on the official page:
+  - Firmware update instructions -> /support/manual/1926/
+  - here -> /support/firmware_driver/1999/
+
+==============================================================================
+
+Product      : ID-51A PLUS, ID-51E PLUS, ID-51A Icom 50th Anniversary Limited Edition, ID-51E Icom 50th Anniversary Limited Edition
+Download type: Cloning software
+Version      : Revision 1.00
+Release date : 2014/08/22
+Official page: https://www.icomjapan.com/support/firmware_driver/2446/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-346002-001.zip  <https://www.icomjapan.com/api/download.php?post_id=2446&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkZDRC0zNDYwMDItMDAxLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  ID-51A PLUS, ID-51E PLUS, ID-51A Icom 50th Anniversary Limited Edition, ID-51E Icom 50th Anniversary Limited Edition
+
+[Version]
+  Revision 1.00
+
+[Update]
+  2014/08/22
+
+[Major changes]
+  New cloning software
+  This cloning software is only for the ID-51 PLUS and the ID-51 Icom 50th Anniversary Limited Edition transceivers. You cannot use it with the standard ID-51A and ID-51E transceivers.
+  Before downloading, thoroughly read  "ID-51A/E (50th Anniversary/PLUS) Cloning Software Instructions"  for installation details and requirements.
+
+[File Size]
+  4.30MB
+
+[File Type]
+  zip
+
+Related links found on the official page:
+  - "ID-51A/E (50th Anniversary/PLUS) Cloning Software Instructions" -> /support/manual/2346/

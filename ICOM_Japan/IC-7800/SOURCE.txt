@@ -1,0 +1,57 @@
+Product      : IC-7800
+Download type: ファームウェア
+Version      : Version 3.10
+Release date : 2015/05/21
+Official page: https://www.icom.co.jp/support/drivers/3595/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7800_310.zip  <https://www.icom.co.jp/api/download.php?post_id=3595&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRjc4MDBfMzEwLnppcA==>
+  - 7800firmutl_v100.exe  <https://www.icom.co.jp/uploads/support/drivers/download/7800firmutl_v100.exe>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  IC-7800
+
+[バージョン]
+  Version 3.10
+
+[公開日]
+  2015/05/21
+
+[主な変更点]
+  ・アンテナコントローラー、およびログソフト用のCI-V コマンドを追加
+  ・「MOS-FET」をSEND Relay Type の初期値に変更
+  ※詳しくは、 IC-7800 ～Version 3.10 ファームウェアのアップデートについて をご覧ください。
+
+[補足説明、注意]
+  ・ 2004 年5 月以前に国内で販売したIC-7800 にファームウェアVersion 3.00 以降を導入するには、本体の改修が必要です。改修が必要なIC-7800 をお持ちのオーナー様には、個別にご案内しております。ご不明な点がございましたら、 アイユーズ(HF サポートセンター) にお問い合わせください。
+  ※ファームウェア書き換えの前に
+  取扱説明書内の「ファームアップの書き換えについて(Page14-8)」をご覧ください。取扱説明書の最新版は こちらのページからダウンロード できます。
+  設定データをCF カードに保存しておくことをおすすめします。ファームウェアの書き換えにより、設定データが消去されることがあります。
+  ※ファームウェアの書き換え中は絶対に無線機の電源を切らないでください。
+  ※パソコンからファームウェアの書き換えをする場合、Firm Utility が必要です。Firm Utility をダウンロードするには、 こちらをクリック してください。
+  ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+  ※本ファームウェアはIC-7800 を最新バージョンにアップデートします。IC-7800 Version 2.30 より以前のファームウェアからアップデートする場合、旧バージョンのアップデート内容も合わせてご覧ください。旧バージョンのアップデート内容は こちらからダウンロード できます。
+
+[容量]
+  4.10MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - IC-7800 ～Version 3.10 ファームウェアのアップデートについて -> /support/manual/3189/
+  - アイユーズ(HF サポートセンター) -> /iuse/contact/
+  - こちらのページからダウンロード -> /support/manual/2266/
+  - こちらをクリック -> /uploads/support/drivers/download/7800firmutl_v100.exe
+  - こちら -> /support/drivers/paid_service.html
+  - こちらからダウンロード -> /support/personal/manual/?keyword=7800&amp;open=tab2&amp;type=4&amp;business=2#download_result
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-7800%7C&open=tab2&type=4&business=2#download_result

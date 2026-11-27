@@ -1,0 +1,20 @@
+Product      : FT-70DR
+Category     : VHF/UHF Handhelds
+Official page: https://yaesu.com/product-detail.aspx?Model=FT-70DR&CatName=VHF/UHF%20Handhelds
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] ADMS-10_FT-70D_IM_ENG_2211-C.pdf
+      official title: FT-70DR/DE Programming Software ADMS-10 Instruction Manual (2211-C)
+      url: https://yaesu.com/Files/DFDF4D53-1B78-7375-E6C7A6E4B192BE13/ADMS-10_FT-70D_IM_ENG_2211-C.pdf
+  - [software] FT-70D_ADMS-10_ENG.zip
+      official title: FT-70DR/FT-70DE ADMS-10 Programming Software (Ver.1.0.1.0)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-70D_ADMS-10_ENG.zip
+  - [software] FT-70D_ver111(EXP).zip
+      official title: FT-70DR/DE Firmware Update MAIN (EXP: Ver. 1.11)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-70D_ver111(EXP).zip
+  - [software] FT-70D_ver111(USA).zip
+      official title: FT-70DR/DE Firmware Update MAIN (USA: Ver. 1.11)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-70D_ver111(USA).zip
+  - [manual] FT-70DR Firmware Update Information (Rev 1) 11-08-17.pdf
+      official title: FT-70DR/FT-70DE Update Firmware Information (Rev 1) 11/08/17
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-70DR%20Firmware%20Update%20Information%20(Rev%201)%2011-08-17.pdf

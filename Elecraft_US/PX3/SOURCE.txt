@@ -1,0 +1,23 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : PX3
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] px3fwnotes.rtf
+      url: https://ftp.elecraft.com/PX3/firmware/px3fwnotes.rtf
+  - [firmware] px3m0148.hex
+      url: https://ftp.elecraft.com/PX3/firmware/px3m0148.hex
+  - [utility-win] PX3_Utility_Setup_1_15_8_1.exe
+      url: https://ftp.elecraft.com/PX3/Utilities/PX3_Utility_Setup_1_15_8_1.exe
+  - [utility-mac] PX3UtilityOSX_1_15_9_18.zip
+      url: https://ftp.elecraft.com/PX3/Utilities/PX3UtilityOSX_1_15_9_18.zip
+  - [utility-linux] PX3UtilityLINUX64BIT_1_19_9_6.tar.gz
+      url: https://ftp.elecraft.com/PX3/Utilities/PX3UtilityLINUX64BIT_1_19_9_6.tar.gz

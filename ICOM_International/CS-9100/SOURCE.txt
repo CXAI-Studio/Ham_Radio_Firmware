@@ -1,0 +1,44 @@
+Product      : CS-9100
+Download type: Cloning software
+Version      : Revision 1.02
+Release date : 2022/03/24
+Official page: https://www.icomjapan.com/support/firmware_driver/3518/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs9100_up_rev102.zip  <https://www.icomjapan.com/api/download.php?post_id=3518&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDczkxMDBfdXBfcmV2MTAyLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  CS-9100
+
+[Version]
+  Revision 1.02
+
+[Update]
+  2022/03/24
+
+[Major changes]
+  Changes from Revision 1.01
+  Improved that the IC-9100 is not displayed in the COM port search window list, depending on the PC.
+
+[Note]
+  You must have the CS-9100 cloning software installed before you install this update.
+  CS-9100 Revision 1.02 can read icf files that are made by Revision 1.01 or earlier.
+  The driver for USB 3.0 is downloadable here .
+
+[File Size]
+  4.39MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - here -> https://www.icomjapan.com/support/firmware_driver/1974/
+  - manual download page -> /support/manual/?product=%7CIC-9100%7CCS-9100%7CIC-9100%7CArray%7C&open=tab2&type=4&business=3#download_result

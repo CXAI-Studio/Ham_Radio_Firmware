@@ -1,0 +1,11 @@
+Product      : FT-65R
+Category     : VHF/UHF Handhelds
+Official page: https://yaesu.com/product-detail.aspx?Model=FT-65R&CatName=VHF/UHF%20Handhelds
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [software] FT-65_Memory_Programmer_EXP.zip
+      official title: FT-65R/FT-65E Memory Programmer (EXP)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-65_Memory_Programmer_EXP.zip
+  - [software] FT-65_Memory_Programmer_v110_USA_EU.zip
+      official title: FT-65R/FT-65E Memory Programmer v110 (USA/EU)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-65_Memory_Programmer_v110_USA_EU.zip

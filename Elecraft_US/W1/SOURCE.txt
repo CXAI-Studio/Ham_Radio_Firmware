@@ -1,0 +1,21 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : W1
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] W1 Serial Command Set Rev C-1.pdf
+      url: https://ftp.elecraft.com/W1/firmware/W1%20Serial%20Command%20Set%20Rev%20C-1.pdf
+  - [firmware] W1_VB_Package.zip
+      url: https://ftp.elecraft.com/W1/firmware/W1_VB_Package.zip
+  - [firmware] W1_VB_ReadMeFirst.txt
+      url: https://ftp.elecraft.com/W1/firmware/W1_VB_ReadMeFirst.txt
+  - [firmware] W1_VB_Source_Code.zip
+      url: https://ftp.elecraft.com/W1/firmware/W1_VB_Source_Code.zip

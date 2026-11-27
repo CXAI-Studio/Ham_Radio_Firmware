@@ -1,0 +1,43 @@
+Product      : CS-80/880
+Download type: クローニングソフトウェア
+Version      : Rev1.10
+Release date : 2011/07/04
+Official page: https://www.icom.co.jp/support/drivers/4103/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-318801-003.exe  <https://www.icom.co.jp/api/download.php?post_id=4103&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRkNELTMxODgwMS0wMDMuZXhl>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  クローニングソフトウェア
+
+[製品名]
+  CS-80/880
+
+[バージョン]
+  Rev1.10
+
+[公開日]
+  2011/07/04
+
+[主な変更点]
+  ・ ゲートウェイ自動設定の初期値を、OFFからAutoに変更
+
+[補足説明、注意]
+  デジタルトランシーバー ID-80/ID-880専用クローニングソフトウェア
+  ダウンロードする前にCS-80/880の取扱説明書をお読みください。
+  また、レピータリストは ”こちら” からダウンロードしてください。
+
+[容量]
+  3.08MB
+
+[形式]
+  exe
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - ”こちら” -> https://www.icom.co.jp/support/personal/firmware_driver/?product=%7CID-880%7CID-80%7CCS-80%7C&amp;frm_type=%E3%83%AC%E3%83%94%E3%83%BC%E3%82%BF%E3%83%AA%E3%82%B9%E3%83%88&amp;class=&amp;open=tab2&amp;type=5&amp;business=2&amp;old=true#download_result
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-80%7CID-880%7CCS-80%7C&open=tab2&type=4&business=2#download_result

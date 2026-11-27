@@ -1,0 +1,5 @@
+[001/001] SmartSDR_v4.3.19_arm64.msi
+	Size:	530,411,520
+	CRC-32:	566E255A
+	MD-5:	0a82f3ade0f4c39f963c45feaa8d7553
+-------------------- FILE SIGNATURE COMPLETE --------------------

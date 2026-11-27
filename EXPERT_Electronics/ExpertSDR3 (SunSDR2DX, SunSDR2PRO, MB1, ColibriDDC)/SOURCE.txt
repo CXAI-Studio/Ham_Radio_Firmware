@@ -1,0 +1,15 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : EXPERT_Electronics
+           Expert Electronics = EXPERT / SunSDR (eesdr.com) — ロシア / Russia
+Product  : ExpertSDR3 (SunSDR2DX, SunSDR2PRO, MB1, ColibriDDC)
+Page     : https://eesdr.com/en/software
+
+NOTE: Expert Electronics ships the SunSDR2DX / SunSDR2PRO / MB1 / ColibriDDC firmware
+      inside the ExpertSDR3 distribution; no standalone firmware blob is published.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware/software (Windows)] ExpertSDR3-1.3.2-Windows-x86_64-setup.exe
+      url: https://disk.yandex.ru/d/CrVuGiVxY-hUKA :: /Windows/ExpertSDR3-1.3.2-Windows-x86_64-setup.exe
+  - [checksum] ExpertSDR3-1.3.2-Windows-x86_64-setup.exe.sha256
+      url: https://disk.yandex.ru/d/CrVuGiVxY-hUKA :: /Windows/ExpertSDR3-1.3.2-Windows-x86_64-setup.exe.sha256

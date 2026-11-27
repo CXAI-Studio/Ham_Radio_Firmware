@@ -1,0 +1,46 @@
+Product      : IC-7800
+Download type: Firmware
+Version      : Version.3.10
+Release date : 2015/05/21
+Official page: https://www.icomjapan.com/support/firmware_driver/2380/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7800_310.zip  <https://www.icomjapan.com/api/download.php?post_id=2380&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkY3ODAwXzMxMC56aXA=>
+  - 7800FirmUtl.zip  <https://www.icomjapan.com/uploads/support/firmware_driver/common/7800FirmUtl.zip>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-7800
+
+[Version]
+  Version.3.10
+
+[Update]
+  2015/05/21
+
+[Major changes]
+  Improvements
+  CI-V commands for antenna control and logging software have been added.
+  "MOS-FET" is now the default value of “SEND Relay Type.”
+  Refer to  IC-7800 Information for Firmware version 3.10  for details.
+  Thoroughly read Section 16 (UPDATING THE FIRMWARE) of the  instruction manual (here)  for details of what the update requires.
+  Backup your transceiver’s data onto a CF card as it is possible that your data could get lost or corrupted during the update.
+  Never turn OFF the transceiver power during the update.
+  The firmware update utility is necessary when updating the firmware through a LAN. Download the utility  here .
+  This firmware updates to the latest firmware version. If you update from an earlier version, review all previous update information as well for additional feature details. Download the information  here .
+
+[File Size]
+  4.10MB
+
+[File Type]
+  zip
+
+Related links found on the official page:
+  - IC-7800 Information for Firmware version 3.10 -> /support/manual/2368/
+  - instruction manual (here) -> /support/manual/2367/
+  - here -> /uploads/support/firmware_driver/common/7800FirmUtl.zip
+  - here -> /support/manual/?keyword=IC-7800&amp;open=tab2&amp;type=4#download_result

@@ -1,0 +1,23 @@
+Product      : FT-710
+Category     : HF Transceivers/Amplifiers
+Official page: https://yaesu.com/product-detail.aspx?Model=FT-710&CatName=HF%20Transceivers/Amplifiers
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] Firmware_Ver_Up_Manual_ENG_FT-710_2211-A.pdf
+      official title: FT-710 Firmware Upgrade Manual
+      url: https://yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/Firmware_Ver_Up_Manual_ENG_FT-710_2211-A.pdf
+  - [manual] SCU-LAN10_Firmware_Ver_Up_Manual_ENG_2310-A.pdf
+      official title: SCU-LAN10 Firmware Upgrade Manual (2310-A)
+      url: https://yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/SCU-LAN10_Firmware_Ver_Up_Manual_ENG_2310-A.pdf
+  - [manual] FT-710 Firmware Update Information 2-29-24.pdf
+      official title: FT-710 Firmware Update Information (2/29/24)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-710%20Firmware%20Update%20Information%202-29-24.pdf
+  - [software] FT-710_Firmware_updata_202402.zip
+      official title: FT-710 Firmware Update 202402 (2/29/24)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-710_Firmware_updata_202402.zip
+  - [manual] Network Remote Control System SCU-LAN10_Firmware_Software Update Information.pdf
+      official title: Network Remote Control System SCU-LAN10 Upgrade Firmware/Software Information (11/1/23)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/Network%20Remote%20Control%20System%20SCU-LAN10_Firmware_Software%20Update%20Information.pdf
+  - [software] SCU-LAN10_Firmware_Software.zip
+      official title: Network Remote Control System SCU-LAN10 Upgrade Firmware Ver3.00 (11/1/23)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/SCU-LAN10_Firmware_Software.zip

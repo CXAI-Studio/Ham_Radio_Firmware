@@ -1,0 +1,92 @@
+Product      : IC-705
+Download type: Firmware
+Version      : Version 1.40
+Release date : 2025/08/21
+Official page: https://www.icomjapan.com/support/firmware_driver/4422/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 705E140.zip  <https://www.icomjapan.com/api/download.php?post_id=4422&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkY3MDVFMTQwLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-705
+
+[Version]
+  Version 1.40
+
+[Update]
+  2025/08/21
+
+[Major changes]
+  Changes from Version 1.32
+  -Improved the importing repeater list.
+  Supported importing repeater list while retaining the existing order.
+  -Added the ability to select other near repeaters using the dial after entering an access repeater using the Near Repeater Search function on the DR screen.
+  -Improved the Share Pictures function.
+  -Added the percentage display for the picture data received.
+  -Added the visibility of the received block.
+  -Improved so that a beep sounds after finishing the transmission using the DV Fast Data function.
+  -Added an option for the Digital Repeater Set function.
+  -Changed the display unit “m” from less than 1 km to less than 10 km on screens that display distance, such as the GPS position screen.
+  -Supported for microSDXC cards up to 256GB
+  Formatting on the transceiver is required.
+
+[Note]
+  You cannot revert to firmware version 1.24 or earlier on the serial numbers listed below, which have firmware version 1.26 or later installed.
+  IC-705    #32: Serial number 32001001 or later
+  IC-705    #33: Serial number 33001001 or later
+  IC-705-T  #36: Serial number 36001001 or later
+  IC-705    #37: Serial number 37001001 or later
+  Please note on the models listed above, if you revert to firmware version 1.24 or earlier, the audio will not be correctly output.
+  The CS-705 programming software used with this firmware can be downloaded here .
+  To update the firmware
+  1. Download and unzip the firmware data (for example, 705E140.dat) and copy it into the “IC-705” folder that is on your microSD card.
+  2. Insert the microSD card with the firmware data into the transceiver.
+  3. Update the firmware.
+  3-1. Display the SD CARD screen in the Menu.
+  3-2. Touch “Firmware Update” on the SD CARD screen to open the FIRMWARE UPDATE screen.
+  3-3. Touch [▼] to scroll to the end of the screen to read all the precautions, after you read and agree with all the precautions, touch [YES].
+  3-4. The confirmation dialog recommends making a backup of the settings and memories, touch [YES].
+  We recommend that you make a backup of them in this step, because all the settings and memories may be reset after updating the firmware.
+  3-5. After the backup file is made, and the firmware selection screen is displayed, touch the firmware update data (for example, 705E140).
+  3-6. Please carefully read all the precautions, and when you want to execute it, touch [Yes] for 1 second to start the firmware update.
+  3-7. When the update is completed, "Firmware updating has completed.” is displayed, and the transceiver will automatically restart.
+  If the setting data needs to be converted, it may take some time to restart.
+  4. If the settings and memories have been reset, load the settings and memories that have been backed up onto the microSD card.
+  4-1. Display the SD CARD screen in the Menu.
+  4-2. Touch “Load Setting” on the SD CARD screen to open the LOAD SETTING screen.
+  4-3. Touch the file name of the saved file.
+  4-4. Touch “ALL,” and then the dialog “Keep ‘SKIP’ settings in the Repeater List?” is displayed, touch [YES].
+  4-5. The dialog "Load file? The new “REF Adjust” setting will be saved.” is displayed, touch [Yes].
+  4-6. After the loading ends, “COMPLETED! Restart the IC-705.” is displayed, restart the transceiver.
+  After updating the firmware, the Version Information in the OTHERS Set will be as follows.
+  Main CPU: 1.40
+  Sub CPU: 1.01
+  DSP Program: 1.12
+  DSP Data: 1.00
+  FPGA: 1.01
+  DV DSP: 1.11
+  GPS: 13196
+  Bluetooth: *Depending on when the product was shipped, 1.12 or 2.01 is displayed.
+  WLAN: 2.0.0.0_2.2.0.7_3.17.0.4
+
+[File Size]
+  8.17MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+[Document]
+  Firmware Update Information
+
+Related links found on the official page:
+  - here -> https://www.icomjapan.com/support/firmware_driver/4423/
+  - manual download page -> /support/manual/?product=%7CIC-705+EUR%7CIC-705%7C&open=tab2&type=4&business=3#download_result
+  - Firmware Update Information -> https://www.icomjapan.com/support/manual/3106/

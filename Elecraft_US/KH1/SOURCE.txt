@@ -1,0 +1,23 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : KH1
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] kh1fw0127.hex
+      url: https://ftp.elecraft.com/KH1/firmware/kh1fw0127.hex
+  - [firmware] kh1fwnotes.rtf
+      url: https://ftp.elecraft.com/KH1/firmware/kh1fwnotes.rtf
+  - [utility-win] KH1_Utility_Setup_1_25_6_5.exe
+      url: https://ftp.elecraft.com/KH1/Utilities/KH1_Utility_Setup_1_25_6_5.exe
+  - [utility-mac] KH1UtilityMAC64BIT_1_25_6_16N.zip
+      url: https://ftp.elecraft.com/KH1/Utilities/KH1UtilityMAC64BIT_1_25_6_16N.zip
+  - [utility-linux] KH1UtilityLINUX64BIT_1_25_6_16.tar.gz
+      url: https://ftp.elecraft.com/KH1/Utilities/KH1UtilityLINUX64BIT_1_25_6_16.tar.gz

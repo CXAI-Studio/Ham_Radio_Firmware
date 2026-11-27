@@ -1,0 +1,26 @@
+Product      : FTDX101MP
+Category     : HF Transceivers/Amplifiers
+Official page: https://yaesu.com/product-detail.aspx?Model=FTDX101MP&CatName=HF%20Transceivers/Amplifiers
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] FTDX101 Firmware Update Information 5-14-21.pdf
+      official title: FTDX101 Firmware Update Information (5/14/21)
+      url: https://yaesu.com/Files/BB1513C8-1018-01AF-FA64508AFE05C760/FTDX101%20Firmware%20Update%20Information%205-14-21.pdf
+  - [manual] Firmware_Ver_Up_Manual_ENG_FTDX101MP_D_2104-D.pdf
+      official title: FTDX101MP/FTDX101D Firmware Upgrade Manual (2104D)
+      url: https://yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/Firmware_Ver_Up_Manual_ENG_FTDX101MP_D_2104-D.pdf
+  - [manual] SCU-LAN10_Firmware_Ver_Up_Manual_ENG_2310-A.pdf
+      official title: SCU-LAN10 Firmware Upgrade Manual (2310-A)
+      url: https://yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/SCU-LAN10_Firmware_Ver_Up_Manual_ENG_2310-A.pdf
+  - [manual] FTDX101 Firmware Update Information 11-17-25.pdf
+      official title: FTDX101 Firmware Update Information (11/17/25)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTDX101%20Firmware%20Update%20Information%2011-17-25.pdf
+  - [software] FTDX101_Firmware_update_202511.zip
+      official title: FTDX101 Firmware Update 202511 (11/17/25)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTDX101_Firmware_update_202511.zip
+  - [manual] Network Remote Control System SCU-LAN10_Firmware_Software Update Information.pdf
+      official title: Network Remote Control System SCU-LAN10 Upgrade Firmware/Software Information (11/1/23)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/Network%20Remote%20Control%20System%20SCU-LAN10_Firmware_Software%20Update%20Information.pdf
+  - [software] SCU-LAN10_Firmware_Software.zip
+      official title: Network Remote Control System SCU-LAN10 Upgrade Firmware Ver3.00 (11/1/23)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/SCU-LAN10_Firmware_Software.zip

@@ -1,0 +1,200 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TS-890S
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TS-890_V107.zip
+      official title: TS-890_V107.zip : 105MB download
+      url: https://www.kenwood.com/jp/products/amateur/hf_allmode/ts_890/pdf/TS-890_V107.zip
+  - [software] ARCP890_150.zip
+      official title: ARCP-890 Ver.1.50 :ARCP890_150.zip 14.0MB download
+      url: https://www.kenwood.com/i/products/info/amateur/ts_890/pdf/ARCP890_150.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[ts_890/ts890_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/ts_890/ts890_update_e.html
+  TS-890S Firmware update information
+  TS-890S
+  Firmware update information
+  Last updated : March 12, 2025
+  The TS-890S firmware has been updated from Version 1.06 to Version 1.07 as follows.
+  TS-890S owners can update the transceiver’s firmware by using a USB flash drive(or a PC connected via a USB cable) as detailed below.
+  Updated item : (Version 1.06 1.07) [March 12, 2025]
+  The following symptom is revised.
+  1.
+  The Transmit Power Limit screen may not be displayed correctly. (E2 type model only)
+  Updated items : (Version 1.05 1.06) [February 18, 2025]
+  The following feature is updated.
+  1.
+  Supports E2 type model.
+  The following symptoms are revised.
+  1.
+  After turning the power OFF and ON, the Audio Peak Filter settings may not be restored correctly.
+  2.
+  The TX power digital meter may not display correctly during CW semi break-in operation under certain delay time settings.
+  Updated items : (Version 1.04 1.05) [September 25, 2023]
+  The following features are updated.
+  1.
+  Changes the default value of the Menu No.6-12 "Filter Control in SSB-DATA Mode (High/Low and Shift/Width)" from "Shift & Width" to "High & Low Cut".
+  2.
+  Changes the default value of the Clock Menu No.1-01 "NTP Server Address" from "Blank" to "time.nist.gov".
+  3.
+  Stores the bandscope span frequency separately for SSB/AM/FM mode, CW/FSK/PSK mode, and DATA mode.
+  4.
+  Stores the bandscope marker shift position separately for SSB/AM/FM mode, CW/FSK/PSK mode, and DATA mode.
+  *Please also refer to the revised Instruction Manuals .
+  The following symptoms are revised.
+  1.
+  The PC control command "KY" (CW text keying) may not work correctly under certain conditions.
+  2.
+  Center frequency of the APF (Audio Peak Filter) is not corrected when IF SHIFT is varied.
+  Updated item : (Version 1.03 1.04) [July 28, 2021]
+  The following symptom is revised.
+  1.
+  When the KNS Menu No.0 "KNS Operation (LAN Connector)" is set to "On (LAN)", and the transceiver is turned ON immediately after the external DC power supply is turned ON, the startup screen may not display correctly.
+  Updated items : (Version 1.02 1.03) [March 12, 2020]
+  The following features are updated.
+  1.
+  Reduces the minimum volume of the TX monitor.
+  2.
+  Reduces TX/RX switching noise in CW full break-in operation when using the optional 270Hz roofing filter.
+  3.
+  Revises the expanded memory channels (E0~E4) default values according to the band plan.(K type model for USA and Canada only)
+  The following symptom is revised.
+  1.
+  When using with the WSJT-X software, "Fake It" function may not work correctly.
+  Updated item : (Version 1.01 1.02) [January 30, 2019]
+  The following symptom is revised.
+  1.
+  The position of the bandscope RX frequency marker becomes incorrect when transmission is started under certain conditions.
+  Updated items : (Version 1.00 1.01) [September 28, 2018]
+  The following symptoms are revised.
+  1.
+  "Split Transfer A" function might not work correctly when using the TS-890S as a sub-receiver.
+  2.
+  When using the PC control command "SF" with parameters out of range, the operating mode may not be indicated on the screen correctly.
+  3.
+  Modulation signal distortion may increase under certain conditions.
+  Applicable units :
+  The firmware update is applicable to the following units.
+  Model: TS-890S
+  Serial numbers: From S/NO.B87XXXXX through S/NO.C52XXXXX approx.
+  Notes
+  :
+  You can find the serial number imprinted on the rear panel model name label; it consists of an 8-digit number beginning with "S/NO."
+  :
+  You can check the firmware version of your TS-890S by pressing [M.IN] + Power ON. After startup, the Firmware Update screen appears and shows the firmware version.
+  Firmware updating procedure using a USB flash drive
+  1)
+  Download the firmware file "TS-890_V107.zip" onto your PC.
+  2)
+  Save the downloaded firmware file "TS-890_V107.zip" to a USB flash drive's root directory without extracting the zip file.
+  *
+  You must store the firmware zip file in the root directory of the USB flash drive without extracting the zip file, otherwise the firmware cannot be updated.
+  3)
+  Press and hold the [M.IN] key, then turn the transceiver ON. The transceiver starts up with the Firmware Update screen after the start screen appears. You can verify the current firmware version.
+  4)
+  Insert the USB flash drive containing the firmware zip file in the USB-A connector on the front panel. The firmware updating progress bar appears on the screen. Upon completion of the firmware updating, "The firmware update is completed" appears on the screen.
+  5)
+  Turn the transceiver OFF.
+  6)
+  Remove the USB flash drive.
+  7)
+  Turn the transceiver ON again.
+  The transceiver restarts with the new firmware enabled.
+  Firmware updating procedure using a PC connected via a USB cable
+  1)
+  Download the firmware file "TS-890_V107.zip" onto your PC.
+  2)
+  Connect a USB cable, extended from your PC, to the (USB-B) connector on the rear panel.
+  *
+  The firmware cannot be updated even if a PC and the COM connector was connected using an RS-232C cable.
+  3)
+  Press and hold the [M.IN] key, then turn the transceiver ON.The transceiver starts up with the Firmware Update screen after the start screen appears. You can verify the current firmware version.Upon detection of the transceiver by your PC, the transceiver is distinguished as a removable memory device named "TS-890".
+  4)
+  Drag and drop the firmware zip file onto the "TS-890" removable memory device without extracting. The firmware updating progress bar appears on the screen. Upon completion of the firmware updating, "The firmware update is completed" appears on the screen.
+  5)
+  Turn the transceiver OFF.
+  6)
+  Turn the transceiver ON again.
+  The transceiver restarts with the new firmware enabled.
+  Notes:
+  :
+  Depending on the number of CPUs being updated, the time necessary for updating may vary. It can take 20 to 30 minutes to update the firmware.
+  :
+  If a message notifying you of an update failure appears during the firmware updating, refer to the Instruction Manual page 18-9.(Error Messages)
+  Downloading
+  Only if you agree to the following "Usage Notes", click "Agr
+
+[ts_890/arcp890_e.html]
+  https://www.kenwood.com/i/products/info/amateur/ts_890/arcp890_e.html
+  KENWOOD Radio Control Program ARCP-890
+  KENWOOD Radio Control Program
+  ARCP-890 Version 1.50
+  Last updated : February 18, 2025
+  About this software
+  This is the control software for the TS-890S transceiver. It is used to control the TS-890S via a PC.
+  The transceiver data, such as the memory, the menu, and the Auto Mode frequency, can be edited and saved using a PC via this software, and the data can also be written to the transceiver.
+  The TS-890S transceiver can also be remotely controlled with this software via a network. For details of the remote control operations, please refer to the "TS-890S KENWOOD NETWORK COMMAND SYSTEM Setting Manual" (PDF:1.6MB).
+  About virtual COM port driver
+  A virtual COM port driver needs to be installed onto the PC to use the ARCP-890 with a USB cable.
+  ATTENTION:Do not connect the transceiver to a PC using a USB cable before installing the virtual COM port driver.
+  Operating Environment
+  1.
+  Operating System (OS)
+  Windows ® 10
+  Windows ® 11
+  Note:
+  This software is designed to run on the above operating systems.
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  100 MB or more of free hard drive space.
+  5.
+  Runtime
+  Microsoft .NET Framework 4.8.1.
+  6.
+  Peripheral Devices
+  A display with resolutions higher than SXGA (1280 x 1024).
+  A keyboard and a mouse, or other pointing devices.
+  USB 2.0 or RS-232C interface.
+  Network function
+  Available networking environment (LAN or high-speed broadband)
+  Note:
+  If the transceiver is connected to a PC using a USB cable, ensure that the connection is directly in place. ARCP-890 may not behave properly if a connection is in place through a USB hub..
+  Download and install the virtual COM port driver to make a USB connection possible for command communications via a USB connector.
+  Following are the equipment and software that are required to enable voice communications to be transmitted and received by using the PC's speaker/microphone (or a headset) with a USB cable instead of the transciever's speaker/microphone.
+  ARUA-10 software.
+  Sound function.
+  A speaker and a microphone.(Or a headset.)
+  7.
+  Network function and available networking environment (LAN or high-speed broadband) is necessary when remotely controlling the TS-890S via a network.
+  Usage Notes
+  If you are remotely controlling the Transceiver using this software via a network such as the Internet, you must conform to the radio laws and relevant domestic laws of the country and/or area where the Transceiver and relevant equipment are installed.
+  The network environment (including the Internet provider) and/or PC security software configuration may affect the ability of the remote operation to work correctly. It may work correctly after changing the configuration network communications equipment or PCs. If security software and network routers are used on the network, then it is necessary for both host and remote stations to open the TCP ports that will be used for transceiver's PC control command. Please refer to the network communications equipment and PC user manuals for details on how to change their configuration, and take responsibility for configuring the network.
+  If any problem occurs while you are remotely controlling the Transceiver and relevant equipment, the responsibility of finding a solution to the problem is left solely to the user who remotely control the Transceiver and relevant equipment.
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVCKENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVCKENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be made by the User's designation. The User shall take for the use and effects of this Software.
+  JVCKENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a calling opportunity caused by a failure or performance error of this Software.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installing the ARCP-890
+  Extract the downloaded file "ARCP890_150.zip" into a designated folder.In the designated folder, a folder labeled "ARCP890_150" will be created.Execute the "Setup.exe" in the folder labeled "ARCP890_150", and follow the instructions that appear on the display to install ARCP-890.
+  Note:
+  Administrator privileges are required when installing the software.
+  To update ARCP-890, execute the same procedure as used for installation, and follow the instructions that appear on the display to install the software. The latest update is written and installed over the currently installed program.
+  Uninstalling the ARCP-890
+  Select "ARCP-890" in "Settings - Apps & features" and follow the instructions that appear on the display to uninstall the software. Or double-click "Setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Administrative privileges are required to uninstall ARCP-890.
+  Always exit ARCP-890 before uninstalling the software.
+  If you agree with the details listed above, click the following link

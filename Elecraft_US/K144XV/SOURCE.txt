@@ -1,0 +1,23 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : K144XV
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] k144XVfwnotes.rtf
+      url: https://ftp.elecraft.com/K144XV/firmware/k144XVfwnotes.rtf
+  - [firmware] xmcu0104.hex
+      url: https://ftp.elecraft.com/K144XV/firmware/xmcu0104.hex
+  - [utility-win] K144XV_Utility_Setup_1_16_7_25.exe
+      url: https://ftp.elecraft.com/K144XV/Utilities/K144XV_Utility_Setup_1_16_7_25.exe
+  - [utility-mac] K144XVUtilityOSX_1_13_3_10.zip
+      url: https://ftp.elecraft.com/K144XV/Utilities/K144XVUtilityOSX_1_13_3_10.zip
+  - [utility-linux] K144XVUtilityLINUX64BIT_1_19_9_6.tar
+      url: https://ftp.elecraft.com/K144XV/Utilities/K144XVUtilityLINUX64BIT_1_19_9_6.tar

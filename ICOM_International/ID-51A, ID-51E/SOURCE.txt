@@ -1,0 +1,38 @@
+Product      : ID-51A, ID-51E
+Download type: Cloning software
+Version      : Rev 1.02
+Release date : 2012/12/26
+Official page: https://www.icomjapan.com/support/firmware_driver/3255/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-346001-003.zip  <https://www.icomjapan.com/api/download.php?post_id=3255&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDRC0zNDYwMDEtMDAzLnppcA==>
+  - ID51_icf.zip  <https://www.icomjapan.com/uploads/support/firmware_driver/ID51_icf.zip>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  ID-51A, ID-51E
+
+[Version]
+  Rev 1.02
+
+[Update]
+  2012/12/26
+
+[Major changes]
+  You cannot use this cloning software with the ID-51 PLUS and the ID-51 Icom 50th Anniversary Limited Edition transceivers.
+  Before downloading, thoroughly read "  ID-51A/E Cloning Software Instructions " for installation details and requirements.
+  Please also download the  "D-STAR repeater list"  from here.
+
+[File Size]
+  4.16MB
+
+[File Type]
+  zip
+
+Related links found on the official page:
+  - ID-51A/E Cloning Software Instructions -> https://www.icomjapan.com/support/manual/2347/
+  - "D-STAR repeater list" -> /uploads/support/firmware_driver/ID51_icf.zip

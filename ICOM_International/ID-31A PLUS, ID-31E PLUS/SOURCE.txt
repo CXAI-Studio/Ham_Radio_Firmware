@@ -1,0 +1,45 @@
+Product      : ID-31A PLUS, ID-31E PLUS
+Download type: Firmware
+Version      : Release E4
+Release date : 2020/01/31
+Official page: https://www.icomjapan.com/support/firmware_driver/2584/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 31PLUS_firmup_release_e4.zip  <https://www.icomjapan.com/api/download.php?post_id=2584&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkYzMVBMVVNfZmlybXVwX3JlbGVhc2VfZTQuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  ID-31A PLUS, ID-31E PLUS
+
+[Version]
+  Release E4
+
+[Update]
+  2020/01/31
+
+[Major changes]
+  Changes from Release E3
+  Fixed the problem where the standby beep may sound approximately two seconds after receiving a reply when simply pushing PTT to key up the repeater.  This occurred on transceivers using Release E2 or Release E3 firmware.
+  To update the firmware
+  Thoroughly read " Firmware update instructions " and follow the instructions in it.
+  An OPC-2350LU or OPC-2218LU is required to install the firmware update. To use the OPC-2218LU for the first time, a USB driver is required. Download the driver  here .
+  Making a backup file of programmed contents and settings before updating the firmware is recommended.
+  The DSP firmware will be updated to 1.04.
+
+[File Size]
+  1.51MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - Firmware update instructions -> /support/manual/1927/
+  - here -> /support/firmware_driver/1999/
+  - manual download page -> /support/manual/?product=%7CID-31E+PLUS%7CID-31A+PLUS%7C&open=tab2&type=4&business=3#download_result

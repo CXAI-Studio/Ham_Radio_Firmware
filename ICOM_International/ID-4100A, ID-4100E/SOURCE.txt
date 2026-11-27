@@ -1,0 +1,89 @@
+Product      : ID-4100A, ID-4100E
+Download type: Cloning software
+Version      : Revision 1.00
+Release date : 2017/04/24
+Official page: https://www.icomjapan.com/support/firmware_driver/2436/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-387411-001.zip  <https://www.icomjapan.com/api/download.php?post_id=2436&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkZDRC0zODc0MTEtMDAxLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  ID-4100A, ID-4100E
+
+[Version]
+  Revision 1.00
+
+[Update]
+  2017/04/24
+
+[Major changes]
+  New cloning software
+  Before downloading, thoroughly read " ID-4100A/E Cloning Software INSTRUCTION MANUAL " for installation details and requirements.
+
+[File Size]
+  3.73MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - ID-4100A/E Cloning Software INSTRUCTION MANUAL -> /support/manual/1632/
+  - manual download page -> /support/manual/?product=%7CID-4100E%7CID-4100A%7C&open=tab2&type=4&business=3#download_result
+
+==============================================================================
+
+Product      : ID-4100A, ID-4100E
+Download type: Firmware
+Version      : Version 1.05
+Release date : 2020/01/31
+Official page: https://www.icomjapan.com/support/firmware_driver/2587/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 4100E105.zip  <https://www.icomjapan.com/api/download.php?post_id=2587&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkY0MTAwRTEwNS56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  ID-4100A, ID-4100E
+
+[Version]
+  Version 1.05
+
+[Update]
+  2020/01/31
+
+[Major changes]
+  Changes from Version 1.04
+  Fixed the problem where the standby beep may sound approximately two seconds after receiving a reply when simply pushing PTT to key up the repeater.  This occurred on transceivers using Version 1.03 or Version 1.04 firmware.
+  To update the firmware
+  Thoroughly read 13. UPDATING THE FIRMWARE of the  ADVANCED MANUAL  and follow the instructions in it.
+  Making a backup file of programmed contents and settings before updating the firmware is recommended.
+  The firmware will be updated to the following versions.
+  CPU M: 1.05
+  S: 1.00
+  C: 1.01
+  DSP: 1.03
+
+[File Size]
+  1.02MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - ADVANCED MANUAL -> /support/manual/1634/
+  - manual download page -> /support/manual/?product=%7CID-4100E%7CID-4100A%7C&open=tab2&type=4&business=3#download_result

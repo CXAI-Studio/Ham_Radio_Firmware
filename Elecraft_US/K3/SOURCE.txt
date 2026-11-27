@@ -1,0 +1,35 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : K3
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] DTBL0014.HEX
+      url: https://ftp.elecraft.com/K3/firmware/DTBL0014.HEX
+  - [firmware] haux0288.hex
+      url: https://ftp.elecraft.com/K3/firmware/haux0288.hex
+  - [firmware] hdsp0288.hex
+      url: https://ftp.elecraft.com/K3/firmware/hdsp0288.hex
+  - [firmware] hfpf0126.hex
+      url: https://ftp.elecraft.com/K3/firmware/hfpf0126.hex
+  - [firmware] hfwnotes.rtf
+      url: https://ftp.elecraft.com/K3/firmware/hfwnotes.rtf
+  - [firmware] hmcu0567.hex
+      url: https://ftp.elecraft.com/K3/firmware/hmcu0567.hex
+  - [firmware] hmcu0567b.hex
+      url: https://ftp.elecraft.com/K3/firmware/hmcu0567b.hex
+  - [firmware] tboot8.hex
+      url: https://ftp.elecraft.com/K3/firmware/tboot8.hex
+  - [utility-win] K3_Utility_Setup_1_25_6_19.exe
+      url: https://ftp.elecraft.com/K3/Utilities/K3_Utility_Setup_1_25_6_19.exe
+  - [utility-mac] K3UtilityOSX_1_16_6_25.zip
+      url: https://ftp.elecraft.com/K3/Utilities/K3UtilityOSX_1_16_6_25.zip
+  - [utility-linux] K3UtilityLINUX_1_18_6_28.tar.gz
+      url: https://ftp.elecraft.com/K3/Utilities/K3UtilityLINUX_1_18_6_28.tar.gz

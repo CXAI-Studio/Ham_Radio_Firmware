@@ -1,0 +1,42 @@
+Product      : Utility for ID-RP3
+Download type: プログラミングソフトウェア
+Version      : Version 1.00
+Release date : 2023/04/12
+Official page: https://www.icom.co.jp/support/drivers/7221/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Utility_for_rp3_jpn_ver100.zip  <https://www.icom.co.jp/api/download.php?post_id=7221&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZVdGlsaXR5X2Zvcl9ycDNfanBuX3ZlcjEwMC56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  プログラミングソフトウェア
+
+[製品名]
+  Utility for ID-RP3
+
+[バージョン]
+  Version 1.00
+
+[公開日]
+  2023/04/12
+
+[主な変更点]
+  新規公開
+
+[補足説明、注意]
+  ※本ソフトウェアをダウンロードする前に “ID-RP4010V/ID-RP1200VD 取扱説明書[設定編]” 、 “UX-262 導入ガイド” をお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+
+[容量]
+  3.90MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - “ID-RP4010V/ID-RP1200VD 取扱説明書[設定編]” -> /support/manual/7216/
+  - “UX-262 導入ガイド” -> /support/manual/7217/
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-RP4010V%7CID-RP1200VD%7CUX-262%7CID-RP1200VD%7CID-RP4010V%7CUX-262%7C&open=tab2&type=4&business=2#download_result

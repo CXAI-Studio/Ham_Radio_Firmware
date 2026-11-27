@@ -1,0 +1,17 @@
+Product      : FT1XD / FT1D
+Category     : https://connect.yaesu.com/indivisual/items/items_cat/cat03/
+Official page: https://connect.yaesu.com/indivisual/items/ft1xd-ft1d/
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [software] FT1D_ver207_JPN.zip
+      official title: FT1D_ver207_JPN.zip
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/FT1D_ver207_JPN.zip
+  - [software] PCTOOL_v0410.zip
+      official title: PCTOOL_v0410.zip
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/PCTOOL_v0410.zip
+  - [software] FT1XD_ver1207_JPN.zip
+      official title: FT1XD_ver1207_JPN.zip
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/FT1XD_ver1207_JPN.zip
+  - [manual] SCU-16_USB_Serial_Cable_OM_J.pdf
+      official title: インストールマニュアル
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/SCU-16_USB_Serial_Cable_OM_J.pdf

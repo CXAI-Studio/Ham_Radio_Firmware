@@ -1,0 +1,293 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TM-D710G
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TM-D710G_Main_V102E.zip
+      official title: TM-D710G_Main_V102E.zip : 1.17MB download
+      url: https://www.kenwood.com/i/products/info/amateur/data/TM-D710G_Main_V102E.zip
+  - [firmware] TM-D710G_OpPanel_V104E.zip
+      official title: TM-D710G_OpPanel_V104E.zip : 1.19MB download
+      url: https://www.kenwood.com/i/products/info/amateur/image/TM-D710G_OpPanel_V104E.zip
+  - [software] M6A103.zip
+      official title: Download MCP-6A Version 1.03 (filename: M6A103.zip ; file size: 28.2MB)
+      url: https://www.kenwood.com/jp/products/amateur/mobile/image/M6A103.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[tmd710g_main_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/tmd710g_main_update_e.html
+  TM-D710GA/TM-D710GE Main firmware update information
+  TM-D710GA / TM-D710GE
+  Main firmware update information
+  Last updated : November 25, 2020
+  The TM-D710GA/GE transceiver's main firmware has been updated from Version 1.01 to Version 1.02 as follows.
+  We are offering the firmware updating program to the TM-D710GA/GE owners.
+  You can update the firmware by connecting the TM-D710GA/GE to the PC by using an optional Programming Cable (PG-5G, or PG-5H Serial communications cable) .
+  The firmware updating program is not applicable for the TM-V71A/E or TM-D710A/E.
+  Updated item : (Ver.1.01 1.02) [November 25, 2020]
+  The following symptom is revised.
+  1.
+  When using the new accessory microphone (MC-62), microphone key presses may be falsely detected under certain conditions.
+  Updated item : (Ver.1.00 1.01) [August 26, 2020]
+  The following symptom is revised.
+  1.
+  The Memory Scan may not work correctly under certain conditions.
+  Applicable models/units :
+  The firmware updating program is applicable for following models/units.
+  Models: TM-D710GA /TM-D710GE
+  Serial numbers: From S/NO.B3Axxxxx through S/NO.C0Bxxxxx approx.
+  Notes
+  :
+  You can find the serial number imprinted on the main body bottom cover; it consists of an 8-digit number beginning with "S/NO."
+  :
+  You can check the firmware version of your TM-D710GA/GE by the following procedures.
+  1.
+  With using the MCP-6A
+  Select "Model" and then "Product Information" in the MCP-6A menu after connecting the transceiver with a PC by using the PG-5G or PG-5H PC interface cable.
+  2.
+  Without using the MCP-6A (TM-D710GA/GE standalone)
+  Press [PF1] + Power ON.
+  The firmware version appears in the left side of the LCD display.
+  :
+  The firmware updating program cannot be used for the Japanese models TM-D710G/GS.
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows ® 8.1 (32-bit or 64-bit), Windows ® 10 (32-bit or 64-bit)
+  Notes:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  Larger than the recommended Free Hard Drive Space for each OS.
+  5.
+  Runtime
+  Microsoft .NET Framework 3.5 (includes .NET 2.0 and 3.0).
+  6.
+  Peripheral Devices
+  A display with resolutions higher than VGA.(640 x 480)
+  A keyboard and a mouse, or other pointing devices.
+  An RS-232C interface.
+  An optional programming cable. (PG-5G, or PG-5H Serial communications cable)
+  Attention
+  If you do not want to lose user data, save the data using the Memory Control Program MCP-6A before updating the firmware and write the data back after updating the firmware.
+  Usage Notes
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  The quality and performance of the software is not warranted for the applicability of any users. JVCKENWOOD Corporation shall not assume liability for any defects, nor warrant anything other than is expressly provided in
+  the agreement. The selection and introduction of the products as well as the results there from shall be upon the liability of the users.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by
+  obtaining a license from JVCKENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installation :
+  1.
+  Extract the downloaded file "TM-D710G_Main_V102E.zip" into a designated folder.
+  In the designated folder, a folder labeled "TM-D710G_Main_V102E" will be created.
+  2.
+  In the folder labeled "TM-D710G_Main_V102E", the firmware updating program "TM-D710G_Main_V102_e.exe" and "TM-D710G_Main_e.chm" are automatically created.
+  Updating:
+  Click to read the firmware updating procedure.
+  Uninstalling :
+  Delete the folder labeled "TM-D710G_Main_V102E" manually using the Explorer or an alternative method.
+  If you agree with the details listed above, click the following link to download the firmware updating program.
+  (The latest version includes all previous updates.)
+  Latest update: TM-D710G Main Firmware Update Version 1.02 (November / 2020)
+  TM-D710G_Main_V102E.zip : 1.17MB download
+  Windows is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  .NET Framework is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  Global Site
+
+[tmd710g_panel_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/tmd710g_panel_update_e.html
+  TM-D710GA / TM-D710GE Operation Panel Firmware update information
+  TM-D710GA / TM-D710GE Operation Panel Firmware update information
+  Last updated : August 26, 2020
+  The TM-D710GA/GE transceiver's Operation Panel firmware has been updated from Version 1.03 to Version 1.04 as follows. We are offering the firmware updating program to the TM-D710GA/GE owners. You can update the firmware by connecting the TM-D710GA/GE Operation Panel to the PC by using an optional Programming Cable (PG-5G, or PG-5H Serial communications cable) . The firmware updating program is not applicable for the TM-D710A/E (RC-D710).
+  Updated item : (Version 1.03 1.04) [August 26, 2020]
+  The following feature is updated.
+  1.
+  Enables display of the model name "FTM-300D" when received an APRS position packet from the Yaesu FTM-300DR/E.
+  Updated items : (Version 1.02 1.03) [June 26, 2019]
+  The following features are updated.
+  1.
+  Enables decoding of standard APRS telemetry format.(Displays telemetry packets sent from the PSAT2 .)
+  2.
+  Enables display of the model name "FT3D" when received an APRS position packet from the Yaesu FT3DR/E.
+  Updated item : (Version 1.01 1.02) [October 31, 2016]
+  The following feature is updated.
+  1.
+  Enables display of the model names "TH-D74", "FT2D", "FTM-100D" when received APRS position packets from the KENWOOD TH-D74A/E, and the Yaesu FT2DR/E, FTM-100DR/E.
+  Updated item : (Version 1.00 1.01) [January 29, 2015]
+  The following symptom is revised.
+  1.
+  When using an external GPS receiver, the date might not be set correctly from the GPS satellite information on rare occasions.
+  Applicable models/units
+  The firmware updating program is applicable for following models/units.
+  Models: TM-D710GA / TM-D710GE
+  Serial numbers: From S/NO.B3Axxxxx through S/NO.C0Axxxxx approx.
+  Notes
+  :
+  You can find the serial number imprinted on the TM-D710GA/GE's TX/RX unit (main body) bottom side; it consists of an 8-digit number beginning with "S/NO."
+  :
+  You can check the firmware version of your TM-D710GA/GE by the following procedures.
+  1.
+  With using the MCP-6A
+  Select "Model" and then "Transceiver Information" in the MCP-6A menu after connecting the transceiver with a PC by using the PG-5G or PG-5H PC interface cable.
+  2.
+  Without using the MCP-6A (TM-D710GA/GE standalone)
+  Press [PF1] + Power ON. The Operation Panel's firmware version appears in the right side of the LCD display.
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows ® 8.1 (32-bit or 64-bit) Windows ® 10 (32-bit or 64-bit)
+  Note:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  Larger than the recommended Free Hard Drive Space for each OS.
+  5.
+  Runtime
+  Microsoft .NET Framework 3.5 (includes .NET 2.0 and 3.0).
+  6.
+  Peripheral Devices
+  A display with resolutions higher than VGA.(640 x 480)
+  A keyboard and a mouse, or other pointing devices.
+  An RS-232C interface.
+  An optional programming cable. (PG-5G, or PG-5H Serial communications cable)
+  Attention
+  If you do not want to lose user data, save the data using the Memory Control Program MCP-6A before updating the firmware and write the data back after updating the firmware.
+  Installing
+  1.
+  Extract the downloaded file "TM-D710G_OpPanel_V104E.zip" into a designated folder. In the designated folder, a folder labeled "TM-D710G_OpPanel_V104E" will be created.
+  2.
+  In the folder labeled "TM-D710G_OpPanel_V104E", the firmware updating program "TM-D710G_OpPanel_V104_e.exe" and "TM-D710G_OpPanel_e.chm" are automatically created.
+  Updating
+  Click to read the firmware updating procedure.
+  Uninstalling
+  Delete the folder labeled "TM-D710G_OpPanel_V104E" manually using the Explorer or an alternative method.
+  Downloading
+  Only if you agree to the following "Usage Notes", click "Agree" and download the software. (If you do not agree, you will not be able to download the software.)
+  Usage Notes
+  ・
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  ・
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  ・
+  The quality and performance of the software is not warranted for the applicability of any users. JVCKENWOOD Corporation shall not assume liability for any defects, nor warrant anything other than is expressly provided in the agreement. The selection and introduction of the products as well as the results there from shall be upon the liability of the users.
+  ・
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  TM-D710G_OpPanel_V104E.zip : 1.19MB download
+  TM-D710G_OpPanel_V104E.zip : 1.19MB download
+  (The latest version includes all previous updates.) Latest update: TM-D710G Operation Panel Firmware Update Version 1.04 (August / 2020)
+  Windows is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  NET Framework is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  Global Site
+
+[mcp6a_e.html]
+  https://www.kenwood.com/i/products/info/amateur/mcp6a_e.html
+  Memory Control Program TM-D710GA / TM-D710GE
+  TM-D710GA / TM-D710GE
+  Memory Control Program
+  MCP-6A Version 1.03
+  Last updated : March 12, 2020
+  Welcome
+  Thank you for choosing the KENWOOD products.
+  By utilizing this software, you can enjoy the versatility of the TM-D710GA/GE transceivers through the memory channel management or edit functions.
+  About this software
+  You can use the MCP-6A to create data such as memory channels and menus on a PC by connecting the TM-D710GA/GE to the PC.
+  An optional Programming Cable (PG-5G, or PG-5H Serial communications cable) is necessary.
+  The MCP-6A can retrieve memory channel frequencies by opening ([File] [Open]) data files which are created by the following KENWOOD Memory Control Programs. Click to see the details.
+  This software is not compatible with the TM-D710A/E, TM-V71A/E, or RC-D710. For these products, please use the MCP-2A .
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows ® 8.1 (32-bit or 64-bit)
+  Windows ® 10 (32-bit or 64-bit)
+  Notes:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  At least the recommended CPU for each OS is required to run this program.
+  3.
+  System Memory (RAM)
+  At least the recommended system memory for each OS is required to run this program.
+  4.
+  Hard Disk Free Space
+  To install this software, 30 MB or more of hard disk space is required.
+  5.
+  Runtime
+  Microsoft .NET Framework 4.0.
+  6.
+  Peripheral Devices
+  A display with at least XGA (1024 x 768), 16-bit color or higher is recommended.
+  A keyboard and pointing device (such as a mouse) are required.
+  An RS-232C port is required.(The MCP-6A supports from COM1 to COM20)
+  Attention
+  Before starting to edit the data in the MCP-6A, you must first "Read" data from the transceiver.
+  (The MCP-6A must recognise the exact model type of the transceiver.) Writing data to the transceiver without reading the transceiver's exact model type, may result an error.
+  When you exchange the channel data between different model types such as "TM-D710GA and TM-D710GE", please use the MCP-6A's Import / Export function.
+  (Please refer to the MCP-6A's help file for detail)
+  Turn the transceiver OFF before connecting it to a PC.
+  When the transceiver's EchoLink Sysop mode is ON, it cannot communicate with the MCP-6A.
+  Notes on usage
+  Users may not assign, rent, lease, redistribute, or resell the software.
+  Users may not revise, change, translate, merge, de-compile, or reverse engineer the software.
+  The quality and performance of the software is not warranted for the applicability of any users.
+  JVCKENWOOD Corporation shall not assume liability for any defects, nor warrant anything other than is expressly provided in the agreement.
+  The selection and introduction of the products as well as the results there from shall be upon the liability of the users.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software.
+  The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation.
+  While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installing the MCP-6A
+  Extract the downloaded file "M6A103.zip" into a designated folder.
+  In the designated folder, a folder labeled "M6A103" will be created.
+  Execute the "setup.exe" in the folder labeled "M6A103", and follow the instructions that appear on the display to install MCP-6A.
+  Notes:
+  The MCP-6A does not operate properly when selecting other models; you must select the correct model.
+  The MCP-6A automatically creates a data folder as "...\Documents\KENWOOD\MCP6A".
+  You must be an authorized Administrator to install the MCP-6A.
+  To change the help file's language (English / Japanese) you must re-install the MCP-6A.
+  Uninstalling the MCP-6A
+  Select "MCP-6A" in "Control Panel - Programs and Features" for Windows ® 8.1, or in "Settings - Apps & features" for Windows ® 10, and follow the instructions that appear on the display to uninstall the software.
+  Or double-click "setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Notes:
+  Created files using the MCP-6A are not deleted by uninstalling the software; you must manually delete any files that you created.
+  You must be an authorized Administration to uninstall the MCP-6A.
+  Update History
+  Ver.1.03 (March 12, 2020)
+  Fixes some data errors which occur when opening a saved file.
+  Ver.1.02 (August 9, 2018)
+  Adds Windows ® 10 compatibility.
+  Revises the help file.
+  Ver.1.01 (February 19, 2015)
+  Adds Windows ® 8.1 compatibility.
+  Revises the help file.
+  Ver.1.00 (November 15, 2013)
+  First Release
+  If you agree with the details listed above, click the following link to download the latest MCP-6A software.
+  (The latest version includes all previous updates.)
+  Download MCP-6A Version 1.03 (filename: M6A103.zip ; file size: 28.2MB)
+  Windows and Windows logo are registered trademarks of Microsoft Corporation in the United States and other countries.
+  .NET Framework is a trademark or a registered trademark of Microsoft Corporation in the United States and/or other countries.
+  EchoLink is a registered U.S.A. trademark of Synergenics, LLC.
+  Global Site

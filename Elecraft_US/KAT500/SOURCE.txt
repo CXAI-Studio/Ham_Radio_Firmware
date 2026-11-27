@@ -1,0 +1,23 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : KAT500
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] kat500fw0216.hex
+      url: https://ftp.elecraft.com/KAT500/firmware/kat500fw0216.hex
+  - [firmware] kat500fwnotes.rtf
+      url: https://ftp.elecraft.com/KAT500/firmware/kat500fwnotes.rtf
+  - [utility-win] KAT500_Utility_Setup_1_25_2_12.exe
+      url: https://ftp.elecraft.com/KAT500/Utilities/KAT500_Utility_Setup_1_25_2_12.exe
+  - [utility-mac] KAT500UtilityMAC64BIT_1_21_10_9N.zip
+      url: https://ftp.elecraft.com/KAT500/Utilities/KAT500UtilityMAC64BIT_1_21_10_9N.zip
+  - [utility-linux] KAT500UtilityLINUX64BIT_1_21_10_9.tar.gz
+      url: https://ftp.elecraft.com/KAT500/Utilities/KAT500UtilityLINUX64BIT_1_21_10_9.tar.gz

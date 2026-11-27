@@ -1,0 +1,64 @@
+Product      : IC-PW2
+Download type: Firmware
+Version      : Version 1.32
+Release date : 2026/10/30
+Official page: https://www.icomjapan.com/support/firmware_driver/4772/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - PW2_132.zip  <https://www.icomjapan.com/api/download.php?post_id=4772&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZQVzJfMTMyLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-PW2
+
+[Version]
+  Version 1.32
+
+[Update]
+  2026/10/30
+
+[Major changes]
+  Changes from Version 1.31
+  - Fixed a bug where, in rare cases, the transmit output power was not correctly controlled when transmitting with the linear amplifier turned ON.
+  - Fixed a bug in which the built-in cooling fan occasionally operated at a speed different from its setting.
+  - Improved external ALC control while in protection mode.
+
+[Note]
+  To update the firmware
+  1. Download and unzip the firmware data (for example, PW2_132.dat) and copy it into the “IC-PW2” folder that is on your SD card.
+  2. Insert the SD card with the firmware data into the linear amplifier.
+  3. Update the firmware.
+  3-1. Display the SD CARD screen in the Menu.
+  3-2. Touch “Firmware Update” on the SD CARD screen to open the FIRMWARE UPDATE screen.
+  3-3. Touch [▼] to scroll to the end of the screen to read all the precautions, after you read and agree with all the precautions, touch [YES].
+  3-4. The confirmation dialog recommends making a backup of the settings and memories, touch [YES].
+  We recommend that you make a backup of them in this step, because all the settings and memories may be reset after updating the firmware.
+  3-5. After the backup file is made, and the firmware selection screen is displayed, touch the firmware update data (for example, PW2_132).
+  3-6. Please carefully read all the precautions, and when you want to execute it, touch [Yes] for 1 second to start the firmware update.
+  3-7. When the update is completed, "Firmware updating has completed.” is displayed, and the linear amplifier will automatically restart.
+  If the setting data needs to be converted, it may take some time to restart.
+  4. If the settings and memories have been reset, load the settings and memories that have been backed up onto the SD card.
+  4-1. Display the SD CARD screen in the Menu.
+  4-2. Touch “Load Setting” on the SD CARD screen to open the LOAD SETTING screen.
+  4-3. Touch the file name of the saved file.
+  4-4. Touch “ALL,” and then the dialog "Load file? The new “ALC Adjust” setting will be saved.” is displayed, touch [Yes].
+  4-5. After the loading ends, “COMPLETED! Restart the IC-PW2.” is displayed, restart the linear amplifier.
+  After updating the firmware, the Version Information in the OTHERS Set will be as follows.
+  Main CPU: 1.32
+  Front CPU: 1.20
+
+[File Size]
+  5.68MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - manual download page -> /support/manual/?product=%7CIC-7300%28EUR%29%7CIC-7300%28USA%29%7CIC-718%28SX-4487%29+North+America%2C+Europe%2C+Oceania%7CIC-718%28SX-4487%29+Latin+America%2C+Middle+East%2FAfrica%2C+CIS%2C+Asia%7CIC-718%28SX-2242%29%7CIC-7850%7CIC-7100%28EUR%29%7CIC-7100%28USA%29%7CIC-7610%7CIC-7760%7CIC-7851%7CIC-PW2%7CRS-PW2%7C&open=tab2&type=4&business=3#download_result

@@ -1,0 +1,43 @@
+Product      : CS-31
+Download type: クローニングソフトウェア
+Version      : Rev.1.20
+Release date : 2014/01/28
+Official page: https://www.icom.co.jp/support/drivers/4183/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-336901-005.exe  <https://www.icom.co.jp/api/download.php?post_id=4183&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRkNELTMzNjkwMS0wMDUuZXhl>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  クローニングソフトウェア
+
+[製品名]
+  CS-31
+
+[バージョン]
+  Rev.1.20
+
+[公開日]
+  2014/01/28
+
+[主な変更点]
+  DVデータ送信の初期値をPTTからオートに変更
+
+[補足説明、注意]
+  ※本クローニングソフトウェアをダウンロードする前に、 “インストールガイド” をお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+  ※レピータリストは、 こちらのページからダウンロード していただけます。
+
+[容量]
+  3.31MB
+
+[形式]
+  exe
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - “インストールガイド” -> /support/manual/3070/
+  - こちらのページからダウンロード -> https://www.icom.co.jp/support/personal/firmware_driver/?product=%7CID-31%7CCS-31%7C&amp;frm_type=%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2&amp;class=&amp;open=tab2&amp;type=5&amp;business=2&amp;old=true#download_result
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-31%7CCS-31%7C&open=tab2&type=4&business=2#download_result

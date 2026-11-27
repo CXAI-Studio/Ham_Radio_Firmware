@@ -1,0 +1,44 @@
+Product      : CS-5200
+Download type: Programming software
+Version      : Version 1.11
+Release date : 2026/11/18
+Official page: https://www.icomjapan.com/support/firmware_driver/4781/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs5200_ver111.zip  <https://www.icomjapan.com/api/download.php?post_id=4781&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDczUyMDBfdmVyMTExLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Programming software
+
+[Model name]
+  CS-5200
+
+[Version]
+  Version 1.11
+
+[Update]
+  2026/11/18
+
+[Major changes]
+  Changes from Version 1.10
+  - Compatible with ID-5200A/E firmware version 1.10
+  Fixed a bug in the Japanese version.
+
+[Note]
+  - Before downloading, thoroughly read " CS-5200 INSTRUCTIONS " for installation details and requirements.
+  - CS-5200 Version 1.11 can read icf files that you saved with the earlier version software.
+
+[File Size]
+  8.09MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - CS-5200 INSTRUCTIONS -> https://www.icomjapan.com/support/manual/4680/
+  - manual download page -> /support/manual/?product=%7CID-5200E%7CID-5200A%7CCS-5200%7C&open=tab2&type=4&business=3#download_result

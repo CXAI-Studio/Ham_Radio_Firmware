@@ -1,0 +1,192 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TS-480HX/SAT
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TS-480_V107E.zip
+      official title: TS-480_V107E.zip : 239KB download
+      url: https://www.kenwood.com/i/products/info/amateur/ts_480/firmware/TS-480_V107E.zip
+  - [software] ARCP480_110.zip
+      official title: ARCP-480 Version 1.10 : ARCP480_110.zip 12.5MB download
+      url: https://www.kenwood.com/i/products/info/amateur/ts_480/firmware/ARCP480_110.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[ts_480/firmware/pop_ts480_e.html]
+  https://www.kenwood.com/i/products/info/amateur/ts_480/firmware/pop_ts480_e.html
+  TS-480HX / TS-480SAT Firmware update information
+  TS-480HX / TS-480SAT
+  Firmware update information
+  Last updated : February 22, 2017
+  The HF/50MHz All-mode transceiver TS-480HX/SAT firmware has been updated from Version 1.06 to Version 1.07 as follows.
+  We are offering the firmware updating program to the TS-480HX/SAT owners.
+  You can update the TS-480HX/SAT firmware by connecting theTS-480HX/SAT to the PC by using an RS-232C cable.
+  Updated item : (Version 1.06 1.07)
+  Revises the following symptom.
+  1.
+  When using a single lever paddle, the internal electronic keyer occasionally generates extra dots or dashes.
+  Updated item : (Version 1.05 1.06)
+  Revises the following symptom.
+  1.
+  Just after an automatic antenna tuning is completed, the receiving audio might be distorted.
+  Updated item : (Version 1.04 1.05)
+  Revises the following symptom.
+  1.
+  When changing the memory frequency temporary, auto zero-beat (CW tune) function might not wok correctly.
+  Updated item : (Version 1.03 1.04)
+  Updates the following feature.
+  1.
+  Applied electrical compatibility with new component devices as well as discontinued component devices.
+  (There is no functional change.)
+  Updated item : (Version 1.02 1.03)
+  Revises the following symptom.
+  1.
+  Transmit Inhibit function on 5MHz band for the TS-480HX K, TS-480SAT K (Americas models) may not work correctly.
+  Updated item : (Version 1.01 1.02)
+  Revises the following symptom.
+  1.
+  When the KENWOOD HF/6m linear amplifier TL-933 (only for Japanese market) is connected and the TL-933's [TUNE] button is pressed and the TL-933's automatic antenna tuning is completed, receiving audio from the TS-480HX/SAT is muted on rare occasions.
+  Updated items : (Version 1.00 1.01)
+  Updates the following features.
+  1.
+  7MHz band TX range is expanded to "7000kHz-7200kHz" for the TS-480HX E, TS-480SAT E (European models).
+  2.
+  Internal automatic antenna tuner performance on 28/50MHz band is revised to higher precision impedance matching for the TS-480SAT K/E.
+  3.
+  Algorithm of the Speech processor is revised for further compression ratio.
+  Applicable models/units:
+  The firmware updating program is applicable for following models/units.
+  Models: TS-480HX, TS-480SAT
+  Serial numbers: From S/NO.508xxxxx through S/NO.B73xxxxx approx.
+  Notes:
+  You can find the serial number imprinted on the rear panel, just below the ANT1 or ANT2 connector; it consists of an 8-digit number beginning with "S/NO."
+  You can check the firmware version of your TS-480HX/SAT by following procedure How to check the firmware version .
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows Vista ® (Service Pack 2 or later)(32-bit or 64-bit)
+  Windows ® 7 (Service Pack 1 or later) (32-bit or 64-bit)
+  Windows ® 8.1 (RTM or later) (32-bit or 64-bit)
+  Windows ® 10 (Version 1511 (Build 10586.0) or later) (32-bit or 64-bit)
+  Notes:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  Larger than the system Hard Drive Space for each OS.
+  5.
+  Peripheral Devices
+  A display with resolutions higher than XGA (1024 x 768).
+  A keyboard and a mouse, or other pointing devices.
+  An RS-232C interface (supporting COM1 through COM20).
+  An RS-232C straight cable (D-SUB 9-pin female connector for the transceiver's COM port).
+  Attention
+  If you do not want to lose user data, save the data using the Radio Control Program ARCP-480 before updating the firmware and write the data back after updating the firmware.
+  Usage Notes
+  Users are required to obtain a license from JVC KENWOOD Corporation, in writing, prior to redistributing this software on a personal web page or packet radio.
+  Users may not revise, change, translate, merge, de-compile, or reverse engineer the software.
+  The quality and performance of the software is not warranted for the applicability of any users. JVC KENWOOD Corporation shall not assume liability for any defects, nor warrant anything other than is expressly provided in the agreement. The selection and introduction of the products as well as the results there from shall be upon the liability of the users.
+  JVC KENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVC KENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVC KENWOOD Corporation.
+  Installation:
+  1.
+  Extract the downloaded file "TS-480_V107E.zip" into a designated folder.
+  In the designated folder, a folder labeled "TS-480_V107E" will be created.
+  2.
+  In the folder labeled "TS-480_V107E", the firmware updating program "TS-480_V107_e.exe" and "TS-480_e.chm" are automatically created.
+  Updating:
+  Click to read the firmware updating procedure.
+  Uninstalling:
+  Delete the folder labeled "TS-480_V107E" manually using the Explorer or an alternative method.
+  If you agree with the details listed above, click the following link to download the firmware updating program.
+  (The latest version includes all previous updates.)
+  Latest update: TS-480HX/SAT Firmware Update Version 1.07 (February / 2017)
+  TS-480_V107E.zip : 239KB download
+  Windows is a registered trademark or trademark of Microsoft Corporation in the United States and other countries. Windows Vista is a registered trademark or trademark of Microsoft Corporation in the United States and other countries.
+  Global Site
+
+[ts_480/arcp480.html]
+  https://www.kenwood.com/i/products/info/amateur/ts_480/arcp480.html
+  KENWOOD Radio Control Program ARCP-480
+  TS-480HX / TS-480SAT
+  KENWOOD Radio Control Program
+  ARCP-480 Version 1.10
+  Last updated : February 15, 2012
+  About this software
+  This software is an application solely for the use of controlling the TS-480.
+  This software can be used on a PC for controlling the TS-480.
+  This software can be used to edit, save, and export to the TS-480 information such as Memory, Menu, and Auto Mode frequencies.
+  This software can be used with the KENWOOD NETWORK COMMAND SYSTEM for remote operation of the TS-480.
+  Operating Environment
+  1.
+  Operating Systems (OS)
+  Windows ® XP (Service Pack 3 or later) (32-bit)
+  Windows Vista ® (Service Pack 2 or later) (32-bit or 64-bit)
+  Windows ® 7 (RTM or later) (32-bit or 64-bit)
+  Note:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 8.1, Windows ® 10, and Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  The recommended CPU or better for each OS.
+  3.
+  System Memory (RAM)
+  At least the recommended system memory for each OS.
+  4.
+  Free Hard Drive Space
+  8MB or more of free hard drive space.
+  5.
+  Peripheral Devices
+  A display with at least 800 x 600 resolution.
+  A keyboard and a mouse, or other pointing device.
+  RS-232C interface.
+  An RS-232C straight cable with a 9-pin D-SUB female connector for the transceiver's COM port.
+  (When the PC has no RS-232C port, then use a USB-to-serial adapter.)
+  Usage Notes
+  If you are remotely controlling the Transceiver using this software via a network such as the Internet, you must conform to the radio laws and relevant domestic laws of the country and/or area where the Transceiver and relevant equipment are installed.
+  If any problem occurs while you are remotely controlling the Transceiver and relevant equipment, the responsibility of finding a solution to the problem is left solely to the user who remotely control the Transceiver and relevant equipment.
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVCKENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVCKENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be made by the User's designation. The User shall take full responsibilities for the use and effects of this Software.
+  JVCKENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a calling opportunity caused by a failure or performance error of this Software.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installing the ARCP-480
+  1.
+  Extract the downloaded file "ARCP480_110.zip" into a designated folder.
+  In the designated folder, a folder labeled "ARCP480_110" will be created.
+  Execute the "Setup.exe" in the folder labeled "ARCP480_110", and follow the instructions that appear on the display to install ARCP-480.
+  Note:
+  Administrator privileges are required when installing the software.
+  2.
+  When the window to select the help language is displayed, select the desired help language (English or Japanese).
+  Note:
+  To change the help language after you have installed the application, reinstall the application from the beginning.
+  Uninstalling the ARCP-480
+  1.
+  Select "ARCP-480" in "Uninstall a program" in the Control Panel and follow the instructions that appear on the display to uninstall the software. Or double-click "Setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Note:
+  Administrative privileges are required to uninstall the software.
+  Always exit ARCP-480 before uninstalling the software.
+  If you agree with the details listed above, click the following link to download the ARCP-480 software.
+  (The latest version includes all previous updates.)
+  ARCP-480 Version 1.10 : ARCP480_110.zip 12.5MB download
+  Update History
+  Ver.1.10 (February 15, 2012)
+  Adds Windows Vista ® , Windows ® 7 compatibility.
+  Supports COM1 through COM20.
+  Ver.1.01 (May 12, 2004)
+  Fixes the data file reading process failure.
+  Ver.1.00 (December 4, 2003)
+  First Release
+  Windows ® XP, Windows Vista ® , Windows ® 7 and Windows logo are registered trademarks of Microsoft Corporation in the United States and/or other countries.
+  Global Site

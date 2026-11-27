@@ -1,0 +1,43 @@
+Product      : Utility for ID-RP3
+Download type: Programming software
+Version      : Version 1.06
+Release date : 2024/02/07
+Official page: https://www.icomjapan.com/support/firmware_driver/4004/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Utility_for_rp3_ver106.zip  <https://www.icomjapan.com/api/download.php?post_id=4004&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZVdGlsaXR5X2Zvcl9ycDNfdmVyMTA2LnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Programming software
+
+[Model name]
+  Utility for ID-RP3
+
+[Version]
+  Version 1.06
+
+[Update]
+  2024/02/07
+
+[Major changes]
+  ･ Newly released
+
+[Note]
+  Before downloading the software, please read "ID-RP2010V/ID-RP4010V/ID-RP1200VD Instruction Manual," "ID-RP2010V/ID-RP4010V/ID-RP1200VD Setting Guide," and "UX-262 Setting Guide" to confirm the required equipment and operating environment for installation, and the flow up to use.
+
+[File Size]
+  4.41MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - "ID-RP2010V/ID-RP4010V/ID-RP1200VD Instruction Manual," -> https://www.icomjapan.com/support/manual/3281/
+  - "ID-RP2010V/ID-RP4010V/ID-RP1200VD Setting Guide," -> https://www.icomjapan.com/support/manual/4005/
+  - "UX-262 Setting Guide" -> https://www.icomjapan.com/support/manual/3897/
+  - manual download page -> /support/manual/?product=%7CID-RP1200VD%2331USA%7CID-RP4010V%2331USA%7CID-RP2010V%2331USA%7CID-RP1200VD%2321EUR%7CID-RP4010V%2321EUR%7CID-RP2010V%2321EUR%7C&open=tab2&type=4&business=3#download_result

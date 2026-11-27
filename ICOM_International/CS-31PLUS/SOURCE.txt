@@ -1,0 +1,39 @@
+Product      : CS-31PLUS
+Download type: Cloning software
+Version      : Revision 1.00
+Release date : 2017/12/04
+Official page: https://www.icomjapan.com/support/firmware_driver/2466/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-336911-002.zip  <https://www.icomjapan.com/api/download.php?post_id=2466&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkZDRC0zMzY5MTEtMDAyLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  CS-31PLUS
+
+[Version]
+  Revision 1.00
+
+[Update]
+  2017/12/04
+
+[Major changes]
+  New cloning software
+  Before downloading, thoroughly read  "ID-31A/E PLUS Cloning Software INSTRUCTION MANUAL"  for installation details and requirements.
+
+[File Size]
+  4.26MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - "ID-31A/E PLUS Cloning Software INSTRUCTION MANUAL" -> /support/manual/1710/
+  - manual download page -> /support/manual/?product=%7CID-31E+PLUS%7CID-31A+PLUS%7CCS-31PLUS%7C&open=tab2&type=4&business=3#download_result

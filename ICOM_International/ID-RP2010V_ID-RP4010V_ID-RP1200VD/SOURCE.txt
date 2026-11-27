@@ -1,0 +1,50 @@
+Product      : ID-RP2010V/ID-RP4010V/ID-RP1200VD
+Download type: Firmware
+Version      : Version 1.25
+Release date : 2025/10/09
+Official page: https://www.icomjapan.com/support/firmware_driver/4474/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - RP3E125.zip  <https://www.icomjapan.com/api/download.php?post_id=4474&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZSUDNFMTI1LnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  ID-RP2010V/ID-RP4010V/ID-RP1200VD
+
+[Version]
+  Version 1.25
+
+[Update]
+  2025/10/09
+
+[Major changes]
+  Changes from Version 1.24
+  ・Production process improvement.
+  No changes in user operations.
+
+[Note]
+  The Utility for ID-RP3 programming software used with this firmware can be downloaded here .
+  Please refer to Section 2, "USING AN SD CARD," in the  "ID-RP2010V/ID-RP4010V/ID-RP1200VD Setting Guide" .
+  After updating the firmware, the Information in the Firmware Version will be as follows.
+  Main CPU: 1.25
+  Sub CPU: 1.00
+  FPGA: 1.08
+  DV DSP: 1.00
+
+[File Size]
+  7.31MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - here -> https://www.icomjapan.com/support/firmware_driver/4004/
+  - "ID-RP2010V/ID-RP4010V/ID-RP1200VD Setting Guide" -> https://www.icomjapan.com/support/manual/4005/
+  - manual download page -> /support/manual/?product=%7CID-RP1200VD%2331USA%7CID-RP4010V%2331USA%7CID-RP2010V%2331USA%7CID-RP1200VD%2321EUR%7CID-RP4010V%2321EUR%7CID-RP2010V%2321EUR%7C&open=tab2&type=4&business=3#download_result

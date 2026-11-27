@@ -1,0 +1,226 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TM-V71
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TM-V71_TM-D710_Main_V212E.zip
+      official title: TM-V71_TM-D710_Main_V212E.zip : 1.12MB download
+      url: https://www.kenwood.com/i/products/info/amateur/data/TM-V71_TM-D710_Main_V212E.zip
+  - [software] M2A322.zip
+      official title: Download MCP-2A Version 3.22 (filename: M2A322.zip; file size : 4.28MB)
+      url: https://www.kenwood.com/i/products/info/amateur/image/M2A322.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[tmv71_d710_main_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/tmv71_d710_main_update_e.html
+  TM-V71A/TM-V71E/TM-D710A/TM-D710E Main firmware update information
+  TM-V71A / TM-V71E
+  TM-D710A / TM-D710E
+  Main firmware update information
+  Last updated : November 25, 2020
+  The TM-V71A/E, TM-D710A/E transceivers main firmware has been updated from Version 2.11 to Version 2.12 as follows.
+  We are offering the firmware updating program to the TM-V71A/E, TM-D710A/E owners.
+  You can update the firmware by connecting the TM-V71A/E or the TM-D710A/E to the PC by using an optional Programming Cable (PG-5G, or PG-5H Serial communications cable) .
+  The firmware updating program is not applicable for the TM-D710GA/GE.
+  Updated item : (Ver.2.11 2.12) [November 25, 2020]
+  The following symptom is revised.
+  1.
+  When using the new accessory microphone (MC-62), microphone key presses may be falsely detected under certain conditions.
+  Updated item : (Ver.2.10 2.11) [August 26, 2020]
+  The following symptom is revised.
+  1.
+  The Memory Scan may not work correctly under certain conditions. (TM-V71A/E, TM-D710A/E)
+  Updated items : (Ver.2.01 2.10) [May 20, 2011]
+  The following feature is updated.
+  1.
+  Enables the European models TM-D710E and the TM-V71E (used with the RC-D710) to operate the KENWOOD SKY COMMAND SYSTEM II as well as the U.S.A. models TM-D710A and the TM-V71A (used with the RC-D710).
+  (TM-V71E, TM-D710E)
+  The following symptom is revised.
+  1.
+  When a packet transmits automatically, the APO (Auto Power Off) timer will be reset.
+  (TM-D710A/E)
+  Updated items : (Ver.2.00 2.01) [January 14, 2009]
+  The following feature is updated.
+  1.
+  When APRS(or PACKET) mode and EchoLink Sysop mode are activated simultaneously, checks the external data band PTT status (for EchoLink) until the internal data band (built-in TNC) transmission ends.(TM-D710A/E)
+  The following symptom is revised.
+  1.
+  In Menu520 (SQC SOURCE), when [TX]/[BUSY or TX]/[SQL or TX] are selected, status of the non-external data band is not output.(TM-V71A/E, TM-D710A/E)
+  Updated items : (Ver.1.11 2.00) [May 16, 2008]
+  The following features are updated.
+  1.
+  Adds ability to activate the APRS (or PACKET) mode and the EchoLink Sysop mode simultaneously (TM-D710A/E).
+  It enables the TM-D710A/E to operate as an APRS base station or a digipeater even while the TM-D710A/E's EchoLink node is working. For such operation, the TM-D710A/E's Internal Data Band [Menu No.529 (for PACKET), Menu No.601 (for APRS)] and External Data Band [Menu No.517(for EchoLink)] must be set differently.
+  2.
+  Adds [Menu No.630/631 : SmartBeaconing 1/2] (TM-D710A/E)
+  They are to set the TM-D710A/E's SmartBeaconing function's parameters.
+  3.
+  Improves Auto Brightness from "1up" to "2up" (TM-V71A/E, TM-D710A/E).
+  4.
+  Adds [Menu No.111 : Microphone Sensitivity] (TM-V71A/E, TM-D710A/E).
+  It enables the operator to set the microphone sensitivity without using the MCP-2A.
+  5.
+  Enables to program the following APRS functions to the microphone [PF1]~[PF4] keys.
+  [M.LIST], [S.LIST], [MSG.NEW], [REPLY], [POS], [P.MON], [BEACON], [DX], [WXi]
+  *
+  To enable the new functions 1) through 3) above on the TM-D710A/E correctly, please also update the Operation Panel firmware to Version 2.00. (And also the MCP-2A to Version.3.10)
+  *
+  For details of the new functions above, please refer to the In-depth Manual and the revised Instruction Manual .
+  The following symptom is revised.
+  1.
+  When a packet transmits automatically, the APO (Auto Power Off) timer will be reset.
+  (TM-D710A/E)
+  Updated items : (Ver.1.10 1.11) [December 14, 2007]
+  The following feature is updated.
+  1.
+  Enables access to the Weather Channel function even when APRS is activated.
+  (TM-D710A K-Type only)
+  The following symptoms are revised.
+  1.
+  Scan function in the CTRL band stops when an APRS beacon is automatically transmitted in the other band.
+  (TM-D710A/E)
+  2.
+  When the optional VGS-1 is installed, TX/RX function might become unstable.
+  (Depends on the part value tolerance used in the VGS-1.)
+  Updated items : (Ver.1.00 1.10) [August 14, 2007]
+  The following features are updated.
+  1.
+  Adds "EchoLink RX Monitor" function
+  *
+  This function enables the speaker output to monitor the operating frequency's condition regardless of CTCSS or DCS mismatch in EchoLink Sysop mode operation.
+  *
+  This function can only be set with the MCP-2A (Version 2.00 or later) .
+  [Edit] [Menu] [Transmit / Receive] [EchoLink RX Monitor]
+  *
+  To activate this function, set the parameter to "Busy Only".(Default is "CTCSS/DCS")
+  *
+  This function works on the DATA band used for EchoLink Sysop mode operation.
+  *
+  The received audio signal is output from the Data terminal's PR1 to a PC only when CTCSS or DCS matches.(Then the EchoLink icon  blinks)
+  2.
+  Enables "Connect by call" and "Query by call" functions using EchoLink Memory.
+  *
+  After selecting an EchoLink Memory channel, press the microphone [C] key before pressing the Tuning control, to transmit the converted DTMF code of the EchoLink “Query by Call” function.
+  *
+  After selecting an EchoLink Memory channel, press the microphone [0] [7] keys before pressing the Tuning control, to transmit the converted DTMF code of the EchoLink “Query by Call” function.("Query by node" is also available by pressing the microphone [0] [6] keys instead.)
+  3.
+  Firmware indication function.
+  *
+  Press [PF1] + Power ON.
+  The radio unit's firmware version appears in the left side of the LCD display.
+  The following symptoms are revised.
+  1.
+  High background noise during CW ID in Cross-band Repeater mode.(K-type for USA and Canada only)
+  2.
+  Voice ID with VGS-1 may not work correct in Cross-band Repeater mode.(K-type for USA and Canada only)
+  3.
+  Conversation recording with VGS-1 may not pause while SQ is closed.
+  About the TM-D710A/E
+  *
+  The firmware Version 1.10 has been applied from the first production.
+  Applicable models/units :
+  The firmware updating program is applicable for following models/units.
+  TM-V71A/E : From S/NO.902xxxxx through S/NO.C0Bxxxxx approx.
+  TM-D710A/E (Discontinued) : Applicable for all units.
+  Notes
+  :
+  You can find the serial number imprinted on the main body bottom cover; it consists of an 8-digit nu
+
+[mcp_2a.html]
+  https://www.kenwood.com/i/products/info/amateur/mcp_2a.html
+  Memory Control Program MCP-2A
+  TM-V71A / TM-V71E
+  TM-D710A / TM-D710E
+  RC-D710
+  Memory Control Program
+  MCP-2A Version 3.22
+  Last updated : August 9, 2018
+  Welcome
+  Thank you for choosing the KENWOOD products. By utilizing this software, you can enjoy the versatility of the TM-V71A/E, TM-D710A/E transceivers, and the RC-D710 control panel through the memory channel management or edit functions.
+  About this software
+  You can use the MCP-2A to create data such as memory channels and menus on a PC by connecting the TM-V71A/E, TM-D710A/E, and the RC-D710 to the PC.
+  An optional Programming Cable (PG-5G, or PG-5H Serial communications cable) is necessary.
+  The MCP-2A can retrieve memory channel frequencies by opening ([File] [Open]) data files which are created by the following KENWOOD Memory Control Programs. Click to see the details.
+  This software is not compatible with the TM-D710GA/GE.For the TM-D710GA/GE, please use the MCP-6A .
+  Operating Environments
+  1.
+  Operating System (OS)
+  Windows ® 7 (SP1 or later) (32-bit or 64-bit)
+  Windows ® 8.1 (RTM or later) (32-bit or 64-bit)
+  Windows ® 10 (Version 1703 (OS Build 15063.0) or later) (32-bit or 64-bit)
+  Note:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  At least the recommended CPU for each OS is required to run this program.
+  3.
+  System Memory (RAM)
+  At least the recommended system memory for each OS is required to run this program.
+  4.
+  Hard Disk Free Space
+  To install this software, 30 MB or more of hard disk space is required.
+  5.
+  Runtime
+  Microsoft .NET Framework 3.5 (includes .NET 2.0 and 3.0).
+  6.
+  Peripheral Devices
+  A display with at least XGA (1024 x 768), 16-bit color or higher is recommended.
+  A keyboard and pointing device (such as a mouse) are required.
+  An RS-232C port is required.(The MCP-2A supports from COM1 to COM20)
+  Attention
+  Before starting to edit the data in the MCP-2A, you must first "Read" data from the transceiver.
+  (The MCP-2A must recognise the exact model type of the transceiver.) Writing data to the transceiver without reading the transceiver's exact model type, may result an error.
+  When you exchange the channel data between different model types such as "TM-V71A and TM-V71E" or "TM-D710A and TM-D710E", please use the MCP-2A's Import / Export function.
+  (Please refer to the MCP-2A's help file for detail)
+  Turn the transceiver OFF before connecting it to a PC.
+  When the transceiver's EchoLink Sysop mode is ON, it cannot communicate with the MCP-2A.
+  Notes on usage
+  Users may not assign, rent, lease, redistribute, or resell the software.
+  Users may not revise, change, translate, merge, de-compile, or reverse engineer the software.
+  The quality and performance of the software is not warranted for the applicability of any users.
+  JVCKENWOOD Corporation shall not assume liability for any defects, nor warrant anything other than is expressly provided in the agreement.
+  The selection and introduction of the products as well as the results there from shall be upon the liability of the users.
+  JVCKENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software.
+  The user shall be allowed to use, not to resell, the software by obtaining a license from JVCKENWOOD Corporation.
+  While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVCKENWOOD Corporation.
+  Installing the MCP-2A
+  Extract the downloaded file "M2A322.zip" into a designated folder.
+  In the designated folder, a folder labeled "M2A322" will be created.
+  Execute the "setup.exe" in the folder labeled "M2A322", and follow the instructions that appear on the display to install MCP-2A.
+  Notes:
+  The MCP-2A does not operate properly when selecting other models; you must select the correct model.
+  The MCP-2A automatically creates a data folder as ...\Documents\KENWOOD\MCP2A".
+  You must be an authorized Administrator to install the MCP-2A.
+  To change the help file's language (English / Japanese) you must re-install the MCP-2A.
+  Uninstalling the MCP-2A
+  Select "MCP-2A" in "Control Panel - Programs and Features" for Windows ® 7/8.1, or in "Settings - Apps & features" for Windows ® 10, and follow the instructions that appear on the display to uninstall the software.
+  Or double-click "setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Notes:
+  Created files using the MCP-2A are not deleted by uninstalling the software; you must manually delete any files that you created.
+  You must be an authorized Administration to uninstall the MCP-2A.
+  Update History
+  Ver.3.22 (August 9, 2018)
+  Adds Windows ® 10 compatibility.
+  Revises the help file.
+  Ver.3.21 (July 31, 2012)
+  Adds "Auto Message Reply Delay Time" setting parameters :[On (Delay Time10 sec)], [On (Delay Time 30 sec)]
+  (TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page4 : Auto Message Reply]
+  Changes the name of the menu "TX Beep (Beacon)" to "TX Beep". (TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page5 : TX Beacon]
+  *
+  These functions are available only for the TM-D710A/E Operation Panel and the RC-D710 having firmware version 2.11 and later .
+  Ver.3.20 (May 20, 2011)
+  The number of icons is increased from 25 to 75.(TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page3 : Station Icon]
+  Changes the maximum value of the Beacon TX Initial Interval from [30] to [60](min). (TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page3 : Beacon TX Algorithm]
+  Changes the minimum value of the Total Hops from [1] to [0](hop). (TM-D710A/E, RC-D710)
+  [Edit] → [Menu] → [APRS / NAVITRA] → [Page3 : Packet Path]
+  Changes the maximum value of the WX information TX Interval from [30] to [60](min). (TM-D71

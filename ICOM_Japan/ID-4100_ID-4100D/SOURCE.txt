@@ -1,0 +1,52 @@
+Product      : ID-4100/ID-4100D
+Download type: ファームウェア
+Version      : Version 1.05
+Release date : 2020/01/24
+Official page: https://www.icom.co.jp/support/drivers/4514/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 4100J105.zip  <https://www.icom.co.jp/api/download.php?post_id=4514&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkY0MTAwSjEwNS56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  ID-4100/ID-4100D
+
+[バージョン]
+  Version 1.05
+
+[公開日]
+  2020/01/24
+
+[主な変更点]
+  Version 1.04からの変更点
+  Version 1.03、またはVersion 1.04において、カーチャンク後、レピータからのダウンリンク受信時に、スタンバイビープが約2秒遅れて鳴る場合がある不具合を修正。
+
+[補足説明、注意]
+  ファームアップの方法は以下の2通りです。
+  1)お客様ご自身でファームアップする場合
+  活用マニュアル「6 microSDカードの使いかた」、「13 ファームアップについて」、及び本体に表示される説明に従って更新してください。
+  ※ファームアップする前に、SDカードに設定データを保存されることをおすすめします。
+  ファームウェアの更新後、MENU画面での「バージョン情報」は下記のようになります。
+  CPU M: 1.05
+  S: 1.00
+  C: 1.01
+  DSP: 1.03
+  2)ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  1.02MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> /support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-4100%7C&open=tab2&type=4&business=2#download_result

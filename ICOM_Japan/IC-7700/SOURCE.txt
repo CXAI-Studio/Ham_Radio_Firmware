@@ -1,0 +1,52 @@
+Product      : IC-7700
+Download type: ファームウェア
+Version      : Version 2.20
+Release date : 2018/07/20
+Official page: https://www.icom.co.jp/support/drivers/3569/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7700_220.zip  <https://www.icom.co.jp/api/download.php?post_id=3569&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRjc3MDBfMjIwLnppcA==>
+  - 7700FirmUtl_v100.exe  <https://www.icom.co.jp/uploads/support/drivers/download/7700FirmUtl_v100.exe>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  IC-7700
+
+[バージョン]
+  Version 2.20
+
+[公開日]
+  2018/07/20
+
+[主な変更点]
+  ・300Hz～2700HzであったSSB-DATAモードの送信帯域幅を100Hz～2900Hzまで拡張できる設定をセットモードに追加
+  ・その他、軽微な変更
+  詳細は「 IC-7700/IC-7700M ～アップデートについて～ Ver.2.20 」をご覧ください。
+
+[補足説明、注意]
+  ファームアップの方法は以下の2通りです。
+  1)お客様ご自身でファームアップする場合
+  取扱説明書 「14 保守について」内のファームアップ関連事項、及び本体に表示される説明に従って更新してください。
+  パソコンからのファームアップに必要なFirm Utility は こちら からダウンロードできます。
+  2)ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  3.46MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - IC-7700/IC-7700M ～アップデートについて～ Ver.2.20 -> /support/manual/2401/
+  - 取扱説明書 -> /support/manual/3182/
+  - こちら -> /uploads/support/drivers/download/7700FirmUtl_v100.exe
+  - こちら -> /support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-7700%7C&open=tab2&type=4&business=2#download_result

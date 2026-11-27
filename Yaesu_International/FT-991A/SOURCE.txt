@@ -1,0 +1,20 @@
+Product      : FT-991A
+Category     : HF Transceivers/Amplifiers
+Official page: https://yaesu.com/product-detail.aspx?Model=FT-991A&CatName=HF%20Transceivers/Amplifiers
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] FT-991A_Firmware_Ver_Up_Manual_ENG_1612-B.pdf
+      official title: FT-991A Firmware Upgrade Manual
+      url: https://yaesu.com/Files/4CB893D7-1018-01AF-FA97E9E9AD48B50C/FT-991A_Firmware_Ver_Up_Manual_ENG_1612-B.pdf
+  - [software] FT-991A DSP Firmware Version 01-12.zip
+      official title: FT-991A DSP Firmware Version 01-12 (06/24/20)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-991A%20DSP%20Firmware%20Version%2001-12.zip
+  - [manual] FT-991A Update Firmware Information 06-18-24.pdf
+      official title: FT-991A Update Firmware Information 06/18/24
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-991A%20Update%20Firmware%20Information%2006-18-24.pdf
+  - [software] FT-991A_MAIN_V0207.zip
+      official title: FT-991A Firmware including the New Update MAIN Ver. 02-07 (06/18/24)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-991A_MAIN_V0207.zip
+  - [software] FT-991A_TFW_V0200.zip
+      official title: FT-991A TFT Firmware Version 02-00 (10/17/17)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FT-991A_TFW_V0200.zip

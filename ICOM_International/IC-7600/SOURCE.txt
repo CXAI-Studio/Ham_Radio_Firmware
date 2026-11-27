@@ -1,0 +1,44 @@
+Product      : IC-7600
+Download type: Firmware
+Version      : Version.2.00
+Release date : 2015/05/18
+Official page: https://www.icomjapan.com/support/firmware_driver/2387/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7600_200.zip  <https://www.icomjapan.com/api/download.php?post_id=2387&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkY3NjAwXzIwMC56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-7600
+
+[Version]
+  Version.2.00
+
+[Update]
+  2015/05/18
+
+[Major changes]
+  Improvements
+  Waterfall screens, mouse operation, and other additional functions have been added to the spectrum scope.
+  An APF AF Level setting has been added.
+  CI-V commands for antenna control, logging software and RIT/DELTA-TX have been added.
+  TX Delay (HF/50M) settings have been added to adjust the TX delay time.
+  A Standby setting has been added to remotely turn ON the IC-7600 transceiver by a command from the REMOTE jack.
+  "MOS-FET" is now the default value of "SEND Relay Type."
+  For more information, please refer to  IC-7600 Information for Firmware version 2.00.
+  ・The firmware can be updated using a USB flash drive. Thoroughly read Section 14 (UPDATING THE FIRMWARE) of the instruction manual to know what the update requires.
+  ・Backup your transceiver’s data onto a USB flash drive as it is possible that your data could get lost or corrupted during the update. Thoroughly read Section 10 (File saving) of the instruction manual for details.
+  ・Never turn OFF the transceiver power during the update.
+
+[File Size]
+  2.62MB
+
+[File Type]
+  zip
+
+Related links found on the official page:
+  - IC-7600 Information for Firmware version 2.00. -> https://www.icomjapan.com/support/manual/2616/

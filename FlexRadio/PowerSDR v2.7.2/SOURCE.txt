@@ -1,0 +1,16 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : FlexRadio
+           FlexRadio Systems (www.flexradio.com) — 米国本社のみ / US manufacturer, single global site
+Product  : PowerSDR v2.7.2
+Page     : https://www.flexradio.com/software/powersdr_v2-7-2_installer/
+
+NOTE: FlexRadio does not publish per-model firmware files. The FLEX-6000 / FLEX-8000 /
+      Aurora series radio firmware is installed by SmartSDR itself, so the official
+      firmware packages are the SmartSDR installers on this page (plus the FlexLib API
+      package and the legacy PowerSDR installer for the FLEX-5000/3000/1500).
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware/software] PowerSDR_v2.7.2_Installer.exe
+      official title: PowerSDR_v2.7.2_Installer .exe
+      url: https://edge.flexradio.com/www/uploads/20200818184920/PowerSDR_v2.7.2_Installer.exe

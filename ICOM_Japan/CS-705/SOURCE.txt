@@ -1,0 +1,48 @@
+Product      : CS-705
+Download type: プログラミングソフトウェア
+Version      : Version 1.30
+Release date : 2025/08/21
+Official page: https://www.icom.co.jp/support/drivers/8597/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs705_ver130.zip  <https://www.icom.co.jp/api/download.php?post_id=8597&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZDczcwNV92ZXIxMzAuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  プログラミングソフトウェア
+
+[製品名]
+  CS-705
+
+[バージョン]
+  Version 1.30
+
+[公開日]
+  2025/08/21
+
+[主な変更点]
+  Version 1.21からの変更点
+  ・IC-705ファームウェア Version1.40 に対応
+  デジタルレピータセットの選択肢を追加
+  DVレピータモニタータイマー(国内)の選択肢を追加
+  ・レピータリストのインポート機能を改善
+  レピータリストのインポート時、既存の並び順を残したままインポートできるように対応
+  ・その他、軽微な変更
+
+[補足説明、注意]
+  ※本ソフトウェアをダウンロードする前に、 CS-705取扱説明書 をお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+  ※CS-705 Version 1.30は、以前のバージョンで保存したicfファイルも読み込めます。
+
+[容量]
+  6.44MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - CS-705取扱説明書 -> /support/manual/5070/
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-705%7CCS-705%7C&open=tab2&type=4&business=2#download_result

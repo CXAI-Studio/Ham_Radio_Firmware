@@ -1,0 +1,52 @@
+Product      : IC-7600
+Download type: ファームウェア
+Version      : Version 2.00
+Release date : 2015/05/18
+Official page: https://www.icom.co.jp/support/drivers/4269/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7600_200.zip  <https://www.icom.co.jp/api/download.php?post_id=4269&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRjc2MDBfMjAwLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  IC-7600
+
+[バージョン]
+  Version 2.00
+
+[公開日]
+  2015/05/18
+
+[主な変更点]
+  ・ウォーターフォール表示やマウス操作などのスペクトラムスコープの機能を追加
+  ・APF AF Level設定を追加
+  ・アンテナコントローラー、ログソフト、およびRIT/DELTA-TX用のCI-Vコマンドを追加
+  ・送信電波の立ち上がる時間を調整するTX Delay（HF/50M）設定を追加
+  ・リモート操作（REMOTEジャックを使用）で電源をONにできるようにするため、スタンバイ状態を維持する設定を追加
+  ・「MOS-FET」をSEND Relay Typeの初期値に変更
+  ※詳しくは、 IC-7600/IC-7600M ～Version 2.00ファームアップについて をご覧ください。
+
+[補足説明、注意]
+  ※USB メモリーを使用して、IC-7600 をファームアップできます。詳細につきましては取扱説明書の「ファームウェアの書き換えについて（160 ページ）」をご参照ください。
+  ※設定データをUSB メモリーに保存しておくことをおすすめします。ファームウェアの書き換えにより、設定データが消去されることがあります。詳細につきましては取扱説明書の「USB メモリーへのファイルの保存（143 ページ)」をご参照ください。
+  ※ファームウェアの書き換え中は絶対に無線機の電源を切らないでください。
+  ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  2.62MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - IC-7600/IC-7600M ～Version 2.00ファームアップについて -> /support/manual/3256/
+  - こちら -> /support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-7600%7C&open=tab2&type=4&business=2#download_result

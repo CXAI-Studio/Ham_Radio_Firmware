@@ -1,0 +1,54 @@
+Product      : ID-5100/D
+Download type: ファームウェア
+Version      : Release J8
+Release date : 2022/06/30
+Official page: https://www.icom.co.jp/support/drivers/6886/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 5100_firmup_release_j8.zip  <https://www.icom.co.jp/api/download.php?post_id=6886&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkY1MTAwX2Zpcm11cF9yZWxlYXNlX2o4LnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  ID-5100/D
+
+[バージョン]
+  Release J8
+
+[公開日]
+  2022/06/30
+
+[主な変更点]
+  Release J7 からの変更点
+  生産の都合による変更 (機能や操作には変更ありません。)
+
+[補足説明、注意]
+  ファームアップの方法は以下の2通りです。
+  1)お客様ご自身でファームアップする場合
+  ファームウェアの書き換えには、OPC-2350LU、OPC-2218LU、またはOPC-1529 が必要です。OPC-2218LU をはじめてご使用いただく場合は、USB ドライバーをインストールしていただく必要があります。USB ドライバーをダウンロードするには、 こちら をクリックしてください。
+  ファームウェア書き換えの前に「ID-5100/ID-5100D～ファームアップについて～」をご覧ください。ダウンロードするには、 こちら をクリックしてください。
+  ※ファームアップする前に、設定データを保存されることをおすすめします。（Release J2 より以前のファームウェアから更新すると、設定・各種メモリーが初期化されます。）
+  ※ファームウェアの書き換え中は絶対に無線機やパソコンの電源を切ったり、データ通信ケーブルを抜いたりしないでください。
+  ※Release J8のファームウェアの書き換えで、CPUのバージョン情報が下記になります。
+  ・CPU M: 1.22
+  ・CPU C: 1.21
+  2)ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  1.80MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> https://www.icom.co.jp/support/drivers/3795/
+  - こちら -> https://www.icom.co.jp/support/manual/2421/
+  - こちら -> https://www.icom.co.jp/support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-5100%7CID-5100D%7CID-5100D%7CID-5100%7C&open=tab2&type=4&business=2#download_result

@@ -1,0 +1,74 @@
+Product      : ID-31A, ID-31E
+Download type: Firmware
+Version      : Release E2 (CPU 1.03, DSP 1.04)
+Release date : 2012/05/15
+Official page: https://www.icomjapan.com/support/firmware_driver/2471/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 31_firmup_release_e2.zip  <https://www.icomjapan.com/api/download.php?post_id=2471&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkYzMV9maXJtdXBfcmVsZWFzZV9lMi56aXA=>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  ID-31A, ID-31E
+
+[Version]
+  Release E2 (CPU 1.03, DSP 1.04)
+
+[Update]
+  2012/05/15
+
+[Major changes]
+  Major function improvements-
+  DSP :
+
+[File Size]
+  1.32MB
+
+[File Type]
+  zip
+
+
+==============================================================================
+
+Product      : ID-31A, ID-31E
+Download type: Cloning software
+Version      : Rev 1.20
+Release date : 2014/01/28
+Official page: https://www.icomjapan.com/support/firmware_driver/2469/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-336901-005.zip  <https://www.icomjapan.com/api/download.php?post_id=2469&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkZDRC0zMzY5MDEtMDA1LnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  ID-31A, ID-31E
+
+[Version]
+  Rev 1.20
+
+[Update]
+  2014/01/28
+
+[Major changes]
+  Change
+  The DV Data TX default is changed from PTT to Auto when creating a new file.
+  Before downloading, please thoroughly read  "ID-31A/E Cloning Software Instructions"  for installation details and what is required for the installation.
+  You can download  "D-Star repeater list (here)" .
+
+[File Size]
+  3.31MB
+
+[File Type]
+  zip
+
+Related links found on the official page:
+  - "ID-31A/E Cloning Software Instructions" -> /support/manual/1473/
+  - "D-Star repeater list (here)" -> /support/firmware_driver/?keyword=ID-31&amp;open=tab2&amp;type=5#download_result

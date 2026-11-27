@@ -1,0 +1,16 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : FlexRadio
+           FlexRadio Systems (www.flexradio.com) — 米国本社のみ / US manufacturer, single global site
+Product  : SmartSDR v4.x API (FlexLib)
+Page     : https://www.flexradio.com/software/smartsdr-v4-x-api-flexlib/
+
+NOTE: FlexRadio does not publish per-model firmware files. The FLEX-6000 / FLEX-8000 /
+      Aurora series radio firmware is installed by SmartSDR itself, so the official
+      firmware packages are the SmartSDR installers on this page (plus the FlexLib API
+      package and the legacy PowerSDR installer for the FLEX-5000/3000/1500).
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware/software] FlexLib_API_v4.3.19.zip
+      official title: FlexLib API v4.3.19 .zip
+      url: https://edge.flexradio.com/www/offload/20261116144029/FlexLib_API_v4.3.19.zip

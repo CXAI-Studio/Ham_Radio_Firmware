@@ -1,0 +1,94 @@
+Product      : IC-9100
+Download type: Firmware
+Version      : Release E3
+Release date : 2015/01/27
+Official page: https://www.icomjapan.com/support/firmware_driver/1958/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 9100_firmup_release_e3.zip  <https://www.icomjapan.com/api/download.php?post_id=1958&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRjkxMDBfZmlybXVwX3JlbGVhc2VfZTMuemlw>
+  - IC-9100_Eng_FirmUpInfo_1.pdf  <https://www.icomjapan.com/uploads/support/firmware_driver/common/IC-9100_Eng_FirmUpInfo_1.pdf>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-9100
+
+[Version]
+  Release E3
+
+[Update]
+  2015/01/27
+
+[Major changes]
+  Improvement
+  The firmware update modifies the IC-9100's transmitted DTCS code modulation waveform so undesired sound is not heard at the receiver.
+  A USB cable is required. (A-B type, purchase separately)
+  The firmware is updated through the USB port on the rear panel of the IC-9100.
+  You must install the USB driver before connecting the USB cable between the IC-9100 and the PC. Download the USB driver  here .
+  Save the setting data using the optional CS-9100 cloning software before starting the firmware update.
+  Thoroughly read  "Firmware update instructions (here)" to know what the update requires.
+  Never turn OFF the transceiver power or disconnect the USB cable during the update.
+  Never connect anything, not even a cable, to the REMOTE jack, otherwise the firmware update may fail.
+  If you connect two or more IC-9100s to the PC, turn the power ON for only the one that you want to update as the update tool works on only one transceiver at a time.
+
+[File Size]
+  1.19MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - here -> /support/firmware_driver/2417/
+  - "Firmware update instructions (here)" -> /uploads/support/firmware_driver/common/IC-9100_Eng_FirmUpInfo_1.pdf
+  - manual download page -> /support/manual/?product=%7CIC-9100%7C&open=tab2&type=4&business=3#download_result
+
+==============================================================================
+
+Product      : IC-9100
+Download type: Cloning software
+Version      : Revision 1.01
+Release date : 2013/08/01
+Official page: https://www.icomjapan.com/support/firmware_driver/1957/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs9100_up_rev101.zip  <https://www.icomjapan.com/api/download.php?post_id=1957&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRkNzOTEwMF91cF9yZXYxMDEuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  IC-9100
+
+[Version]
+  Revision 1.01
+
+[Update]
+  2013/08/01
+
+[Major changes]
+  Improvement
+  USB 3.0 is now supported.
+  Note
+  You must have revision 1.00 of the CS-9100 cloning software installed BEFORE you update to revision 1.01.
+  In this CS-9100 revision 1.01 file, the latest USB driver (version 1.20) is not included. To use a USB 3.0 device, download the necessary USB 3.0 compatible driver  here .
+
+[File Size]
+  1.68MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - here -> /support/firmware_driver/2417/
+  - manual download page -> /support/manual/?product=%7CIC-9100%7C&open=tab2&type=4&business=3#download_result

@@ -1,0 +1,52 @@
+Product      : ID-51 PLUS ＜アイコム50周年記念モデル/新機能プラスモデル＞
+Download type: ファームウェア
+Version      : Release J5
+Release date : 2020/01/24
+Official page: https://www.icom.co.jp/support/drivers/4511/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 51PLUS_firmup_release_j5.zip  <https://www.icom.co.jp/api/download.php?post_id=4511&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkY1MVBMVVNfZmlybXVwX3JlbGVhc2VfajUuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  ファームウェア
+
+[製品名]
+  ID-51 PLUS ＜アイコム50周年記念モデル/新機能プラスモデル＞
+
+[バージョン]
+  Release J5
+
+[公開日]
+  2020/01/24
+
+[主な変更点]
+  Release J4 からの変更点
+  Release J3、またはRelease J4において、カーチャンク後、レピータからのダウンリンク受信時に、スタンバイビープが約2秒遅れて鳴る場合がある不具合を修正。
+
+[補足説明、注意]
+  ファームアップの方法は以下の2通りです。
+  1)お客様ご自身でファームアップする場合
+  ファームウェアの書き換えには、OPC-2350LU、またはOPC-2218LU が必要です。OPC-2218LU をはじめてご使用いただく場合は、USB ドライバーをインストールしていただく必要があります。USB ドライバーをダウンロードするには、 こちら をクリックしてください。
+  ※ファームウェア書き換えの前に「ID-51(50th Anniversary/PLUS/PLUS2)～ファームアップについて～」をご覧ください。ダウンロードするには、 こちら をクリックしてください。
+  ※ファームアップする前に、設定データを保存されることをおすすめします。
+  ※ファームウェアの書き換え中は絶対に無線機やパソコンの電源を切ったり、データ通信ケーブルを抜いたりしないでください。
+  ※Release J5 のファームウェアの書き換えで、DSP のバージョンが1.05 になります。
+  2)ファームウェア有償更新サービスをご利用になる場合
+  1台につき3,300 円(税込)にて承ります。詳しくは こちら をご覧ください。
+
+[容量]
+  523KB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> /support/drivers/3795/
+  - こちら -> /support/manual/2481/
+  - こちら -> /support/drivers/paid_service.html
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-51+%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%A050%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%83%A2%E3%83%87%E3%83%AB%7CID-51+%E6%96%B0%E6%A9%9F%E8%83%BD%E3%83%97%E3%83%A9%E3%82%B9%E3%83%A2%E3%83%87%E3%83%AB%7C&open=tab2&type=4&business=2#download_result

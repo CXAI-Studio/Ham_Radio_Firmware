@@ -1,0 +1,46 @@
+Product      : IC-7700
+Download type: Firmware
+Version      : Version.2.20
+Release date : 2018/07/20
+Official page: https://www.icomjapan.com/support/firmware_driver/1938/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7700_220.zip  <https://www.icomjapan.com/api/download.php?post_id=1938&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRjc3MDBfMjIwLnppcA==>
+  - 7700FirmUtl_v100.zip  <https://www.icomjapan.com/uploads/support/firmware_driver/common/7700FirmUtl_v100.zip>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-7700
+
+[Version]
+  Version.2.20
+
+[Update]
+  2018/07/20
+
+[Major changes]
+  Changes in this version
+  A SET MODE item is added to expand the transmission passband width for the SSB data mode up to "100 to 2900 Hz".
+  Refer to  IC-7700 Firmware Update Information Ver.2.20  for more details.
+  To update the firmware
+  Thoroughly read Section 16. UPDATING THE FIRMWARE of the  INSTRUCTION MANUAL  and follow the instructions displayed on the IC-7700 LCD sereen.
+  The firmware update utility is downloadable from  here  for updating the firmware through the LAN port from a PC.
+
+[File Size]
+  3.46MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - IC-7700 Firmware Update Information Ver.2.20 -> /support/manual/1771/
+  - INSTRUCTION MANUAL -> /support/manual/1409/
+  - here -> /uploads/support/firmware_driver/common/7700FirmUtl_v100.zip
+  - manual download page -> /support/manual/?product=%7CIC-7700%7C&open=tab2&type=4&business=3#download_result

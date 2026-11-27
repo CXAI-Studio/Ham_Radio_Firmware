@@ -1,0 +1,11 @@
+Product      : FTM-200Dシリーズ
+Category     : https://connect.yaesu.com/indivisual/items/items_cat/cat02/
+Official page: https://connect.yaesu.com/indivisual/items/ftm-200d-ftm-200ds/
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [software] FTM-200D_JPN_Firmware_Update_202503.zip
+      official title: Ver. 1.20のファームウェアはこちらからダウンロードできます＞＞
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2025/02/FTM-200D_JPN_Firmware_Update_202503.zip
+  - [manual] FTM-200D7.pdf
+      official title: インストールマニュアル
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/11/FTM-200D7.pdf

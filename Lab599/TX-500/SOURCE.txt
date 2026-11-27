@@ -1,0 +1,14 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Lab599
+           Lab599 (www.lab599.com) — ロシア / Russia, single global site
+Product  : TX-500
+Page     : https://www.lab599.com/downloads
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] mtrx1.31.02.fw
+      url: https://downloads.lab599.com/fw/TX500/mtrx1.31.02.fw
+  - [changelog] TX500-Changelog-EN.txt
+      url: https://downloads.lab599.com/fw/TX500/TX500-Changelog-EN.txt
+  - [firmware-utility] Lab599-TRX-Firmware-Update-1.2-EN.zip
+      url: https://downloads.lab599.com/sw/Lab599-TRX-Firmware-Update-1.2-EN.zip

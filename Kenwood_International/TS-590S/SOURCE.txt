@@ -1,0 +1,195 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Kenwood_International
+           KENWOOD 国際向けサイト (www.kenwood.com/i/products/info/amateur) / Kenwood international site
+Product  : TS-590S
+Page     : https://www.kenwood.com/i/products/info/amateur/software_download.html
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] TS-590_V205E.zip
+      official title: TS-590_V205E.zip : 1.41MB download
+      url: https://www.kenwood.com/jp/products/amateur/hf_allmode/ts_590/pdf/TS-590_V205E.zip
+  - [software] ARCP590_202.zip
+      official title: ARCP-590 Ver.2.02 :ARCP590_202.zip 12.8MB download
+      url: https://www.kenwood.com/jp/products/amateur/hf_allmode/ts_590/pdf/ARCP590_202.zip
+
+Official page content (update information / instructions):
+------------------------------------------------------------
+[ts_590/ts590_update_e.html]
+  https://www.kenwood.com/i/products/info/amateur/ts_590/ts590_update_e.html
+  TS-590S Firmware update information
+  TS-590S Firmware update information
+  Last updated : March 12, 2020
+  The HF/50MHz All-mode transceiver TS-590S firmware has been updated from Version 2.04 to Version 2.05 as follows.
+  We are offering the firmware updating program to the TS-590S owners.
+  You can update the TS-590S firmware by connecting the TS-590S to the PC by using a USB cable or an RS-232C cable.
+  The firmware updating program is not applicable for the TS-590SG.
+  The TS-590S is no longer in production. The firmware updating program Ver.2.05 is applicable for all units of the TS-590S.
+  Attention
+  Updating the firmware from Ver.1.08 (or before) to Ver.2.05 resets the transceiver automatically due to internal memory address reallocation. If you do not want to lose user data, save the data using the Radio Control Program ARCP-590 (Ver.2.02) before updating the firmware and write the data back after updating the firmware.
+  About virtual COM port driver
+  A virtual COM port driver needs to be installed onto the PC to use the firmware updating program with a USB cable.
+  ATTENTION:Do not connect the transceiver to a PC using a USB cable before installing the virtual COM port driver.
+  Updated item : (Version 2.04 2.05) [March 12, 2020]
+  The following symptom is revised.
+  1.
+  When connected to another transceiver for Split Transfer operation, the power may not be turned off correctly depending on the timing.
+  Updated item : (Version 2.03 2.04) [January 30, 2019]
+  The following feature is updated.
+  1.
+  Enables to work as a "Sub-receiver" on "Split Transfer A" operation with using a TS-890S or a TS-590SG (firmware Ver.1.05 or later) as a "TX/RX End".
+  Set both of the Menu No.58 and 59 to "ON" to turn the TS-590S Split Transfer function on in VFO operation.
+  The TS-590S does not work as a "TX/RX End". Please use a TS-890S or a TS-590SG (firmware Ver.1.05 or later) as a "TX/RX End".
+  For details of the "Split Transfer A" operations, please refer to the TS-890S instruction manuals or the revised TS-590SG instruction manuals .
+  Updated item : (Version 2.02 2.03) [November 17, 2016]
+  The following symptom is revised.
+  1.
+  The internal antenna tuner may not work correctly under certain conditions.
+  Updated item : (Version 2.01 2.02) [December 9, 2015]
+  The following symptom is revised.
+  1.
+  After changing the operating mode, the Split-frequency function might not work correctly.
+  Updated item : (Version 2.00 2.01) [July 28, 2015]
+  The following features are updated.
+  1.
+  Enables NB1 and NB2 to be simultaneously set to ON.
+  When the Noise Blanker is set to OFF, pressing and holding the [NB(LEV)] key enables NB1 and NB2 to be set to ON at the same time. Then, pressing the [NB(LEV)] key again enables NB1 and NB2 to be set to OFF.
+  When NB1 and NB2 is set to ON at the same time, the Noise Blanker level cannot be adjusted. Adjust the Noise Blanker level once the Noise Blanker is set to OFF and NB1 or NB2 is set to ON.
+  (Please also update both of the Radio Control Program ARCP-590 and the Radio Host Program ARHP-590 for functional compatibility.)
+  Updated items : (Version 1.08 2.00) [January 29, 2015]
+  The following features are updated.
+  1.
+  Enables use of the new Split-frequency function for quick split operations.
+  Hold down the [SPLIT] key, and the “SPLIT” indicator blinks. For example, press [5] key for "5kHz Up", or press [0], [5] keys for "5kHz Down". (If the specified frequency is lower, [0] must be prefixed to the frequency.)
+  2.
+  Enables the XIT frequency to be set while pressing [TF-SET] key when RIT is OFF in simplex mode.
+  3.
+  Enables FINE function to be set to ON/OFF in each mode.
+  4.
+  Enables display of the 1Hz frequency digit when the FINE function is turned on below 1MHz (except in transverter mode).
+  5.
+  Enables the status of FIL A/B to be set separately for VFO A/B.
+  6.
+  Enables use of the RX ANT in 50MHz band. The status can be set separately in HF and 50MHz band.
+  7.
+  Enables the setting of RF output power independently in DATA mode. (RF output power in HF SSB-DATA/ FM-DATA, 50M SSB-DATA/ FM-DATA, HF AM-DATA, and 50M AM-DATA can be set independently).
+  8.
+  Enables setting of the voice message’s PROC level and MIC gain separately from the setting of usual microphone input’s PROC level and MIC gain. (The optional VGS-1 is required)
+  9.
+  Enables setting the RX equalizer / TX equalizer in each mode.
+  10.
+  Enables deleting CW message memories by each memory channel.
+  11.
+  Enables announcement of the type of the transmission meter.(The optional VGS-1 is required)
+  12.
+  Enables announcement of the DRV OUT function ON / OFF status.(The optional VGS-1 is required)
+  13.
+  Enables announcement of the RIT/XIT frequency.(The optional VGS-1 is required)
+  14.
+  Enables reading the status of the optional VGS-1 (if installed in the TS-590S).
+  15.
+  Enables back up of the status of the AI function ON/OFF.
+  16.
+  Enables deleting Voice messages from a PC.
+  (Details of the above-mentioned PC commands are described in the revised " PC CONTROL COMMAND Reference Guide ")
+  17.
+  Revises the band memory [GENE] 2nd setting to 472kHz / CW.
+  18.
+  Enables output of the 475kHz band (472~479kHz) signal from the rear panel DRV (drive output) connector as well as 135kHz band.
+  19.
+  Reduces the minimum volume of the beep sound, CW side tone, VGS-1 Voice message playback and announcement.
+  (Please also update both of the Radio Control Program ARCP-590 and the Radio Host Program ARHP-590 for functional compatibility.)
+  The following symptoms are revised.
+  1.
+  After changing the operating mode, DATA VOX might not work correctly.
+  2.
+  While transmitting in SSB or CW mode, the SWR meter level might become high for a moment.
+  Updated items : (Version 1.07 1.08) [December 6, 2013]
+  The following feature is updated.
+  1.
+  Enables the operator to change "tuneable VFO while transmitting in split-frequency operation" from TX VFO to RX VFO.
+  By pressing [SPLIT] + Power On, after the Power-on message appears, a decimal point blinks a few times at the left of the main 7-segment display.
+  The function can be deactivated by Powerin
+
+[ts_590/arcp590_e.html]
+  https://www.kenwood.com/i/products/info/amateur/ts_590/arcp590_e.html
+  KENWOOD Radio Control Program ARCP-590
+  KENWOOD Radio Control Program ARCP-590 Version 2.02
+  Last updated : July 28, 2015
+  About this software
+  This is the control software for the TS-590S transceiver. It is used to control the TS-590S via a PC.
+  The transceiver data, such as the memory, the menu, and the Auto Mode frequency, can be edited and saved using a PC via this software, and the data can also be written to the transceiver.
+  The TS-590S transceiver can also be controlled with the KENWOOD NETWORK COMMAND SYSTEM via a network.
+  For the TS-590SG, please use the ARCP-590G .
+  About virtual COM port driver
+  A virtual COM port driver needs to be installed onto the PC to use the ARCP-590 with a USB cable.
+  ATTENTION:Do not connect the transceiver to a PC using a USB cable before installing the virtual COM port driver.
+  Operating Environment
+  1.
+  Operating System (OS)
+  Windows Vista ® (Service Pack 2 or later) (32-bit)
+  Windows ® 7 (Service Pack 1 or later) (32-bit or 64-bit)
+  Windows ® 8 (RTM or later) (32-bit or 64-bit)
+  Windows ® 8.1 (RTM or later) (32-bit or 64-bit)
+  Note:
+  This software is designed to run on the above operating systems.
+  This software also runs on Windows ® 10 and Windows ® 11. (Noted on June 23, 2022)
+  Applicable operating systems are subject to change without notice due to the end of the technical support by Microsoft Corporation or change of the product specifications.
+  2.
+  Processor
+  Faster than the recommended CPU for each OS.
+  3.
+  System Memory (RAM)
+  Larger than the recommended System Memory for each OS.
+  4.
+  Free Hard Drive Space
+  100 MB or more of free hard drive space.
+  5.
+  Runtime
+  Microsoft .NET Framework 3.5 (includes .NET 2.0 and 3.0).
+  6.
+  Peripheral Devices
+  A display with resolutions higher than XGA (1024 x 768).
+  A keyboard and a mouse, or other pointing devices.
+  USB 2.0 or RS-232C interface.
+  Note:
+  If the transceiver is connected to a PC using a USB cable, ensure that the connection is directly in place. ARCP-590 may not behave properly if a connection is in place through a USB hub..
+  Download and install the virtual COM port driver to make a USB connection possible for command communications via a USB connector.
+  Following are the equipment and software that are required to enable voice communications to be transmitted and received by the transceiver which is connected to a PC using a USB cable.
+  ARUA-10 software.
+  Sound function.
+  A speaker and a microphone.(Or a headset.)
+  7.
+  Network function and available networking environment (LAN or high-speed broadband) is necessary when using the KENWOOD NETWORK COMMAND SYSTEM .
+  Usage Notes
+  If you are remotely controlling the Transceiver using this software via a network such as the Internet, you must conform to the radio laws and relevant domestic laws of the country and/or area where the Transceiver and relevant equipment are installed.
+  If any problem occurs while you are remotely controlling the Transceiver and relevant equipment, the responsibility of finding a solution to the problem is left solely to the user who remotely control the Transceiver and relevant equipment.
+  Users are prohibited to assign, rent, lease, redistribute, or resell the software.
+  Users are prohibited to revise, change, translate, merge, de-compile, or reverse engineer the software.
+  JVC KENWOOD Corporation does not warrant that quality and functions of this software comply with each user's purpose of use of this software, and unless specifically described in this document, JVC KENWOOD Corporation shall be free from any responsibilities to any defects and indemnities to any damages or losses. Selection and installation of this software shall be made by the User's designation. The User shall take for the use and effects of this Software.
+  JVC KENWOOD Corporation shall be free from any responsibilities for any incidental losses or damages, such as missing communications or a calling opportunity caused by a failure or performance error of this Software.
+  JVC KENWOOD Corporation shall own all copyrights and other intellectual properties for the software and all manuals and documents attached to the software. The user shall be allowed to use, not to resell, the software by obtaining a license from JVC KENWOOD Corporation. While the media in which the software is stored is possessed by the user, the ownership for the software itself shall be reserved for JVC KENWOOD Corporation.
+  Installing the ARCP-590
+  Extract the downloaded file "ARCP590_202.zip" into a designated folder.
+  In the designated folder, a folder labeled "ARCP590_202" will be created.
+  Execute the "Setup.exe" in the folder labeled "ARCP590_202", and follow the instructions that appear on the display to install ARCP-590.
+  Note:
+  Administrator privileges are required when installing the software.
+  To update ARCP-590, execute the same procedure as used for installation, and follow the instructions that appear on the display to install the software. The latest update is written and installed over the currently installed program.
+  Uninstalling the ARCP-590
+  Select "ARCP-590" in "Uninstall a program" in the Control Panel and follow the instructions that appear on the display to uninstall the software. Or double-click "Setup.exe", and follow the instructions that appear on the display to uninstall the software.
+  Administrative privileges are required to uninstall ARCP-590.
+  Always exit ARCP-590 before uninstalling the software.
+  If you agree with the details listed above, click the following link to download the ARCP-590 software.
+  (The latest version includes all previous updates.)
+  ARCP-590 Ver.2.02 :ARCP590_202.zip 12.8MB download
+  Update History
+  Ver.2.02 (July 28, 2015)
+  Adds the TS-590S firmware Ver.2.01 compatibility.
+  Supports COM1 through COM256.
+  Adds a setting value of "Auto" for [Baud Rate] in the [Tool] - [Setup] dialog box.
+  Ver.2.01 (April 13, 2015)
+  Revises an error during remote-operation mode, when using certain non-English languages in the PC OS.
+  Ver.2.00 (January 29, 2015)
+  Adds the TS-590S firmware Ver.2.00 compatibility.
+  Adds

@@ -1,0 +1,50 @@
+Product      : IC-7100
+Download type: Firmware
+Version      : Release E6
+Release date : 2024/12/06
+Official page: https://www.icomjapan.com/support/firmware_driver/4259/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7100_firmup_release_e6.zip  <https://www.icomjapan.com/api/download.php?post_id=4259&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkY3MTAwX2Zpcm11cF9yZWxlYXNlX2U2LnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-7100
+
+[Version]
+  Release E6
+
+[Update]
+  2024/12/06
+
+[Major changes]
+  Changes from Release E5
+  Production process improvement.
+  No changes in user operations.
+
+[Note]
+  Thoroughly read " Firmware update instructions (here) " to know what the update requires.
+  Save the transceiver’s data onto an SD card or to your PC using the CS-7100 cloning software. It is possible that your data could get lost or corrupted during the update.
+  To update the firmware, a mini-B type USB cable is required.
+  You must install the USB driver before connecting the USB cable between the IC-7100 and the PC. Download the USB driver here .
+  Never turn OFF the transceiver power or disconnect the USB cable during the update.
+  The following firmware have been updated:
+  · CPU M to Version 1.12
+
+[File Size]
+  2.60MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - Firmware update instructions (here) -> https://www.icomjapan.com/support/manual/2578/
+  - here -> https://www.icomjapan.com/support/firmware_driver/1974/
+  - manual download page -> /support/manual/?product=%7CIC-7100%28EUR%29%7CIC-7100%28USA%29%7C&open=tab2&type=4&business=3#download_result

@@ -1,0 +1,44 @@
+Product      : CS-7100
+Download type: クローニングソフトウェア
+Version      : Revision 1.11
+Release date : 2022/03/24
+Official page: https://www.icom.co.jp/support/drivers/6785/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs7100_up_rev111.zip  <https://www.icom.co.jp/api/download.php?post_id=6785&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZkcml2ZXJzJTJGZG93bmxvYWQlMkZDczcxMDBfdXBfcmV2MTExLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  クローニングソフトウェア
+
+[製品名]
+  CS-7100
+
+[バージョン]
+  Revision 1.11
+
+[公開日]
+  2022/03/24
+
+[主な変更点]
+  Revision 1.10からの変更点
+  ・パソコンによってはCOMポートの自動検索の一覧にIC-7100が表示されない現象を改善
+
+[補足説明、注意]
+  ※本ファイルはアップデートプログラムです。このアップデートプログラムをインストールするには、CS-7100がお使いのパソコンにインストールされている必要があります。
+  ※CS-7100 Revision 1.11 は、旧バージョンで作成したicf ファイルも読み込めます。
+  ※USB3.0対応ドライバーは、 こちら をご使用ください。
+
+[容量]
+  6.84MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちら -> https://www.icom.co.jp/support/drivers/3611/?setBusiness=2
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CIC-7100%7CIC-7100M%7CIC-7100S%7CCS-7100%7CIC-7100S%7CIC-7100M%7CIC-7100%7CArray%7C&open=tab2&type=4&business=2#download_result

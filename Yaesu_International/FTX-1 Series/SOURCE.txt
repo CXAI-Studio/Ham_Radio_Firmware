@@ -1,0 +1,17 @@
+Product      : FTX-1 Series
+Category     : HF Transceivers/Amplifiers
+Official page: https://yaesu.com/product-detail.aspx?Model=FTX-1%20Series&CatName=HF%20Transceivers/Amplifiers
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [software] FTX-1_ADMS19_ENG.zip
+      official title: FTX-1 Series ADMS-19 Software (9/1/26)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTX-1_ADMS19_ENG.zip
+  - [software] FTX-1_ENG_Firmware_Update_20260828.zip
+      official title: FTX-1 Series Firmware Update (9/1/26)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTX-1_ENG_Firmware_Update_20260828.zip
+  - [manual] FTX-1_Firmware_Update_Information 202608_EN.pdf
+      official title: FTX-1 Series Firmware Update Information (9/1/26)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/FTX-1_Firmware_Update_Information%20202608_EN.pdf
+  - [software] wx2010en.zip
+      official title: WiRES X PC Software Ver. 2.010
+      url: https://yaesu.com/Files/BB2A96CD-1018-01AF-FAAE1B090D458A7B/wx2010en.zip

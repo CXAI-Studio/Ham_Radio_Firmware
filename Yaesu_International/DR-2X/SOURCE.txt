@@ -1,0 +1,17 @@
+Product      : DR-2X
+Category     : Repeaters
+Official page: https://yaesu.com/product-detail.aspx?Model=DR-2X&CatName=Repeaters
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] LAN-01A_IMRS_IM_ENG_1710-B.pdf
+      official title: IMRS (Internet-linked Multi-site Repeater System) Setup Software Instruction Manual
+      url: https://yaesu.com/Files/DFDF4D53-1B78-7375-E6C7A6E4B192BE13/LAN-01A_IMRS_IM_ENG_1710-B.pdf
+  - [manual] DR-2X_DR-2XE Firmware Update Information 11-18-20.pdf
+      official title: DR-2X/DR-2XE Firmware Update Information 11-18-20
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/DR-2X_DR-2XE%20Firmware%20Update%20Information%2011-18-20.pdf
+  - [software] DR-2X_DR-2XE_Firmware_Update_2020_1118.zip
+      official title: DR-2X/DR-2XE Firmware Update (RX-Unit: MAIN Ver. 1.58 / DSP Ver. 5.03) 11-18-20
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/DR-2X_DR-2XE_Firmware_Update_2020_1118.zip
+  - [manual] DR-2X_XE_Firmware_Update_Manual_1711-A.pdf
+      official title: Installation Instructions for the DR-2X/XE RX-UNIT and DSP firmware (1711-A)
+      url: https://yaesu.com/Files/BB2B47AE-1018-01AF-FAE48FDCB1919193/DR-2X_XE_Firmware_Update_Manual_1711-A.pdf

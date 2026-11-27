@@ -1,0 +1,37 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : P3
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] DataQuickStart.pdf
+      url: https://ftp.elecraft.com/P3/firmware/DataQuickStart.pdf
+  - [firmware] p3f00_0104.bin
+      url: https://ftp.elecraft.com/P3/firmware/p3f00_0104.bin
+  - [firmware] p3f01_0104.bin
+      url: https://ftp.elecraft.com/P3/firmware/p3f01_0104.bin
+  - [firmware] p3f02_0104.bin
+      url: https://ftp.elecraft.com/P3/firmware/p3f02_0104.bin
+  - [firmware] p3f03_0104.bin
+      url: https://ftp.elecraft.com/P3/firmware/p3f03_0104.bin
+  - [firmware] p3f04_0104.bin
+      url: https://ftp.elecraft.com/P3/firmware/p3f04_0104.bin
+  - [firmware] p3fwnotes.rtf
+      url: https://ftp.elecraft.com/P3/firmware/p3fwnotes.rtf
+  - [firmware] p3m0160.hex
+      url: https://ftp.elecraft.com/P3/firmware/p3m0160.hex
+  - [firmware] p3s0134.hex
+      url: https://ftp.elecraft.com/P3/firmware/p3s0134.hex
+  - [utility-win] P3_Utility_Setup_1_16_3_15.exe
+      url: https://ftp.elecraft.com/P3/Utilities/P3_Utility_Setup_1_16_3_15.exe
+  - [utility-mac] P3UtilityOSX_1_16_3_5.zip
+      url: https://ftp.elecraft.com/P3/Utilities/P3UtilityOSX_1_16_3_5.zip
+  - [utility-linux] P3UtilityLINUX64BIT_1_19_9_6.tar.gz
+      url: https://ftp.elecraft.com/P3/Utilities/P3UtilityLINUX64BIT_1_19_9_6.tar.gz

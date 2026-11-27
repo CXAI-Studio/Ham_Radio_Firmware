@@ -1,0 +1,109 @@
+Product      : ID-5100A,ID-5100E
+Download type: Firmware
+Version      : Release E8
+Release date : 2022/07/22
+Official page: https://www.icomjapan.com/support/firmware_driver/3615/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 5100_firmup_release_e8.zip  <https://www.icomjapan.com/api/download.php?post_id=3615&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkY1MTAwX2Zpcm11cF9yZWxlYXNlX2U4LnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  ID-5100A,ID-5100E
+
+[Version]
+  Release E8
+
+[Update]
+  2022/07/22
+
+[Major changes]
+  Changes from Release E7
+  • Changed for production reasons. (The functions and operations have not changed.)
+
+[Note]
+  To update the firmware
+  • Thoroughly read " Firmware update instructions " and follow the instructions in it.
+  • An OPC-2350LU, OPC-1529R or OPC-2218LU is required to install the firmware update. To use the OPC-2218LU for the first time, a USB driver is required. Download the driver  here .
+  •  Making a backup file of programmed contents and settings before updating the firmware is recommended.
+  • The following firmware will be updated:
+  • CPU M to Version 1.22
+  • CPU S to Version 1.01
+  • CPU C to Version 1.21
+
+[File Size]
+  1.81MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - Firmware update instructions -> https://www.icomjapan.com/support/manual/1541/
+  - here -> https://www.icomjapan.com/support/firmware_driver/1999/
+  - manual download page -> /support/manual/?product=%7CID-5100E%7CID-5100E%7CID-5100A%7CID-5100A%7CID-5100E%7CID-5100A%7C&open=tab2&type=4&business=3#download_result
+
+==============================================================================
+
+Product      : ID-5100A,ID-5100E
+Download type: Cloning software
+Version      : Revision 1.20
+Release date : 2015/05/22
+Official page: https://www.icomjapan.com/support/firmware_driver/2628/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-348601-003.zip  <https://www.icomjapan.com/api/download.php?post_id=2628&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkZDRC0zNDg2MDEtMDAzLnppcA==>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  ID-5100A,ID-5100E
+
+[Version]
+  Revision 1.20
+
+[Update]
+  2015/05/22
+
+[Major changes]
+  Improvements
+  The number of repeater lists, Your Call Sign and GPS memory has been increased.
+  - Repeater list: from 1200 (30 groups) to 1500 (50 groups)
+  - Your Call Sign: from 200 to 300
+  - GPS memory: from 200 to 300
+  Auto Dimmer condition settings are added to keep or cancel the function.
+  - An item is added to allow you to increase or not increase the LCD backlight level when you push the PTT button.
+  - An item is added to allow you to increase or not increase the LCD backlight level when you receive a DV signal in the DV mode.
+  A setting is added to select the desired [PTT] and microphone combination when the Bluetooth® headset is used.
+  - An option is added to transmit audio on the connected microphone by pushing the [PTT] on the Bluetooth® headset.
+  - An option is added to transmit audio on a Bluetooth® headset by pushing the [PTT] on the connected microphone.
+  An option is added in the Tone setting to select separate tones for transmit and receive, such as CTCSS, DTCS, Tone frequency and code.
+  An item is added to change the backlight brightness level according to the time setting.
+  An item is added to mute the received audio on the SUB band when transmitting.
+  An item is added to continuously display the power source voltage.
+  CS-5100 Revision 1.20 can read icf files that are made by Revision 1.10 or earlier.
+  Use the ID-5100 Release E3 firmware version to use the added features in CS-5100 Revision 1.20. Download the firmware  here.
+  Before downloading, thoroughly read  ID-5100A/E Cloning Software Instructions  for installation details and what is required for the installation.
+
+[File Size]
+  4.42MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - here. -> https://www.icomjapan.com/support/firmware_driver/?keyword=ID-5100A%2CID-5100E&amp;open=tab2&amp;type=5#download_result
+  - ID-5100A/E Cloning Software Instructions -> https://www.icomjapan.com/support/manual/1529/
+  - manual download page -> /support/manual/?product=%7CID-5100A%7CID-5100E%7CCS-5100%7C&open=tab2&type=4&business=3#download_result

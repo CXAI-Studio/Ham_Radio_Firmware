@@ -1,0 +1,46 @@
+Product      : CS-905
+Download type: Programming software
+Version      : Version 1.30
+Release date : 2025/10/02
+Official page: https://www.icomjapan.com/support/firmware_driver/4460/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - Cs905_ver130.zip  <https://www.icomjapan.com/api/download.php?post_id=4460&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZDczkwNV92ZXIxMzAuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Programming software
+
+[Model name]
+  CS-905
+
+[Version]
+  Version 1.30
+
+[Update]
+  2025/10/02
+
+[Major changes]
+  Changes from Version 1.20
+  - Compatible with IC-905 firmware version 1.20
+  Added an option for the Digital Repeater Set function
+  - Improved the importing repeater list
+  Supported importing repeater list while retaining the existing order
+
+[Note]
+  - Before downloading this software, thoroughly read " CS-905 Programming Software INSTRUCTIONS " for installation details and requirements.
+  - CS-905 Version 1.30 can read icf files that you saved with the earlier version software.
+
+[File Size]
+  6.59MB
+
+[File Type]
+  zip
+
+[Manual]
+  manual download page
+
+Related links found on the official page:
+  - CS-905 Programming Software INSTRUCTIONS -> /support/manual/3763/
+  - manual download page -> /support/manual/?product=%7CIC-905+EUR%7CIC-905%7CCS-905%7C&open=tab2&type=4&business=3#download_result

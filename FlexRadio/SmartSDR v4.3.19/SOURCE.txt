@@ -1,0 +1,34 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : FlexRadio
+           FlexRadio Systems (www.flexradio.com) — 米国本社のみ / US manufacturer, single global site
+Product  : SmartSDR v4.3.19
+Page     : https://www.flexradio.com/software/smartsdr-v4-3-19/
+
+NOTE: FlexRadio does not publish per-model firmware files. The FLEX-6000 / FLEX-8000 /
+      Aurora series radio firmware is installed by SmartSDR itself, so the official
+      firmware packages are the SmartSDR installers on this page (plus the FlexLib API
+      package and the legacy PowerSDR installer for the FLEX-5000/3000/1500).
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware/software] SmartSDR-v4.3.19-Release-Notes.pdf
+      official title: SmartSDR v4.3.19 Release Notes .pdf
+      url: https://edge.flexradio.com/www/offload/20261116125138/SmartSDR-v4.3.19-Release-Notes.pdf
+  - [firmware/software] SmartSDR-v4-Changelog.pdf
+      official title: SmartSDR v4 Changelog .pdf
+      url: https://edge.flexradio.com/www/offload/20261116125243/SmartSDR-v4-Changelog.pdf
+  - [firmware/software] FlexLib_API_v4.3.19.zip
+      official title: FlexLib API v4.3.19 .zip
+      url: https://edge.flexradio.com/www/offload/20261116144029/FlexLib_API_v4.3.19.zip
+  - [firmware/software] SmartSDR-v4.3.19-x64-Installer-MD5-Hash-File.txt
+      official title: SmartSDR v4.3.19 x64 Installer MD5 Hash File .txt
+      url: https://edge.flexradio.com/www/offload/20261116143849/SmartSDR-v4.3.19-x64-Installer-MD5-Hash-File.txt
+  - [firmware/software] SmartSDR-v4.3.19-arm64-Installer-MD5-Hash-File.txt
+      official title: SmartSDR v4.3.19 arm64 Installer MD5 Hash File .txt
+      url: https://edge.flexradio.com/www/offload/20261116143920/SmartSDR-v4.3.19-arm64-Installer-MD5-Hash-File.txt
+  - [firmware/software] SmartSDR_v4.3.19_x64.msi
+      official title: SmartSDR for Windows v4.3.19 (x64)
+      url: https://smartsdr.flexradio.com/SmartSDR_v4.3.19_x64.msi
+  - [firmware/software] SmartSDR_v4.3.19_arm64.msi
+      official title: SmartSDR for Windows v4.3.19 (arm64)
+      url: https://smartsdr.flexradio.com/SmartSDR_v4.3.19_arm64.msi

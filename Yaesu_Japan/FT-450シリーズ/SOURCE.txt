@@ -1,0 +1,14 @@
+Product      : FT-450シリーズ
+Category     : https://connect.yaesu.com/indivisual/items/items_cat/cat01/
+Official page: https://connect.yaesu.com/indivisual/items/ft-450d/
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [software] PCC-450D_102.zip
+      official title: PCC-450Dはこちらからダウンロードできます＞＞
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/PCC-450D_102.zip
+  - [manual] FT-450D_Main_Firmware_Ver_Up_Manual.pdf
+      official title: アップデートマニュアルはこちらからダウンロードできます＞＞
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/FT-450D_Main_Firmware_Ver_Up_Manual.pdf
+  - [software] FT-450D_V0244_w_FSW006_20160816.zip
+      official title: FT-450D_V0244_w_FSW006_20160816.zip
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/12/FT-450D_V0244_w_FSW006_20160816.zip

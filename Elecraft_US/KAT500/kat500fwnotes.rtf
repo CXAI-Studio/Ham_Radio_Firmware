@@ -1,0 +1,242 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033\deflangfe1033{\fonttbl{\f0\fswiss\fcharset0 ArialMS;}{\f1\fnil\fcharset0 Arial;}}
+{\colortbl ;\red0\green0\blue255;}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\nowidctlpar\cf1\b\f0\fs24 KAT500 Firmware Release Notes\par
+\par
+02.16 10-30-2023\par
+\cf0\b0\par
+Bugfix: Kenwood memory channel IF response handler.\cf1\b\par
+\par
+02.15 9-26-2023\par
+\cf0\b0\par
+Bugfix: Attenuator not deployed when it should have been during ATU tune. Aggravated exciter foldback.\cf1\b\par
+\par
+02.14 9-21-2023\par
+\cf0\b0\par
+Bugfix: Serial port speed changes using BR command were not being stored in EEPROM. \cf1\b\par
+\par
+02.13 9-12-2023\par
+\cf0\b0\par
+Add "ATU settings per bin" to limit the number of ATU settings that can be stored in any given "bin" (frequency segment) for a particular antenna.\par
+\par
+Each "bin" has room for 6 ATU settings, shared by all three antenna connectors. \par
+\par
+For example, If you're using all 3 antenna connectors for a particular band, you might limit the maximum number of ATU settings for each antenna to 2. If you're using 2 connectors on another band, you might set ATU settings per bin to 3.\par
+\par
+See the updated KAT500 Automatic Antenna Tuner Serial Command Reference AB command for details. An updated KAT500 Utility may be used to configure ATU Settings per bin.\par
+\par
+Illuminate BYP LED in modes AUTO and MAN when the current ATU setting is "bypassed".\par
+\par
+DM command response trimmed, now shows the number of unused ATU settings on one line. Band, bin, and EEPROM address were removed. BYP relay shown only when bypassed. Added trailing ; CR LF.\par
+\par
+In some low forward power high SWR scenarios when only the frequency counter is used to detect band change, the ATU was reluctant to change bands and full search tunes "stuttered".\par
+\par
+Full search tune requires more than minimum power to compute an accurate SWR, 20 watts is suggested.\par
+\par
+Use last-measured SWR bypass when capacitor or inductor is manually changed.\par
+\par
+\cf1\b 02.10 6-27-2023\par
+\par
+\cf0\b0 Add semicolon terminator to DM command response.\par
+\par
+Reset amp key interrupt when fault is cleared if no longer transmitting.\par
+\par
+Don't undo manual AMPI1; setter without power cycle.\par
+\cf1\b\par
+02.08 5-11-2022\cf0\b0\par
+\par
+Accept AKIP and SM commands with leading spaces and don't require leading zeros.\cf1\b\par
+\par
+02.07 1-7-2022\cf0\b0\par
+\par
+Some low power full search tunes were erroneously replaced with "bypassed".\f1\par
+\cf1\b\f0\par
+02.05 10-11-2021\cf0\b0\par
+\par
+Accept K4 transceiver frequency messages with 1 kHz resolution via AUXBUS\par
+\par
+Accept IF, FA, FB, and FT transceiver TX frequency messages from Elecraft K3S, K3, KX3, Kenwood, Flex, Yaesu \f1 FT-450, FTDX3000, FTDX5000, FT-891, FT-991A, FTDX101MP, and FTDX101D. KPA500 and some logging programs poll with these messages.\par
+\f0\par
+Add commands: FC; (TX frequency count), FX; (last XCVR or CAT-supplied frequency), and FY; that shows the frequency span for the currently selected ATU memory. An updated KAT500 Utility Program shows these values on the Operate tab.\par
+\par
+Add FDT; command to specify the distance, in kHz, between the current ATU frequency and a new TX frequency count for the ATU to retune.\par
+\par
+DM; command, without a specified frequency, shows all the stored ATU settings for the currently selected frequency segment (bin)\par
+\par
+Add FTNS; command to perform full search tune, but skip saving the result. ATU settings can then be saved with SM; if desired.\par
+\par
+Commands FCCS, FCMD, MTA, and MTM are removed or have no effect.\par
+\par
+See the updated KAT500 Automatic Antenna Tuner Serial Command Reference for details on new commands FC, FX, FY, FDT, and FTNS.\cf1\b\par
+\cf0\b0\par
+Revise frequency counter to better track SSB TX count changes\par
+\f1\par
+Favor frequencies supplied by command or transceiver over the frequency counter\par
+\par
+\f0 Align bins to band boundaries. The first 80 meter bin is now 3500-3509 kHz rather than 3481-3500.\par
+\cf1\b\par
+01.79 9-2-2018\cf0\b0\par
+\par
+Interrupt amplifier key line when SWR exceeds a configurable threshold in all ATU modes, including Bypass. SWR Threshold for amplifier key interrupt may be configured high (99:1) to disable this protection mechanism. See KAT500 Utility Help: Configuration, Edit Configuration, SWR Thresholds.\cf1\b\par
+\par
+01.75 4-26-2016\par
+\par
+\cf0\b0 When ATU's frequency is set with F, FA, or MT commands, update TX frequency counter from the command rather than waiting for next transmission. Avoids switching to the ATU settings for the old TX count frequency on next TX before the TX frequency is counted.\par
+\par
+\cf1\b 01.71 2-26-2015\par
+\par
+\cf0\b0 When Memory Recall Tune in Manual and Auto are off, don't retune on band switch frequency count.\par
+\par
+Add FCCS (Frequency Count Continuous Sample time) command to influence frequency counter inertia. Lower values cause the KAT500 to more quickly accept a new frequency count, higher values make the KAT500 less willing to move. This is likely to make the most difference in SSB. (FCCS was removed in 2.01)\par
+\par
+Use KAT500 command tester: FCCS; to query. FCCS nn; to set. Default is 12 msec.\cf1\b\par
+\par
+01.67 3-12-2014\par
+\cf0\b0\par
+Attempt to avoid early search termination by a transient SWR dip. Pause for exciter fold back recovery and average over more coupler samples when tuner setting is "best so far" or reaches "stop tune" threshold. Tuning speed changes a bit, but sometimes a better tuning solution is found.\par
+\par
+Change Icom AH-4 Start to avoid full search tune on each Icom TUNE button press\par
+\cf1\b\par
+01.65 3-7-2014\par
+\par
+\cf0\b0 Perform memory recall tune on transition from mode BYP to MAN or AUTO\par
+Bug fix: was releasing ICOM AH-4 key line too early\par
+Speed up some tunes\par
+\cf1\b\par
+01.63 2-24-2014\par
+\par
+\cf0\b0 Additional filtering of coupler ADC counts\par
+Reduce time-to-sleep after each transmission\cf1\b\par
+\par
+01.58 2-12-2014\par
+\par
+\cf0\b0 Don't interrupt amplifier key on high SWR unless forward power exceeds about 25 watts\par
+\par
+Don't use attenuator when forward power is very low\cf1\b\par
+\par
+01.57 2-10-2014\par
+\cf0\b0\par
+Use K3 VFO frequency, if available, to determine memory address to store tune solution\cf1\b\par
+\par
+01.56 2-9-2014\par
+\cf0\b0\par
+Ignore band line changes and AUXBUS frequency messages while transmitting\cf1\b\par
+\par
+01.55 2-7-2014\par
+\cf0\b0\par
+Perform VFO tracking Memory Recall Tunes using K3 frequency, without requiring transmission.\par
+Requires K3 firmware revision 04.82 or later, with K3 CONFIG:KAT3 menu option KAT500Y enabled (tap numeric keypad 1 to toggle) and Memory Recall Tune on QSY enabled in KAT500 Edit Configuration, and band line and AUXBUS lines connected (e.g. KPAK3AUX or E850463 cables).\par
+\par
+Add AN0; command to advance to next enabled antenna\par
+\cf1\b\par
+01.54 2-3-2014\par
+\cf0\b0\par
+Improve Tx frequency counter stability\par
+\par
+Reduce default amplifier key interrupt SWR threshold from 99 to 3:1\par
+\par
+Add a new unlogged "High SWR" fault when SWR exceeds amplifier key interrupt SWR threshold; reset by transmission with lower SWR\par
+\par
+Add "CT;" Cancel Tune command\par
+\cf1\b\par
+01.42 12-11-2013\par
+\cf0\b0\par
+Invoke a finer granularity Full Search Tune if tune is repeated within 5 seconds\par
+Add "TP;" query to query tuning status\par
+Keep LEDs on while sleeping\par
+\cf1\b\par
+01.41 5-29-2013\par
+\par
+\cf0\b0 Use KAT500 Utility 1.13.4.2 or later for this firmware version.\par
+\cf1\b\par
+\cf0\b0 KAT500 firmware can now be configured to turn off its crystal oscillator when logically powered off or when "idle". This removes a signal at about 28004.5 kHz. See KAT500 Utility Configuration tab, Edit Configuration, Idle Sleep.\par
+\par
+This microcontroller "Idle Sleep" capability is initially disabled because some computer programs may require change to add serial port polls to "wake up" the KAT500 before sending commands. See the updated KAT500 Serial Command Programming Reference, SL command, for details.\par
+\par
+Add command to control whether KAT500 starts up with power off (PSI0;) or power on (PSI1;) when DC power is initially applied. See KAT500 Utility Configuration tab, Edit Configuration, Initial Power.\par
+\par
+Add "Auto Fine Tune" (AFT) command to use smaller inductance steps during coarse search tune. Full search tunes take slightly longer, but are sometimes able to find more matches for high SWR antennas with narrow ranges, particularly on the low bands. \par
+See KAT500 Utility Configuration tab, Edit Configuration, Auto Fine Tune. Alternatively, tap TUNE again within 5 seconds if a match is not found.\cf1\b\par
+\par
+\cf0\b0 Add FA command to initiate Memory Recall Tune\par
+\par
+Reduce minimum power required for Memory Recall Tune\cf1\b\par
+\par
+01.32 2-22-2013\par
+\par
+\cf0\b0 Add Memory Recall Tune for in-band QSY. When the KAT500 detects drive on a frequency within the same band, but in a different band segment, it will recall settings previously stored for that segment. This feature defaults ON in mode MAN and mode AUTO, but may be disabled via the KAT500 Utility. Select Configuration, Edit Configuration, Tune on QSY. KAT500 Utility version 1.13.2.13 or later is required to access this menu.\par
+\par
+Perform Memory Recall Tune on in-band QSY on Tx frequency count in Mode MAN, without regard to SWR.\par
+\par
+Perform Memory Recall Tune on in-band QSY on Tx frequency count in Mode AUTO, without regard to VSWR, followed by a Full Search Tune if needed.\par
+\par
+Add MTA and MTM commands to permit owner to enable or disable Memory Recall Tune on in-band QSY. See KAT500 serial command reference. KAT500 Utility configuration support for this command is in KAT500 Utility version 1.13.2.13 and later, Configuration Tab, Edit Configuration, Tune on QSY.\par
+\cf1\b\par
+\cf0\b0 Reduce minimum "start tune" power from 7 watts.\par
+\par
+Reduce Full Search Tune time when starting on a nearby frequency.\par
+\par
+Clear fault on all button presses, antenna change, band change.\par
+\par
+Fault when transmit power exceeds 100W with amplifier key line interrupted\par
+\par
+Add optional frequency to SM command to permit saving tuner settings without having to transmit on that frequency. See new KAT500 Serial Command Reference for detailed syntax.\par
+\par
+Add FLTC; serial command to clear current fault\par
+\par
+Issue FT; response when tune completes and exciter tune power is no longer needed.\par
+\par
+Add PS; and PS1; serial commands to query and turn on power.\par
+\cf1\b\par
+01.18 12-3-2012\par
+\par
+\cf0\b0 Reduce minimum "start tune" power from 10 to 7.5 watts. Some ICOM radios produce just under 10 watts when their TUNE button is pressed. Matches will sometimes improve if higher power (20 watts) is used.\par
+\par
+Use "bypassed" if Bypass SWR is better than full search tune result SWR.\cf1\b\par
+\par
+\cf0\b0 Speed up coarse tuning steps.\par
+\cf1\b\par
+01.13 11-6-2012\par
+\par
+\cf0\b0 Display last-known SWR in KAT500 Utility after transmission stops\par
+\par
+Alter the criteria for rejecting frequency counts introduced by nearby transmitters\par
+\par
+\cf1\b 01.10 11-4-2012\par
+\par
+\cf0\b0 Deploy the attenuator on each full tune unless power is too high. Disconnect attenuator if we don't have enough VFWD.\par
+\par
+Add a short delay after tuning but before releasing the amplifier key interrupt relay to give the amplifier a little time to forget SWR during tuning\par
+\cf1\b\par
+01.05 10-31-2012\par
+\par
+\cf0\b0 Reduce tendency to repeatedly auto tune on the same frequency when near the auto tune threshold\par
+\par
+Change handling of the configuration option "Amplifier Key Interrupt SWR Threshold". This per-band threshold can be set to 99:1 or larger to defeat this function; it was hot switching some amplifier keying relays unnecessarily.\par
+\par
+KPA500 owners may wish to reduce the Amplifier Key Interrupt SWR threshold to a level that inhibits KPA500 high SWR faults. Use the KAT500 Utility Configuration tab, Edit Configuration, VSWR Thresholds, to set this value. The default for this threshold is 99:1.\par
+\par
+The "Amplifier Key Interrupt SWR Threshold" is not tested in mode BYPASS.\par
+\par
+Significant changes in how the amplifier key line interrupt relay is handled. This was done for amplifiers other than the KPA500 that might be damaged by interrupting the amplifier's T/R relay while RF is present. The default value is chosen to be safe for any amplifier.\par
+\par
+Add a new "Amplifier Key Interrupt Power" (AKIP) threshold to allow per-owner control of the KAT500's use of the the amplifier key line interrupt relay. The value you choose depends on your amplifier's ability to hot switch its T/R keying relay.\par
+\par
+Some amplifiers (e.g., KPA500) have solid-state switches and are designed to switch the T/R relay at full power. For these amplifiers, an "unlimited" threshold is appropriate. 1500 watts is interpreted as "unlimited", even if the amplifier is incapable of 1500 watts. \b KPA500 owners should choose 1500.\b0\par
+\par
+Some amplifiers have relays that should not be switched at high power. Set the threshold to a value that is safe for your amplifier. The factory default for is 30 watts. \b\par
+\b0\par
+Use the KAT500 Utility version 1.12.11.8 or later, Configuration tab, Edit Configuration, Amplifier Key Interrupt Power. Click Help from this dialog for recommended settings.\par
+\cf1\b\par
+01.04 10-21-2012\par
+\par
+\cf0\b0 If ring of J3B is held low during startup, ignore it thereafter to prevent continuous tuning. Cycle DC power to recheck.\par
+\par
+Cancel full search tune by tapping MODE, ANT, or TUNE button\par
+\par
+\cf1\b 01.00 10-9-2012\par
+\par
+\cf0\b0 First production firmware version\par
+\cf1\b\par
+}
+ 

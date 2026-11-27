@@ -1,0 +1,38 @@
+Product      : IC-80AD, IC-E80D, ID-880H, ID-E880
+Download type: Cloning software
+Version      : Rev 1.10
+Release date : 2011/07/04
+Official page: https://www.icomjapan.com/support/firmware_driver/2440/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-318801-003.zip  <https://www.icomjapan.com/api/download.php?post_id=2440&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkZDRC0zMTg4MDEtMDAzLnppcA==>
+  - 80_880_RptList_U_100413.zip  <https://www.icomjapan.com/uploads/support/firmware_driver/common/80_880_RptList_U_100413.zip>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Cloning software
+
+[Model name]
+  IC-80AD, IC-E80D, ID-880H, ID-E880
+
+[Version]
+  Rev 1.10
+
+[Update]
+  2011/07/04
+
+[Major changes]
+  The default setting of the "Gateway Auto Setting" has been changed from "Off" to "Auto".
+  Cloning software for IC-80AD/IC-E80D/ID-880H/ID-E880 digital transceivers. Before starting the download, please read  "CS-80/880 instructions"  thoroughly for the installation details and make sure what is required (system environment as well as items) for the installation.
+  Please also download the  "D-STAR repeater list"  from here.
+
+[File Size]
+  3.09MB
+
+[File Type]
+  zip
+
+Related links found on the official page:
+  - "CS-80/880 instructions" -> /support/manual/2348/
+  - "D-STAR repeater list" -> /uploads/support/firmware_driver/common/80_880_RptList_U_100413.zip

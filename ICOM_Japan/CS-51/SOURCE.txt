@@ -1,0 +1,45 @@
+Product      : CS-51
+Download type: クローニングソフトウェア
+Version      : Rev.1.02
+Release date : 2012/12/26
+Official page: https://www.icom.co.jp/support/drivers/4184/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-346001-003.exe  <https://www.icom.co.jp/api/download.php?post_id=4184&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRkNELTM0NjAwMS0wMDMuZXhl>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  クローニングソフトウェア
+
+[製品名]
+  CS-51
+
+[バージョン]
+  Rev.1.02
+
+[公開日]
+  2012/12/26
+
+[主な変更点]
+  新規公開
+
+[補足説明、注意]
+  ※本クローニングソフトウェアは、下記のID-51ではご使用いただけません。
+  ・ID-51 アイコム50周年記念モデル
+  ・ID-51 新機能プラスモデル
+  ※ダウンロード前に インストールガイド をお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。 なお、レピータリストは “こちら” からダウンロードしてください。
+
+[容量]
+  4.15MB
+
+[形式]
+  exe
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - インストールガイド -> /support/manual/3129/
+  - “こちら” -> https://www.icom.co.jp/support/personal/firmware_driver/?product=%7CID-51%7CCS-51%7C&amp;frm_type=%E3%83%AC%E3%83%94%E3%83%BC%E3%82%BF%E3%83%AA%E3%82%B9%E3%83%88&amp;class=&amp;open=tab2&amp;type=5&amp;business=2&amp;old=true#download_result
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-51%7CCS-51%7C&open=tab2&type=4&business=2#download_result

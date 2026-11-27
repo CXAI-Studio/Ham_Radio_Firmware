@@ -1,0 +1,41 @@
+Product      : IC-7410
+Download type: Firmware
+Version      : Release 1
+Release date : 2013/08/08
+Official page: https://www.icomjapan.com/support/firmware_driver/2388/
+
+Files in this folder (downloaded from the official ICOM download service):
+  - 7410_firmup_release_1.zip  <https://www.icomjapan.com/api/download.php?post_id=2388&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZjb21tb24lMkY3NDEwX2Zpcm11cF9yZWxlYXNlXzEuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[Download Type]
+  Firmware
+
+[Model name]
+  IC-7410
+
+[Version]
+  Release 1
+
+[Update]
+  2013/08/08
+
+[Major changes]
+  Improvements
+  Fixed an audio problem when switching the band while receiving in the FM mode.
+  A USB cable is required. (A-B type, purchase separately) The firmware is updated through the USB port on the rear panel of the IC-7410.
+  The USB driver must be installed before connecting the USB cable between the IC-7410 and to the PC.
+  Please read  "Firmware update instructions"  thoroughly and make sure what is required for the firmware update.
+  Never turn OFF the transceiver power or disconnect the USB cable while the update is being performed.
+  Never connect anything, not even a cable, to the REMOTE jack, otherwise the firmware update may fail.
+  If you connect two or more IC-7410s to the PC, turn the power ON for only the one that you want to update as the update tool works on only one transceiver at a time.
+
+[File Size]
+  835KB
+
+[File Type]
+  zip
+
+Related links found on the official page:
+  - "Firmware update instructions" -> /support/manual/2202/

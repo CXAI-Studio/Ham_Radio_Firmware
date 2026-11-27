@@ -1,0 +1,59 @@
+Product      : CS-5100
+Download type: クローニングソフトウェア
+Version      : Revision 1.20
+Release date : 2015/05/22
+Official page: https://www.icom.co.jp/support/drivers/4258/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-348601-003.zip  <https://www.icom.co.jp/api/download.php?post_id=4258&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRkNELTM0ODYwMS0wMDMuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  クローニングソフトウェア
+
+[製品名]
+  CS-5100
+
+[バージョン]
+  Revision 1.20
+
+[公開日]
+  2015/05/22
+
+[主な変更点]
+  レピータリスト、相手局コールサインメモリー、およびGPS メモリーの件数を増加
+  - レピータリスト: 1200 件 (30 グループ)から1500 件 (50 グループ)に
+  - 相手局コールサインメモリー: 200 件から300 件に
+  - GPS メモリー: 200 件 から300 件に
+  オートディマー機能動作を維持・解除する条件設定を追加
+  - 送信しても、オートディマー機能で設定したバックライトの明るさを維持する設定を追加
+  - DV モード（DR 機能を含む）の信号を受信すると、バックライト設定で設定した明るさに切り替える設定を追加
+  Bluetooth®機器接続時のPTT 操作と音声入力を選択する設定を追加
+  - 無線機本体に接続しているマイクロホンのPTT 操作で、Bluetooth®マイクの音声を送信
+  - Bluetooth®機器のPTT 操作で、無線機本体に接続しているマイクロホンの音声を送信
+  設定した時間帯でバックライトの明るさを切り替える設定を追加
+  送信時にサブバンドの受信音をミュートする設定を追加
+  電源電圧を常時表示する設定を追加
+  送受信で異なるトーン（CTCSS、DTCS、トーン周波数、コード）を設定できる選択肢をTone 選択に追加
+
+[補足説明、注意]
+  ※CS-5100 Revision 1.20 は、旧バージョンで作成したicf ファイルも読み込めます。
+  ※CS-5100 Revision 1.20 で追加された設定を使用するには、ID-5100/D Release J3 をご使用ください。ダウンロードするには、 こちらをクリック してください。
+  ※本クローニングソフトウェアをダウンロードする前に、” インストールガイド ”をお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+  ※レピータリストは、 こちらのページからダウンロード できます。
+
+[容量]
+  4.42MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - こちらをクリック -> /support/drivers/3812/
+  - インストールガイド -> /support/manual/3171/
+  - こちらのページからダウンロード -> https://www.icom.co.jp/support/personal/firmware_driver/?product=%7CID-5100%7CCS-5100%7C&amp;frm_type=%E3%83%AC%E3%83%94%E3%83%BC%E3%82%BF%E3%83%AA%E3%82%B9%E3%83%88&amp;class=&amp;open=tab2&amp;type=5&amp;business=2&amp;old=true#download_result
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-5100%7CCS-5100%7C&open=tab2&type=4&business=2#download_result

@@ -1,0 +1,8 @@
+Product      : FTM-300Dシリーズ
+Category     : https://connect.yaesu.com/indivisual/items/items_cat/cat02/
+Official page: https://connect.yaesu.com/indivisual/items/ftm-300d-ftm-300ds/
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] FTM-300D7.pdf
+      official title: インストールマニュアル
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2024/11/FTM-300D7.pdf

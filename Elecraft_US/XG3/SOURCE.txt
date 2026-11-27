@@ -1,0 +1,23 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : XG3
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] xg3_119.hex
+      url: https://ftp.elecraft.com/XG3/firmware/xg3_119.hex
+  - [firmware] xg3fwnotes.rtf
+      url: https://ftp.elecraft.com/XG3/firmware/xg3fwnotes.rtf
+  - [utility-win] XG3_Utility_Setup_1_13_6_6.exe
+      url: https://ftp.elecraft.com/XG3/Utilities/XG3_Utility_Setup_1_13_6_6.exe
+  - [utility-mac] XG3UtilityOSX_1_13_6_4.zip
+      url: https://ftp.elecraft.com/XG3/Utilities/XG3UtilityOSX_1_13_6_4.zip
+  - [utility-linux] XG3UtilityLINUX64BIT_19_9_6.tar.gz
+      url: https://ftp.elecraft.com/XG3/Utilities/XG3UtilityLINUX64BIT_19_9_6.tar.gz

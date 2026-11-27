@@ -1,0 +1,11 @@
+Product      : FT5D
+Category     : https://connect.yaesu.com/indivisual/items/items_cat/cat03/
+Official page: https://connect.yaesu.com/indivisual/items/ft5d/
+
+Files in this folder (downloaded from the official YAESU download service):
+  - [manual] FT5D_MAIN_SUB_Firmware_Ver_Up_Manual_JPN_2409-C.pdf
+      official title: アップデートマニュアルはこちらからダウンロードできます＞＞
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2025/11/FT5D_MAIN_SUB_Firmware_Ver_Up_Manual_JPN_2409-C.pdf
+  - [software] FT5D_JPN_MAIN_Ver1.21_SUB_Ver1.10_Firmware_Update_2025_11.zip
+      official title: ファームウェアはこちらからダウンロードできます＞＞
+      url: https://connect.yaesu.com/indivisual/wp-content/uploads/2025/11/FT5D_JPN_MAIN_Ver1.21_SUB_Ver1.10_Firmware_Update_2025_11.zip

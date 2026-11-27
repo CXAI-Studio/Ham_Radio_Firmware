@@ -1,0 +1,25 @@
+Amateur radio firmware archive — provenance / 来歴
+============================================================
+Site     : Elecraft_US
+           Elecraft (elecraft.com + ftp.elecraft.com) — 米国 / USA, single global site
+Product  : KX2
+Page     : https://elecraft.com/pages/firmware-software
+
+NOTE: Elecraft firmware is distributed as raw .hex/.bin images plus release notes; the
+      matching loader (K3/KX3/KX2/KXPA/KAT500/KPA/P3/PX3/KH1 Utility) is included in the
+      same folder. K4 / K4-0 firmware is not downloadable — the radio fetches it directly
+      from Elecraft, so only the official release notes are archived here.
+
+Files in this folder (downloaded from the official vendor site):
+  - [firmware] bdsp0152.hex
+      url: https://ftp.elecraft.com/KX2/firmware/bdsp0152.hex
+  - [firmware] bfwnotes.rtf
+      url: https://ftp.elecraft.com/KX2/firmware/bfwnotes.rtf
+  - [firmware] bmcu0302.hex
+      url: https://ftp.elecraft.com/KX2/firmware/bmcu0302.hex
+  - [utility-win] KX2_Utility_Setup_1_23_5_22.exe
+      url: https://ftp.elecraft.com/KX2/Utilities/KX2_Utility_Setup_1_23_5_22.exe
+  - [utility-mac] KX2UtilityMAC64BIT_1_23_4_23N.zip
+      url: https://ftp.elecraft.com/KX2/Utilities/KX2UtilityMAC64BIT_1_23_4_23N.zip
+  - [utility-linux] KX2UtilityLINUX64BIT_1_23_4_23.tar.gz
+      url: https://ftp.elecraft.com/KX2/Utilities/KX2UtilityLINUX64BIT_1_23_4_23.tar.gz

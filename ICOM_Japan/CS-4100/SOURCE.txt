@@ -1,0 +1,41 @@
+Product      : CS-4100
+Download type: クローニングソフトウェア
+Version      : Revision 1.00
+Release date : 2017/03/16
+Official page: https://www.icom.co.jp/support/drivers/4274/?setBusiness=2
+
+Files in this folder (downloaded from the official ICOM download service):
+  - CD-387411-001.zip  <https://www.icom.co.jp/api/download.php?post_id=4274&fl=JTJGdXBsb2FkcyUyRnN1cHBvcnQlMkZmaXJtd2FyZV9kcml2ZXIlMkZkb3dubG9hZCUyRkNELTM4NzQxMS0wMDEuemlw>
+
+Official page content (firmware changes / update instructions):
+------------------------------------------------------------
+[種類]
+  クローニングソフトウェア
+
+[製品名]
+  CS-4100
+
+[バージョン]
+  Revision 1.00
+
+[公開日]
+  2017/03/16
+
+[主な変更点]
+  新規公開
+
+[補足説明、注意]
+  ※本ソフトウェアをダウンロードする前に、 操作説明書 をお読みいただき、インストールに必要な機器や動作環境、ご使用までの流れなどをご確認ください。
+
+[容量]
+  3.73MB
+
+[形式]
+  zip
+
+[取扱説明書]
+  取扱説明書ダウンロードページへ
+
+Related links found on the official page:
+  - 操作説明書 -> /support/manual/3298/
+  - 取扱説明書ダウンロードページへ -> /support/personal/manual/?product=%7CID-4100%7CCS-4100%7C&open=tab2&type=4&business=2#download_result
